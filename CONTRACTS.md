@@ -1,5 +1,13 @@
 # 공통 계약 v1
 
+## 현재 상점과 콘텐츠 계약 (2026-12-11)
+
+현재 작업은 `Merchant.Features.ShopFoundation`의 Domain/Presentation과 `Merchant.Features.Progression`을 사용한다. [콘텐츠 안내](Docs/CONTENT_GUIDE_INDEX.md), [상점 계약](Docs/SHOP_FOUNDATION_CONTRACTS.md), [층별 규격](Docs/SYSTEM_LAYERS_SPEC_v1.md), [CSV 규격](Docs/CONTENT_DATA_SCHEMA.md), [표현 이벤트](Docs/CONTENT_EVENT_BINDINGS.md)를 함께 따른다.
+
+CSV 원본 → 런 정의 사본 → 조건/유물/레벨 합성 → 서비스 확정 → 표시·단발 음향으로 나눈다. ShopSignal의 eventId/name/id/value와 기존 Core.DomainEvent는 서로 다른 계약이며 전역 버스가 자동 연결되지 않는다. 프로필 계승 결과는 저장 성공 후 ProfileCommitted로 전달한다. UI/음향은 재화·소유권을 변경하지 않는다.
+
+ShopDocument version=1과 기존 저장 필드를 보존한다. 이번 추가 유물 시각 바인딩은 런 저장 DTO 밖에서 생성 트리에 연결한다. 지원하지 않는 stat/기간/행동은 행 추가로 구현되지 않는다. 아래는 공통 선언 및 이전 P단계의 계약으로 보존하며 현재 상점 내부 규격을 대체하지 않는다.
+
 ## 경로와 의존성
 - `Merchant.Core`: 공통 DTO·인터페이스만. UnityEngine 또는 System만 참조하며 Features를 참조하지 않는다.
 - 새 기능: `Merchant.Features.<Feature>` / `Assets/Merchant/Features/<Feature>/`.

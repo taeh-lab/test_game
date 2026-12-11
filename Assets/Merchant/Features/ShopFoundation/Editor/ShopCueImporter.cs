@@ -11,6 +11,11 @@ namespace Merchant.Features.ShopFoundation.Editor
     public static class ShopCueImporter
     {
         public const string Output = "Assets/Merchant/Data/Shop/Generated/FeedbackCues.asset";
+        public static readonly IReadOnlyCollection<string> SupportedEvents = Array.AsReadOnly(new[] {
+            "item.appraised", "interaction.stored", "interaction.retrieved", "visitor.arrived",
+            "identity.notice_read", "identity.examined", "identity.entry_allowed", "identity.entry_refused",
+            "trade.purchased", "trade.sold", "trade.declined", "day.settled", "day.started",
+            "progression.purchased", "progression.equipped", "progression.unequipped" });
 
         public static FeedbackCue[] Read(Func<string, string[], List<Dictionary<string, string>>> rows)
         {
@@ -28,10 +33,10 @@ namespace Merchant.Features.ShopFoundation.Editor
                     return new FeedbackCue { id = row["id"], eventName = row["event"], clip = clip,
                         volume = F("volume"), duration = F("duration"), pulse = F("pulse"), cooldown = F("cooldown") };
                 }).ToArray();
-            if (result.Any(c => string.IsNullOrWhiteSpace(c.id) || c.eventName != "item.appraised" ||
+            if (result.Any(c => string.IsNullOrWhiteSpace(c.id) || !SupportedEvents.Contains(c.eventName) ||
                 !Valid(c.volume, 0, 1) || !Valid(c.duration, .05f, 2) || !Valid(c.pulse, 0, .5f) || !Valid(c.cooldown, 0, 10)) ||
                 result.Select(c => c.id).Distinct().Count() != result.Length)
-                throw new InvalidDataException("Invalid/duplicate feedback cue; this slice supports item.appraised only");
+                throw new InvalidDataException("Invalid/duplicate feedback cue or unsupported event; see ShopCueImporter.SupportedEvents");
             return result;
         }
 

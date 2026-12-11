@@ -15,6 +15,7 @@ namespace Merchant.Features.ShopFoundation
         public string Selected { get; set; }public string Status { get; private set; }
         public event Action<ShopSession> SessionChanged;
         public event Action ProfileChanged;
+        public event Action<ShopSignal> ProfileCommitted;
         public bool ActionsEnabled=>Session!=null&&menus.IsGame&&!SaveBlocked&&!identity.Blocking&&!zoom.Blocking;
         public bool TableEnabled=>ActionsEnabled&&Session.Run.phase==RunPhase.Open;
         void Start()
@@ -57,18 +58,24 @@ namespace Merchant.Features.ShopFoundation
             if(Document==null)return;var copy=JsonCopy.Copy(Document);var result=action(new RelicService(copy.profile,catalog.database));
             if(result.ok&&Store.Save(copy))Document=copy;Status=result.ok?(Store.Error??"Updated"):result.code;Refresh();
         }
-        public ActionResult CommitProgression(Func<ProgressionService,ActionResult> action)
+        public ActionResult CommitProgression(Func<ProgressionService,ActionResult> action,string eventName=null,string nodeId=null)
         {
             if(Document==null||Session!=null||SaveBlocked)return ActionResult.No("profile_not_editable");
             try
             {
                 var copy=JsonCopy.Copy(Document);var result=action(new ProgressionService(copy.profile,catalog.database));
                 if(result.ok&&!Store.Save(copy))result=ActionResult.No("profile_save_failed");
-                if(result.ok)Document=copy;
+                if(result.ok){Document=copy;NotifyProfileCommitted(eventName,nodeId);}
                 Status=result.ok?"Updated":result.code+(Store.Error==null?"":" / "+Store.Error);
                 NotifyProfileChanged();Refresh();return result;
             }
             catch(Exception e){Status=e.Message;NotifyProfileChanged();Refresh();return ActionResult.No("profile_error");}
+        }
+        void NotifyProfileCommitted(string name,string nodeId)
+        {
+            if(ProfileCommitted==null||string.IsNullOrEmpty(name))return;
+            var signal=new ShopSignal{name=name,id=nodeId,value=Document.profile.points,eventId=Guid.NewGuid().ToString("N")};
+            foreach(Action<ShopSignal> listener in ProfileCommitted.GetInvocationList())try{listener(signal);}catch(Exception e){Debug.LogException(e);}
         }
         public void CancelInteraction(){input.Cancel();Session?.Inventory.Cancel();zoom.Hide();Refresh();}
         public void Refresh()

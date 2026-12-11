@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Merchant.Shop.Presentation::Merchant.Features.ShopFoundation.ShopCatalog
   database:
     format: 1
-    sourceHash: 3f9b7e467336efc0104fdf66ea2eb547d98f409c8fe5fa74f01e6fb9a8fcc79c
+    sourceHash: bf35e816aedb5ea04cde7c62eadda8fef0dfc8eb2eeb71113a4cebc1f9344e0f
     rules:
       startingGold: 100
       livingCost: 15
@@ -131,6 +131,11 @@ MonoBehaviour:
       stat: starting_gold
       operation: flat
       value: 20
+    - id: coin_start
+      source: relic.lucky_coin
+      stat: starting_gold
+      operation: flat
+      value: 15
     difficulties:
     - id: normal
       name: NORMAL
@@ -149,6 +154,9 @@ MonoBehaviour:
     - id: lens_craft
       name: APPRAISER LENS
       cost: 1
+    - id: lucky_coin
+      name: LUCKY COIN
+      cost: 2
     tools:
     - id: lens
       name: MAGNIFYING LENS
@@ -232,6 +240,17 @@ MonoBehaviour:
       capacity: 1
       x: 2
       y: 1
+    - id: lucky_coin
+      name: LUCKY COIN
+      description: Start with 15 extra gold when equipped.
+      relic: lucky_coin
+      prerequisites:
+      - legacy_root
+      maxLevel: 1
+      cost: 2
+      capacity: 1
+      x: 2
+      y: -1
   sprites:
   - key: Assets/Merchant/Art/MerchantUI/icon_key.png
     sprite: {fileID: 21300000, guid: 20a80bfeca0efc2428cdaaf23b445eb1, type: 3}

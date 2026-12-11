@@ -25,8 +25,8 @@ namespace Merchant.Features.Progression
         public bool ShouldShowNode(SkillNodeData node)=>node!=null; // Keep the whole small tree discoverable.
         public SkillNodeVisualState GetVisualState(SkillNodeData node)=>GetLevel(node.id)>=node.maxLevel?SkillNodeVisualState.Maxed:CanBuy(node)?SkillNodeVisualState.Available:SkillNodeVisualState.Locked;
         public bool SelectNode(SkillNodeData node){if(node==null||treeData.GetNodeById(node.id)!=node)return false;Selected=node;OnSelected?.Invoke(node);return true;}
-        public void BuySelected(){if(Selected!=null)app.CommitProgression(s=>s.Buy(Selected.id));}
-        public void ToggleSelected(){if(Selected!=null)app.CommitProgression(s=>s.Toggle(Selected.id));}
+        public void BuySelected(){if(Selected!=null)app.CommitProgression(s=>s.Buy(Selected.id),"progression.purchased",Selected.id);}
+        public void ToggleSelected(){if(Selected!=null)app.CommitProgression(s=>s.Toggle(Selected.id),IsEquipped(Selected)?"progression.unequipped":"progression.equipped",Selected.id);}
         public string Describe(SkillNodeData node)
         {
             if(node==null||app?.Document==null)return "Select a node";

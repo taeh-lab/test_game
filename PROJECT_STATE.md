@@ -1,5 +1,15 @@
 # 프로젝트 상태
 
+## 현재 작업 기준 (2026-12-11)
+
+- 활성 개발 대상: `Assets/Merchant/Scenes/Shop/MerchantShop.unity`, `Features/ShopFoundation`과 `Features/Progression`. 데이터/서비스/저장/오브젝트/표현 층이 분리돼 있으며 [현재 콘텐츠 안내](Docs/CONTENT_GUIDE_INDEX.md)에서 확장 절차를 찾는다.
+- 기존 구현 기록: [계승 상태](Docs/PROGRESSION_STATE.md), [평가·표현 상태](Docs/EVALUATION_SLICE_STATE.md). 아래 P3/P4 기록은 당시 이력이며 현재 미구현 목록으로 해석하지 않는다.
+- 이번 세팅: 유물 Sprite 바인딩, lucky_coin 예제, 기존 게임 결과와 계승 저장 성공의 단발 음원 매핑. 검증 결과와 미완료는 [콘텐츠 상태](Docs/CONTENT_SPEC_STATUS.md)에 기록한다.
+- 환경은 Unity 6000.6.12f1 / URP 2D / 새 Input System을 유지했다. 패키지·프로젝트 설정·기존 GUID 변경 없음. 제공 UI/오디오팩의 전체 게임 통합은 아직 완료하지 않았다.
+- GitHub 초기 백업: `taeh-lab/test_game`, commit `b766893d2b4b779442ad89a1603bf204d88d6b3f`, tag `backup-pre-spec-2026-12-11`. 원본 폴더는 Git 저장소로 전환하지 않았으며 별도 수집본을 업로드했다. 캐시·인증·사용자 저장은 제외했다.
+
+## 이전 단계 기록 (보존)
+
 기준: 2026-12-11 KST, 로컬 설정·관련 소스 점검. 자동 상세 추출은 `Tools/Reports/<실행ID>/state.json`에 생성한다.
 
 | 항목 | 확인 결과 |

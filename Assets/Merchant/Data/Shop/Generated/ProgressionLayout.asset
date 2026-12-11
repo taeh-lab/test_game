@@ -23,3 +23,5 @@ MonoBehaviour:
     position: {x: 0, y: -1}
   - id: silver_scales
     position: {x: 2, y: 1}
+  - id: lucky_coin
+    position: {x: 2, y: -1}

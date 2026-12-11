@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cd3ec4e092b05cb4c90838899a8ac1e5, type: 3}
   m_Name: FeedbackCues
   m_EditorClassIdentifier: Merchant.Shop.Presentation::Merchant.Features.ShopFoundation.FeedbackCueCatalog
-  sourceHash: 3f9b7e467336efc0104fdf66ea2eb547d98f409c8fe5fa74f01e6fb9a8fcc79c
+  sourceHash: bf35e816aedb5ea04cde7c62eadda8fef0dfc8eb2eeb71113a4cebc1f9344e0f
   cues:
   - id: appraisal.confirm
     eventName: item.appraised
@@ -20,4 +20,32 @@ MonoBehaviour:
     volume: 0.3
     duration: 0.22
     pulse: 0.12
+    cooldown: 0.1
+  - id: trade.purchase
+    eventName: trade.purchased
+    clip: {fileID: 8300000, guid: b52955ee5ec58494fa87d2a7328b190f, type: 3}
+    volume: 0.3
+    duration: 0.22
+    pulse: 0
+    cooldown: 0.1
+  - id: trade.sale
+    eventName: trade.sold
+    clip: {fileID: 8300000, guid: 20f01c62dd356f94eb3f0ea183cdb573, type: 3}
+    volume: 0.3
+    duration: 0.22
+    pulse: 0
+    cooldown: 0.1
+  - id: notice.read
+    eventName: identity.notice_read
+    clip: {fileID: 8300000, guid: cc5ab284004dd4241a84197cf2cbb744, type: 3}
+    volume: 0.25
+    duration: 0.22
+    pulse: 0
+    cooldown: 0.1
+  - id: progression.purchase
+    eventName: progression.purchased
+    clip: {fileID: 8300000, guid: 07621a3dd91dab54db98d0d8d25a3bd1, type: 3}
+    volume: 0.3
+    duration: 0.22
+    pulse: 0
     cooldown: 0.1

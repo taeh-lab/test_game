@@ -1,10 +1,10 @@
-# 유물/계승 특성 추가 매뉴얼 — 현재 지원 범위
+# 유물/계승 특성 추가 매뉴얼
 
-2026-12-11. 데이터만 추가하는 경로와 아직 없는 이미지 연결 경로를 구분한다. 아래 예시는 설명용이며 실제 CSV/파일을 변경하지 않았다. 기본 규칙은 CONTENT_GUIDE_INDEX.md를 따른다.
+2026-12-11. 아래 lucky_coin 예제는 CSV와 Sprite 바인딩에 적용했다. 같은 ID를 다시 추가하지 말고 새 콘텐츠에 다른 ID를 사용한다. Play 확인 상태는 CONTENT_SPEC_STATUS.md를 따른다. 기본 규칙은 CONTENT_GUIDE_INDEX.md를 따른다.
 
 ## 1. 전달받을 것
 
-ID `lucky_coin`, 표시 이름, 설명, 아이콘 PNG와 Sprite 이름/단일 이미지 여부, 효과 `시작금+15`, 구매 비용2P, 장착 용량1, 최대 레벨1, 선행 노드 `legacy_root`. 파일은 신규 경로 `Assets/Merchant/Art/Relics/lucky_coin.png`를 제안한다(아직 생성되지 않음).
+ID `lucky_coin`, 표시 이름, 설명, 아이콘 PNG와 Sprite 이름/단일 이미지 여부, 효과 `시작금+15`, 구매 비용2P, 장착 용량1, 최대 레벨1, 선행 노드 `legacy_root`를 받는다. 실제 예제는 제공된 `ArtTestPacks/Generated/Art/coin.png`의 `coin_0`를 임시 아이콘으로 사용한다. 새 디자인은 별도 신규 파일로 받고 기존 시트/.meta를 바꾸지 않는다.
 
 기존 지원 stat: starting_gold/living_cost/owned_capacity/buy_price/sell_price는 modifiers.csv, tool_zoom은 effects.csv. 무료 감정 횟수·새 손님 출현 같은 행동은 별도 구현이 필요하다.
 
@@ -41,13 +41,17 @@ Unity `Tools > Merchant > Foundation > Import CSV`를 사용한다. 중복 ID·�
 
 트리 위치는 `Data/Shop/Generated/ProgressionLayout.asset`에서 조정한다. x/y는 새 노드의 초기 위치이고 재가져오기가 기존 Layout 위치를 덮어쓰지 않는다. 화면을 닫고 다시 열어 배치를 갱신한다.
 
-**현재는 이 단계로 이름·설명·비용·선행 조건·장착·수치 효과가 추가되지만 새 아이콘은 자동 연결되지 않는다.** ProgressionAssets.Sync가 node.icon을 설정하지 않으며 progression.csv/relics.csv에도 이미지 열이 없다. Generated/ProgressionTree를 수동 편집하는 우회 방법은 재가져오기 때 사라지므로 사용하지 않는다.
+이 단계에서 이름·설명·비용·선행 조건·장착·수치 효과와 아래 바인딩을 생성 트리에 반영한다. Generated/ProgressionTree를 수동 편집하는 우회 방법은 재가져오기 때 사라지므로 사용하지 않는다.
 
-## 4. 이미지 연결 보완안 — 미구현
+## 4. 이미지 연결
 
-별도 리소스 바인딩에서 relic ID→Sprite 경로+sprite 이름을 연결하고 Sync가 node.icon으로 반영하도록 보완해야 한다. 한 이미지의 Sprite가 여러 개면 명시한 이름을 사용하며, 전체 이미지를 원하는데 분할돼 있으면 원본을 유지한 새 리소스로 구성한다. 기존 .meta/서브 Sprite ID를 무작정 바꾸지 않는다.
+relic_visuals.csv (`relic,sprite,sprite_name`)에 추가한다:
+```csv
+lucky_coin,Assets/Merchant/Art/ArtTestPacks/Generated/Art/coin.png,coin_0
+```
+Importer는 실제 유물 ID와 Sprite 이름을 검사하고 Sync가 node.icon에 반영한다. 한 이미지의 Sprite가 여러 개면 이름이 필수이며, 이름이 빈칸이면 Sprite가 정확히 하나여야 한다. 전체 이미지를 원하는데 분할돼 있으면 원본을 유지한 새 리소스로 구성한다. 기존 .meta/서브 Sprite ID를 무작정 바꾸지 않는다.
 
-보완 전에는 '디자인까지 가져오면 문서만으로 추가 완료'라고 보고하지 않는다. 새 이미지를 요구하는 작업은 이 연결 보완을 선행 항목으로 표시한다.
+바인딩 없는 노드는 기본 표시를 쓴다. PNG를 폴더에 넣기만 해서는 유물/효과가 생성되지 않는다. 새 PNG의 Texture Importer가 Sprite인지 확인한 뒤 명시적으로 바인딩하고 Import CSV를 실행한다.
 
 ## 5. 확인·저장·유지
 
@@ -55,4 +59,4 @@ Unity `Tools > Merchant > Foundation > Import CSV`를 사용한다. 중복 ID·�
 - 이 예제만 장착한 일반 새 런의 시작금은 기본100+15=115G다. 다른 장착/난이도/레벨이 있으면 계산 내역을 기준으로 본다.
 - 기존 런은 저장된 정의·source·레벨을 유지한다. 새 유물을 추가했다고 진행 중 런에 소급 적용하지 않는다.
 - ID를 바꾸지 않으며, 보유/장착/레벨 기록을 초기화하지 않는다. 저장 파일 직접 편집은 추가 절차에 포함하지 않는다.
-- 실제 이미지 표시, 효과, 새 런/이어하기를 확인한 뒤 파일·해시·검증 상태를 기록한다. 이 문서 예제는 아직 적용/Play 검증되지 않았다.
+- 실제 이미지 표시, 효과, 새 런/이어하기를 확인한 뒤 파일·해시·검증 상태를 기록한다. 예제 데이터는 적용했지만 Play 검증은 사용자 확인 대기다.

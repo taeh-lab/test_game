@@ -1,5 +1,12 @@
 # AI 협업 규칙
 
+## 현재 콘텐츠 작업 안내 (2026-12-11)
+
+- 콘텐츠 추가·수치·로직·리소스 변경 전에 `Docs/CONTENT_GUIDE_INDEX.md`에서 해당 매뉴얼을 찾는다. CSV 규격은 `Docs/CONTENT_DATA_SCHEMA.md`, 변경 소유권은 `Docs/CONTENT_CHANGE_PLAYBOOK.md`가 기준이다.
+- 현재 대상은 `Assets/Merchant/Scenes/Shop/MerchantShop.unity`, ShopFoundation/Progression이다. 아래 규칙과 과거 단계 기록을 무시하거나 프로토타입을 자동 삭제하지 않는다.
+- 사용자가 승인한 기존 수정은 변경안을 기록하고 원본을 보존한다. 추가 전용 패치 도구를 기존 파일 갱신에 사용하지 않는다. Generated 데이터는 CSV에서 생성하며 Layout의 시각 위치는 별도다.
+- 자동 Play·전체 테스트·빌드·스냅샷 대신 요청 범위의 컴파일·설정·참조 확인을 수행하고 사용자 수동 확인 순서를 알려준다.
+
 - 목적: 외부 AI의 코드·리소스 전달 규격. 게임 기능 구현·기존 구조 이관은 별도 작업이다.
 - 작업 전 `PROJECT_STATE.md`, `CONTRACTS.md`, `NEXT_TASK.md`와 해당 경로의 규칙을 읽는다. 필요한 설정·관련 소스만 확인한다.
 - Unity Editor 확인·조작 시 `.agents/skills/unity-mcp-workflow/SKILL.md`를 먼저 읽는다. Unity MCP → 기존 CLI → 설정된 로컬 MCP 연결을 확인한 후 화면 조작 필요성을 판단한다. 세션 도구 미노출을 설치 부재로 판단하지 않는다.

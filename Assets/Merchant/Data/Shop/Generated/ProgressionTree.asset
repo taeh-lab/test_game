@@ -83,3 +83,17 @@ MonoBehaviour:
       baseAmount: 1
       formula: 1
     effects: []
+  - id: lucky_coin
+    title: LUCKY COIN
+    description: Start with 15 extra gold when equipped.
+    gridPosition: {x: 2, y: -1}
+    icon: {fileID: 7675826601332790545, guid: 1f717a3c6b578e341b1ba8c0938c48fd, type: 3}
+    iconColor: {r: 1, g: 1, b: 1, a: 1}
+    previousNodeIds:
+    - legacy_root
+    maxLevel: 1
+    costs:
+    - currency: {fileID: 11400000, guid: 105c6b3de90e9874593750982558825a, type: 2}
+      baseAmount: 2
+      formula: 1
+    effects: []

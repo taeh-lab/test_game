@@ -17,13 +17,14 @@ namespace Merchant.Features.Progression.Editor
             if(!asset){if(File.Exists(path))throw new IOException("Asset type conflict: "+path);asset=ScriptableObject.CreateInstance<T>();AssetDatabase.CreateAsset(asset,path);}
             return asset;
         }
-        public static SkillTreeData Sync(ShopDatabase data)
+        public static SkillTreeData Sync(ShopDatabase data,IReadOnlyDictionary<string,Sprite> visuals=null)
         {
             ShopCsvImporter.Folder(Root.TrimEnd('/'));
             var currency=Asset<CurrencyDefinition>("InheritanceCurrency");currency.id="inheritance";currency.displayName="Inheritance";
             var tree=Asset<SkillTreeData>("ProgressionTree");tree.treeId="merchant.inheritance.v1";
             tree.nodes=ProgressionRules.Nodes(data).Select(n=>new SkillNodeData{
                 id=n.id,title=n.name,description=n.description,maxLevel=n.maxLevel,gridPosition=new Vector2Int(n.x,n.y),
+                icon=visuals!=null&&!string.IsNullOrEmpty(n.relic)&&visuals.TryGetValue(n.relic,out var sprite)?sprite:null,
                 previousNodeIds=n.prerequisites.ToList(),costs=new List<SkillCost>{new SkillCost{currency=currency,baseAmount=n.cost,formula=CostFormulaType.Linear}}
             }).ToList();
             var layout=Asset<SkillTreeLayout>("ProgressionLayout");

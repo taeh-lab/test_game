@@ -18,12 +18,12 @@ namespace Merchant.Features.ShopFoundation
         void OnEnable()
         {
             if (!app) return;
-            app.SessionChanged += Bind;Bind(app.Session);
+            app.SessionChanged += Bind;app.ProfileCommitted += Receive;Bind(app.Session);
         }
 
         void OnDisable()
         {
-            if (app) app.SessionChanged -= Bind;
+            if (app) {app.SessionChanged -= Bind;app.ProfileCommitted -= Receive;}
             Bind(null);if (audioSource) audioSource.Stop();
         }
 
@@ -45,7 +45,7 @@ namespace Merchant.Features.ShopFoundation
                 if (lastPlayed.TryGetValue(key, out var time) && Time.unscaledTime - time < cue.cooldown) continue;
                 if (lastPlayed.Count >= 256) lastPlayed.Clear();
                 lastPlayed[key] = Time.unscaledTime;
-                var item = app.table.Actors.OfType<ItemObject>().FirstOrDefault(i => i.ItemId == signal.id);
+                var item = app && app.table ? app.table.Actors.OfType<ItemObject>().FirstOrDefault(i => i.ItemId == signal.id) : null;
                 var target = item ? item.GetComponent<FeedbackTarget>() : null;
                 // Missing sound or visual bindings are independent and never change the domain result.
                 if (target) target.Pulse(cue.pulse, cue.duration);

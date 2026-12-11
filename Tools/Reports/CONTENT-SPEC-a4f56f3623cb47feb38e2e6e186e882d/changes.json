@@ -1,0 +1,237 @@
+{
+    "files":  [
+                  {
+                      "path":  "Assets/Merchant/Features/ShopFoundation/Editor/ShopCsvImporter.cs",
+                      "status":  "modified",
+                      "beforeSha256":  "4E2A133FADF127D79A061C45E935B4BA68B7C1507251CC811A043FF855A28703",
+                      "sha256":  "8D49C58F0E4E54542AE759DAE3556334A86A463A9DBA7A0D2746A2EB75E561DF",
+                      "bytes":  9224
+                  },
+                  {
+                      "path":  "Assets/Merchant/Features/ShopFoundation/Editor/ShopCueImporter.cs",
+                      "status":  "modified",
+                      "beforeSha256":  "172E14B71F876E3E4B3D1084DA791182F2F3AB175DCDDF09822965793B462C9B",
+                      "sha256":  "DE0DDF2830576492ED0D165D7C853128FE5EEDB63E669089DD48CFC0F2E15A30",
+                      "bytes":  3933
+                  },
+                  {
+                      "path":  "Assets/Merchant/Features/Progression/Editor/ProgressionAssets.cs",
+                      "status":  "modified",
+                      "beforeSha256":  "2B688D144145B5993521CD13175C945720D2CCDAAB6879E343EA4C94389F70B2",
+                      "sha256":  "D91DA39EACF622C4B79341B72AD6D34569821891FE5FFEBEBF7C17B6F8F7B76C",
+                      "bytes":  3128
+                  },
+                  {
+                      "path":  "Assets/Merchant/Features/ShopFoundation/Runtime/CueFeedbackPresenter.cs",
+                      "status":  "modified",
+                      "beforeSha256":  "BEF858A77B78BB287A0EDB1DDD1040EFFF0FB4A9D8C20058A02B7E04032AAB94",
+                      "sha256":  "0F8600B902A45519C171D4853285E6282F068C6EFFB13D6A580BD49B93F4EC23",
+                      "bytes":  2610
+                  },
+                  {
+                      "path":  "Assets/Merchant/Features/ShopFoundation/Runtime/ShopApplication.cs",
+                      "status":  "modified",
+                      "beforeSha256":  "9F98BF285AFBD87171116286D3EB9867DEB0305A2F82793A039E28EFF40B2801",
+                      "sha256":  "126666F2031922399FDA30046D742C2E45FC7843D49838F18DBF9D2222955537",
+                      "bytes":  5734
+                  },
+                  {
+                      "path":  "Assets/Merchant/Features/Progression/Runtime/SkillTreeRuntime.cs",
+                      "status":  "modified",
+                      "beforeSha256":  "FF97A8D8FD8F3BB9D2735CEBE9D686E96C2BC4A0DBAC0C844B938B14EC97AB4B",
+                      "sha256":  "2EB460BEBC1F4F7C6B6B3C7F023EDBD81C17A3497BF76AB4BF0CF9C9B7AFDF2C",
+                      "bytes":  2999
+                  },
+                  {
+                      "path":  "Assets/Merchant/Data/Shop/Sheets/relics.csv",
+                      "status":  "modified",
+                      "beforeSha256":  "B37841ABAEEF297919EDCFE0147EA7B2250452C61216D44A1A120CBA32025424",
+                      "sha256":  "0D541D4FC7FB7A15EBD767FDE1CF12B44A4A498CAA298C2C46F7B95167831946",
+                      "bytes":  146
+                  },
+                  {
+                      "path":  "Assets/Merchant/Data/Shop/Sheets/progression.csv",
+                      "status":  "modified",
+                      "beforeSha256":  "7F962ECA3E28670345256C823825EE1E52272AFDA5AD437230AEBB0569E3F74D",
+                      "sha256":  "24FCCD085FE6ADB2E8AAF0F823DDF3F057B88AB93CB15A1B2F4533533E958C1D",
+                      "bytes":  641
+                  },
+                  {
+                      "path":  "Assets/Merchant/Data/Shop/Sheets/modifiers.csv",
+                      "status":  "modified",
+                      "beforeSha256":  "BEBB0B43E0E6ACDDFE6D049178BF9CC9AA4332FEC42F96870AF2936E5DE0A709",
+                      "sha256":  "668177023AC1986822994D71E13555402946E8272969ADC107C3F4C81CBADB76",
+                      "bytes":  333
+                  },
+                  {
+                      "path":  "Assets/Merchant/Data/Shop/Sheets/feedback.csv",
+                      "status":  "modified",
+                      "beforeSha256":  "0C1F92B21181D5397340AEF0504428B2A1258BF9EE4FDBD6D9CCA25C46A459A4",
+                      "sha256":  "2C0ACAC5F1867F9ED9E998ECA2076E8B49CC69F78E10727A6CB31337592486DE",
+                      "bytes":  667
+                  },
+                  {
+                      "path":  "Assets/Merchant/Data/Shop/Generated/ShopCatalog.asset",
+                      "status":  "modified",
+                      "beforeSha256":  "37861D4A39AACAFF4C335B7458CD2ECE7DF0C260EDA37F3F21388AD1C4B6A671",
+                      "sha256":  "0F89FA733B2368561686E1F7350205F542E59D92CD554C4CAA57AE2B81B593F8",
+                      "bytes":  6212
+                  },
+                  {
+                      "path":  "Assets/Merchant/Data/Shop/Generated/FeedbackCues.asset",
+                      "status":  "modified",
+                      "beforeSha256":  "3DA48DAD071369B3168C9A7F7301875C503116DD55CC865B63B5EFC98F49CEF0",
+                      "sha256":  "6D93B17D0FA931D3CC03ECBBB4BB6BCFE1EDE6EA28EF3F0DBBE5281FE98E5C90",
+                      "bytes":  1563
+                  },
+                  {
+                      "path":  "Assets/Merchant/Data/Shop/Generated/ProgressionTree.asset",
+                      "status":  "modified",
+                      "beforeSha256":  "F2FA050BE128C9A9A8BCAEE533C3014CC6F97175D10BFD2F97E2D9FD628234F7",
+                      "sha256":  "47E9CEEE387FB8480910C6B05B7D96217C601DE4E98B637B5933B58DC9A30F2C",
+                      "bytes":  2950
+                  },
+                  {
+                      "path":  "Assets/Merchant/Data/Shop/Generated/ProgressionLayout.asset",
+                      "status":  "modified",
+                      "beforeSha256":  "B7D247B9A6DF692B45F38F7ED4242142C104BE649ED53BCC88A10F62E9DAC31E",
+                      "sha256":  "7A97A5DF32DA29B4EA16B2A4AB7F5EC77BC14F40E6486FBDECE7B296B7D2107C",
+                      "bytes":  768
+                  },
+                  {
+                      "path":  "Docs/CONTENT_GUIDE_INDEX.md",
+                      "status":  "modified",
+                      "beforeSha256":  "AC8EC84BCA4B0F6610D0F13AC7E7FBCBDD80A7D3AF8B32CDF082205CA9518696",
+                      "sha256":  "A012EBC0FB858E3DA90A5F442A06500C2203B72F758306B38EAA03E0F793E33E",
+                      "bytes":  3538
+                  },
+                  {
+                      "path":  "Docs/CONTENT_ADD_RELIC.md",
+                      "status":  "modified",
+                      "beforeSha256":  "1E1D792BCEA05DFB421F637F3F92D340B7B1966E53D8E18296218C2263283D79",
+                      "sha256":  "1E422D15E6D53E360020FDB1D4047B759E5BA47A27C4CAAA6152D8A92BC14902",
+                      "bytes":  4631
+                  },
+                  {
+                      "path":  "Docs/CONTENT_ADD_PRESENTATION.md",
+                      "status":  "modified",
+                      "beforeSha256":  "F213F70C2A1E2233E6BF9EB6D477ACC167D69F9A59941D6EB94599615FA11A10",
+                      "sha256":  "41E10D7E4AF3E042A6050126C5A0F132446877BC85DDF4249C1269FBFE686338",
+                      "bytes":  5555
+                  },
+                  {
+                      "path":  "PROJECT_STATE.md",
+                      "status":  "modified",
+                      "beforeSha256":  "4FF65C1CAC05A3AEEDFE6F490CE797BDBBFFB48088DB08AE0C98AE595A274883",
+                      "sha256":  "6E038F472682C737FCA2C5817E637E048AD48FAC0EAD1FC6C951BBB27D2FBF13",
+                      "bytes":  6979
+                  },
+                  {
+                      "path":  "CONTRACTS.md",
+                      "status":  "modified",
+                      "beforeSha256":  "3AADEFA117EF8C33A2A5329E6C5E2B6386E42E94D368CD955CB978199AC51263",
+                      "sha256":  "E7CA0F38CAB076A83006000CE5FD9702478C1CA2EAFBEDCBE7571031668D1CC2",
+                      "bytes":  6779
+                  },
+                  {
+                      "path":  "NEXT_TASK.md",
+                      "status":  "modified",
+                      "beforeSha256":  "5EE57D007410F95A7CAFA1C771FBB9789A9DF8C045D59DDEE1D34276726A5098",
+                      "sha256":  "4A3D189102F526EEC91D42DDB8E9382A7E301A505342D9B6D5631EFE9FD3E74E",
+                      "bytes":  2088
+                  },
+                  {
+                      "path":  "AGENTS.md",
+                      "status":  "modified",
+                      "beforeSha256":  "43973E9E8A863FB2DED23F716362B712E1D6C90D204FF1B9918663ADA271D997",
+                      "sha256":  "098E812C23C95017DFAD508A7D5C22D757964D8C49568D3B5A549BDDF4D5BBD1",
+                      "bytes":  2811
+                  },
+                  {
+                      "path":  "Assets/Merchant/Features/ShopFoundation/Editor/ShopRelicVisualImporter.cs",
+                      "status":  "added",
+                      "beforeSha256":  null,
+                      "sha256":  "02AF43A95E358CFEB23CF264C2DA8472B0BC446435B3FBC6761911A3FAC1A416",
+                      "bytes":  1792
+                  },
+                  {
+                      "path":  "Assets/Merchant/Features/ShopFoundation/Editor/ShopRelicVisualImporter.cs.meta",
+                      "status":  "added",
+                      "beforeSha256":  null,
+                      "sha256":  "ACD540AE937DA2FB85B945DFBD2326D19269BED6195EFE1E063052949FF98400",
+                      "bytes":  59
+                  },
+                  {
+                      "path":  "Assets/Merchant/Data/Shop/Sheets/relic_visuals.csv",
+                      "status":  "added",
+                      "beforeSha256":  null,
+                      "sha256":  "4C838D2799024A7EACB932E5DA49D7B1409047126837A6DFAABBD914580A56F4",
+                      "bytes":  99
+                  },
+                  {
+                      "path":  "Assets/Merchant/Data/Shop/Sheets/relic_visuals.csv.meta",
+                      "status":  "added",
+                      "beforeSha256":  null,
+                      "sha256":  "F220AAADE6023A200725639F9FB6137C75E7A80769C71766AF2F7A4AB050BC79",
+                      "bytes":  158
+                  },
+                  {
+                      "path":  "Docs/CONTENT_SPEC_CHANGE_PLAN.md",
+                      "status":  "added",
+                      "beforeSha256":  null,
+                      "sha256":  "9315D1C25527569F7C0501497F47A74F836543F32F788D6E9F7C4890FB61B290",
+                      "bytes":  1421
+                  },
+                  {
+                      "path":  "Docs/CONTENT_DATA_SCHEMA.md",
+                      "status":  "added",
+                      "beforeSha256":  null,
+                      "sha256":  "1D7F68ADD69C3BCED402FE041B74ADEFC46C70F242C2091821F659E8F39A653F",
+                      "bytes":  4635
+                  },
+                  {
+                      "path":  "Docs/CONTENT_CHANGE_PLAYBOOK.md",
+                      "status":  "added",
+                      "beforeSha256":  null,
+                      "sha256":  "25348F118469C0C5E328EB571A462CD1206C7F690B014BCF49449AAEB532C449",
+                      "bytes":  4507
+                  },
+                  {
+                      "path":  "Docs/CONTENT_EVENT_BINDINGS.md",
+                      "status":  "added",
+                      "beforeSha256":  null,
+                      "sha256":  "62033FE9C84D3AC6F98B26C89B51104395F32F7DA916BEBA021CDB9F19A4BC13",
+                      "bytes":  2776
+                  },
+                  {
+                      "path":  "Docs/CONTENT_SYSTEM_MAP.md",
+                      "status":  "added",
+                      "beforeSha256":  null,
+                      "sha256":  "4C67D9EE049786244D64AD1C3E2A2E1E57C5E0227978D2B2799456E529B1A2D1",
+                      "bytes":  2875
+                  },
+                  {
+                      "path":  "Docs/CONTENT_HANDOFF_TEMPLATE.md",
+                      "status":  "added",
+                      "beforeSha256":  null,
+                      "sha256":  "8053AB3B455D76462BC4D691379A3D9B8EAE4BA38945CC358E3AC0566F7DA3F7",
+                      "bytes":  1306
+                  },
+                  {
+                      "path":  "Docs/CONTENT_SPEC_STATUS.md",
+                      "status":  "added",
+                      "beforeSha256":  null,
+                      "sha256":  "4CAA5B6DE9693AC0D7F0E9401A990D904C03FBF421875EA9758B555C22685F36",
+                      "bytes":  2234
+                  },
+                  {
+                      "path":  "Tools/GITHUB_BACKUP.md",
+                      "status":  "added",
+                      "beforeSha256":  null,
+                      "sha256":  "D564CA771CE3EE3CA768803F188C96D18ADCC577240DE6446D1389D0E65F7B2B",
+                      "bytes":  1706
+                  }
+              ],
+    "purpose":  "content extension specification and minimal bindings",
+    "version":  1
+}

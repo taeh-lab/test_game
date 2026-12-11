@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-11 KST",
+  "connection": "existing local Unity MCP via Invoke-UnityMcp.ps1",
+  "unity": "6000.6.12f1",
+  "compiling": false,
+  "scriptCompilationFailed": false,
+  "playStarted": false,
+  "previousPlayStopped": true,
+  "activeScene": "Assets/Merchant/Audio/Ambience/MerchantAudioPack/SynthesisLab/Generated/Scenes/AudioSynthesisLab.unity",
+  "sceneDirty": false,
+  "import": {
+    "products": 3,
+    "relics": 5,
+    "nodes": 6,
+    "icons": 1,
+    "cues": 5,
+    "allAudioBound": true,
+    "sourceHash": "bf35e816aedb5ea04cde7c62eadda8fef0dfc8eb2eeb71113a4cebc1f9344e0f"
+  },
+  "memoryConfiguration": {
+    "rootPurchased": true,
+    "relicPurchased": true,
+    "equipped": true,
+    "remainingPoints": 0,
+    "usedCapacity": 1,
+    "startingGold": 115,
+    "sourceStartingGold": 100
+  },
+  "negativeBindingReads": {
+    "missingSpriteRejected": true,
+    "unsupportedEventRejected": true
+  },
+  "reimport": {
+    "sourceHashStable": true,
+    "iconPreserved": true
+  },
+  "previewScene": {
+    "path": "Assets/Merchant/Scenes/Shop/MerchantShop.unity",
+    "applications": 1,
+    "presenters": 1,
+    "presenterBound": true,
+    "missingScripts": 0,
+    "missingReferences": 0
+  },
+  "notRun": [
+    "Play",
+    "audio listening",
+    "user save access",
+    "disk purchase and restart verification",
+    "full test suite",
+    "build",
+    "snapshot"
+  ],
+  "inspectorSnippetCorrection": "Replaced obsolete objectReferenceInstanceIDValue with objectReferenceEntityIdValue; snippet then passed."
+}

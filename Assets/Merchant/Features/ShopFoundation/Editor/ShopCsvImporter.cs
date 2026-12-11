@@ -49,6 +49,7 @@ namespace Merchant.Features.ShopFoundation.Editor
             var cues=File.Exists(Path.Combine(Sheets,"feedback.csv"))?ShopCueImporter.Read(rows):null;
             var notices=rows("notice",new[]{"id","name","text","mark","scar"});if(notices.Count!=1)throw new InvalidDataException("Exactly one notice is supported in this foundation");
             var n=notices[0];d.notice=new NoticeRow{id=n["id"],name=n["name"],text=n["text"],mark=n["mark"],scar=Bool(n["scar"])};
+            var relicVisuals=ShopRelicVisualImporter.Read(d,rows);
             d.sourceHash=ShopSaveStore.Hash(string.Join("\n",texts));d.Validate();
             var bindings=d.products.Select(p=>p.icon).Distinct(StringComparer.Ordinal).Select(path=>{
                 if(!path.StartsWith("Assets/Merchant/Art/",StringComparison.Ordinal)||path.Contains(".."))throw new InvalidDataException("Icon path must remain in Merchant/Art");
@@ -58,7 +59,7 @@ namespace Merchant.Features.ShopFoundation.Editor
             Folder("Assets/Merchant/Data/Shop/Generated");var asset=AssetDatabase.LoadAssetAtPath<ShopCatalog>(Output);
             if(!asset){asset=ScriptableObject.CreateInstance<ShopCatalog>();asset.database=d;asset.sprites=bindings;AssetDatabase.CreateAsset(asset,Output);}
             else{asset.database=d;asset.sprites=bindings;EditorUtility.SetDirty(asset);AssetDatabase.SaveAssetIfDirty(asset);}
-            if(cues!=null)ShopCueImporter.Commit(cues,d.sourceHash);Merchant.Features.Progression.Editor.ProgressionAssets.Sync(d);return asset;
+            if(cues!=null)ShopCueImporter.Commit(cues,d.sourceHash);Merchant.Features.Progression.Editor.ProgressionAssets.Sync(d,relicVisuals);return asset;
         }
         public static void Folder(string path){if(AssetDatabase.IsValidFolder(path))return;var parent=Path.GetDirectoryName(path).Replace('\\','/');Folder(parent);if(string.IsNullOrEmpty(AssetDatabase.CreateFolder(parent,Path.GetFileName(path))))throw new IOException(path);}
         static int Int(string value)=>int.Parse(value,NumberStyles.Integer,CultureInfo.InvariantCulture);

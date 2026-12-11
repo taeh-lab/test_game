@@ -1,2 +1,6 @@
 id,event,clip,volume,duration,pulse,cooldown
 appraisal.confirm,item.appraised,Assets/ThirdParty/Kenney/UIPack/Sounds/tap-a.ogg,0.3,0.22,0.12,0.1
+trade.purchase,trade.purchased,Assets/Merchant/Audio/Ambience/MerchantAudioPack/04_Trading/sfx_coin_drop_01.wav,0.3,0.22,0,0.1
+trade.sale,trade.sold,Assets/Merchant/Audio/Ambience/MerchantAudioPack/04_Trading/sfx_trade_success_01.wav,0.3,0.22,0,0.1
+notice.read,identity.notice_read,Assets/Merchant/Audio/Ambience/MerchantAudioPack/02_Documents/sfx_paper_open_01.wav,0.25,0.22,0,0.1
+progression.purchase,progression.purchased,Assets/Merchant/Audio/Ambience/MerchantAudioPack/06_Progression/sfx_unlock_01.wav,0.3,0.22,0,0.1
