@@ -1,0 +1,85 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7a656aecde22e4e4db0eeeed3596982a, type: 3}
+  m_Name: ProgressionTree
+  m_EditorClassIdentifier: Merchant.Progression::Merchant.Features.Progression.SkillTreeData
+  treeId: merchant.inheritance.v1
+  nodes:
+  - id: legacy_root
+    title: MERCHANT LEGACY
+    description: Begin the inheritance tree.
+    gridPosition: {x: -2, y: 0}
+    icon: {fileID: 0}
+    iconColor: {r: 1, g: 1, b: 1, a: 1}
+    previousNodeIds: []
+    maxLevel: 1
+    costs:
+    - currency: {fileID: 11400000, guid: 105c6b3de90e9874593750982558825a, type: 2}
+      baseAmount: 0
+      formula: 1
+    effects: []
+  - id: starter_purse
+    title: STARTER PURSE
+    description: Starting gold +20 per level when equipped.
+    gridPosition: {x: 0, y: 1}
+    icon: {fileID: 0}
+    iconColor: {r: 1, g: 1, b: 1, a: 1}
+    previousNodeIds:
+    - legacy_root
+    maxLevel: 2
+    costs:
+    - currency: {fileID: 11400000, guid: 105c6b3de90e9874593750982558825a, type: 2}
+      baseAmount: 1
+      formula: 1
+    effects: []
+  - id: frugal
+    title: FRUGAL SHOP
+    description: Living cost -20 percent when equipped.
+    gridPosition: {x: 0, y: 0}
+    icon: {fileID: 0}
+    iconColor: {r: 1, g: 1, b: 1, a: 1}
+    previousNodeIds:
+    - legacy_root
+    maxLevel: 1
+    costs:
+    - currency: {fileID: 11400000, guid: 105c6b3de90e9874593750982558825a, type: 2}
+      baseAmount: 1
+      formula: 1
+    effects: []
+  - id: lens_craft
+    title: APPRAISER LENS
+    description: Lens zoom x1.25 when equipped.
+    gridPosition: {x: 0, y: -1}
+    icon: {fileID: 0}
+    iconColor: {r: 1, g: 1, b: 1, a: 1}
+    previousNodeIds:
+    - legacy_root
+    maxLevel: 1
+    costs:
+    - currency: {fileID: 11400000, guid: 105c6b3de90e9874593750982558825a, type: 2}
+      baseAmount: 1
+      formula: 1
+    effects: []
+  - id: silver_scales
+    title: SILVER SCALES
+    description: Sale price +10 percent. Existing ownership is preserved.
+    gridPosition: {x: 2, y: 1}
+    icon: {fileID: 0}
+    iconColor: {r: 1, g: 1, b: 1, a: 1}
+    previousNodeIds:
+    - starter_purse
+    maxLevel: 1
+    costs:
+    - currency: {fileID: 11400000, guid: 105c6b3de90e9874593750982558825a, type: 2}
+      baseAmount: 1
+      formula: 1
+    effects: []

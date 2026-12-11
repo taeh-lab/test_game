@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a9dd0dfbfff2c8c46b0981e963e50313, type: 3}
+  m_Name: Charm
+  m_EditorClassIdentifier: Merchant.Trading::Merchant.Features.Trading.TradeProductDefinition
+  definitionId: p3_charm
+  displayName: GREEN CHARM
+  description: Sample GREEN CHARM. Fixed test prices; no hidden appraisal or save data.
+  icon: {fileID: 21300000, guid: 509a8df73e59cf24bade308225507203, type: 3}
+  purchasePrice: 40
+  salePrice: 60

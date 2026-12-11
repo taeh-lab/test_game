@@ -1,0 +1,38 @@
+{
+    "version": 1,
+    "seed": 903,
+    "variants": 2,
+    "id": "wood_rub",
+    "seconds": 1.5,
+    "pitchVariation": 0.03500000014901161,
+    "timingVariation": 0.006000000052154064,
+    "layers": [
+        {
+            "source": "wood_friction",
+            "delay": 0.019999999552965164,
+            "gain": 1.0,
+            "pitch": 0.8999999761581421,
+            "highpass": 140.0,
+            "lowpass": 4200.0,
+            "duration": 0.0
+        },
+        {
+            "source": "brown_noise",
+            "delay": 0.019999999552965164,
+            "gain": 0.1599999964237213,
+            "pitch": 1.0,
+            "highpass": 65.0,
+            "lowpass": 700.0,
+            "duration": 1.149999976158142
+        },
+        {
+            "source": "wood_knock",
+            "delay": 0.0,
+            "gain": 0.14000000059604645,
+            "pitch": 0.800000011920929,
+            "highpass": 80.0,
+            "lowpass": 2000.0,
+            "duration": 0.0
+        }
+    ]
+}

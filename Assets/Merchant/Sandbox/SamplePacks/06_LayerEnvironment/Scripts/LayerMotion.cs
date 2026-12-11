@@ -1,0 +1,2 @@
+using UnityEngine;
+namespace Shop2D.M06_LayerEnvironment { public class LayerMotion:MonoBehaviour { public Vector2 amount=new Vector2(.2f,.1f), drift; Vector3 origin; void OnEnable(){origin=transform.localPosition;} void LateUpdate(){var p=global::Shop2D.PointerInput.Position; var n=new Vector2(p.x/Mathf.Max(1,Screen.width)-.5f,p.y/Mathf.Max(1,Screen.height)-.5f); transform.localPosition=origin+(Vector3)(Vector2.Scale(n,amount)+drift*Mathf.Sin(Time.time));} } }

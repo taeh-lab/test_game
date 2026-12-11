@@ -1,0 +1,29 @@
+{
+    "date":  "2026-12-11 KST",
+    "originalSceneHashesPreserved":  true,
+    "livingCost":  15,
+    "missingScripts":  0,
+    "latestState":  "Docs/P5_DAYCYCLE_STATE.md",
+    "connection":  "Existing local Unity-MCP server, restarted with existing port and auth settings",
+    "maxOwnedItems":  6,
+    "unity":  "6000.6.12f1",
+    "configurationError":  null,
+    "scriptCompilationFailed":  false,
+    "dayTemplates":  1,
+    "repeatLastDay":  true,
+    "manualInstructions":  "Assets/Merchant/Features/DayCycle/README.md",
+    "notImplemented":  [
+                           "Save/load",
+                           "Inheritance",
+                           "Food/health"
+                       ],
+    "endAndNextButtonsConnected":  true,
+    "oldControllerDisabled":  true,
+    "validation":  "Compilation and serialized wiring only. No automatic Play, tests, capture, build or snapshot.",
+    "startingGold":  100,
+    "scene":  "Assets/Merchant/Scenes/Integration/P5_DailyShop.unity",
+    "existingFilesModified":  [
+
+                              ],
+    "customerPresenterConnected":  true
+}

@@ -1,0 +1,46 @@
+# Track Unity source roots only.
+/*
+!/.gitignore
+!/Assets/
+!/Packages/
+!/ProjectSettings/
+!/README.md
+!/.gitattributes
+
+# Unity generated and local-only files.
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+[Rr]ecordings/
+.vs/
+.idea/
+.vscode/
+*.csproj
+*.sln
+*.slnx
+*.user
+*.suo
+*.pidb
+*.booproj
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
+
+# Credentials and developer-local files.
+.env
+.env.*
+!.env.example
+*.pem
+*.pfx
+*.p12
+*.key
+credentials.json
+secrets.json
+auth.json
+.codex/

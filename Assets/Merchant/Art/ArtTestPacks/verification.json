@@ -1,0 +1,55 @@
+{
+    "unityVersion": "6000.6.12f1",
+    "compilationFailed": false,
+    "playModeExecuted": false,
+    "scenes": [
+        {
+            "scene": "Assets/Merchant/Art/ArtTestPacks/Generated/Scenes/06_LayerSpace.unity",
+            "objects": 86,
+            "missingScripts": 0,
+            "missingReferences": 0,
+            "brokenButtons": 0,
+            "issues": []
+        },
+        {
+            "scene": "Assets/Merchant/Art/ArtTestPacks/Generated/Scenes/07_Weather.unity",
+            "objects": 97,
+            "missingScripts": 0,
+            "missingReferences": 0,
+            "brokenButtons": 0,
+            "issues": []
+        },
+        {
+            "scene": "Assets/Merchant/Art/ArtTestPacks/Generated/Scenes/07B_UrpLighting.unity",
+            "objects": 23,
+            "missingScripts": 0,
+            "missingReferences": 0,
+            "brokenButtons": 0,
+            "issues": []
+        },
+        {
+            "scene": "Assets/Merchant/Art/ArtTestPacks/Generated/Scenes/08_Characters.unity",
+            "objects": 102,
+            "missingScripts": 0,
+            "missingReferences": 0,
+            "brokenButtons": 0,
+            "issues": []
+        },
+        {
+            "scene": "Assets/Merchant/Art/ArtTestPacks/Generated/Scenes/09_ObjectUi.unity",
+            "objects": 169,
+            "missingScripts": 0,
+            "missingReferences": 0,
+            "brokenButtons": 0,
+            "issues": []
+        },
+        {
+            "scene": "Assets/Merchant/Art/ArtTestPacks/Generated/Scenes/10_AssembledShowcase.unity",
+            "objects": 206,
+            "missingScripts": 0,
+            "missingReferences": 0,
+            "brokenButtons": 0,
+            "issues": []
+        }
+    ]
+}

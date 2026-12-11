@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cd3ec4e092b05cb4c90838899a8ac1e5, type: 3}
+  m_Name: FeedbackCues
+  m_EditorClassIdentifier: Merchant.Shop.Presentation::Merchant.Features.ShopFoundation.FeedbackCueCatalog
+  sourceHash: 3f9b7e467336efc0104fdf66ea2eb547d98f409c8fe5fa74f01e6fb9a8fcc79c
+  cues:
+  - id: appraisal.confirm
+    eventName: item.appraised
+    clip: {fileID: 8300000, guid: 324108c905627be44b3abf9141e40591, type: 3}
+    volume: 0.3
+    duration: 0.22
+    pulse: 0.12
+    cooldown: 0.1

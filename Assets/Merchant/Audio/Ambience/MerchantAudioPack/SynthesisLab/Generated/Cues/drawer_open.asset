@@ -1,0 +1,47 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 36277da76e6342c419a22b09474c332e, type: 3}
+  m_Name: drawer_open
+  m_EditorClassIdentifier: Merchant.AudioSynthesisLab::Merchant.AudioSynthesisLab.AudioCue
+  cueId: drawer_open
+  seconds: 1.8
+  variations:
+  - label: v01
+    baked: {fileID: 8300000, guid: e4b4b70c3cc200e4eab808f425edb6e3, type: 3}
+    layers:
+    - sourceId: wood_knock
+      clip: {fileID: 8300000, guid: 3abb4504853c1b548a13af684567e205, type: 3}
+      delay: 0
+    - sourceId: wood_friction
+      clip: {fileID: 8300000, guid: 9c6bad67539b24e4da91e6ff07738bda, type: 3}
+      delay: 0.078
+    - sourceId: triangle_220
+      clip: {fileID: 8300000, guid: bf9bfb3a7d63e014787ee995389f35e3, type: 3}
+      delay: 0.206
+    - sourceId: wood_knock
+      clip: {fileID: 8300000, guid: 22ff28d31ef6e7841a0d92e732bef172, type: 3}
+      delay: 1.358
+  - label: v02
+    baked: {fileID: 8300000, guid: 6734deb141a0f1c4d8cf79cf338c9655, type: 3}
+    layers:
+    - sourceId: wood_knock
+      clip: {fileID: 8300000, guid: 25229d190dfc68047ad05caff7665ea1, type: 3}
+      delay: 0.002
+    - sourceId: wood_friction
+      clip: {fileID: 8300000, guid: eb6b48b695404644ea39cfa637c28425, type: 3}
+      delay: 0.085
+    - sourceId: triangle_220
+      clip: {fileID: 8300000, guid: 1e7d23518b2a5574285681f7713e5001, type: 3}
+      delay: 0.202
+    - sourceId: wood_knock
+      clip: {fileID: 8300000, guid: 57413927000b1ef49ae5350863a8b3d9, type: 3}
+      delay: 1.362

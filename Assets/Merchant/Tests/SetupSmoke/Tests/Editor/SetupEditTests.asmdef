@@ -1,0 +1,1 @@
+{"name":"LastForge.SetupEditTests","references":["LastForge.SetupSmoke"],"includePlatforms":["Editor"],"optionalUnityReferences":["TestAssemblies"]}

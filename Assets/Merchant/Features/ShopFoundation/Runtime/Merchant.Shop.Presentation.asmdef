@@ -1,0 +1,1 @@
+{"name":"Merchant.Shop.Presentation","rootNamespace":"Merchant.Features.ShopFoundation","references":["Merchant.Shop.Domain","Unity.InputSystem","UnityEngine.UI"]}

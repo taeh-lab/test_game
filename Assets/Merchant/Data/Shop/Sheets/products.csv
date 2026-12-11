@@ -1,0 +1,4 @@
+id,name,icon,buy,sell,claimed,fake,finding
+key,BRASS KEY,Assets/Merchant/Art/MerchantUI/icon_key.png,30,5,45,true,"Shallow maker's mark; worn edges reveal cheap alloy."
+charm,GREEN CHARM,Assets/Merchant/Art/MerchantUI/icon_star.png,40,60,60,false,The material and maker's mark are consistent.
+letter,SEALED LETTER,Assets/Merchant/Art/MerchantUI/paper_folded.png,20,35,35,false,The seal and paper are consistent.

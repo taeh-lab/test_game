@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7b9153adff14d05428f7fe795e3636dc, type: 3}
+  m_Name: ProgressionUI
+  m_EditorClassIdentifier: Merchant.Progression::Merchant.Features.Progression.SkillTreeUIConfig
+  layout: {fileID: 11400000, guid: 75faaf0ab2371aa4fb825498a1d700c2, type: 2}
+  nodeButtonPrefab: {fileID: 588706118636905044, guid: abf3a3cb0a9690b4cb1289676c5d5e1d, type: 3}
+  connectionLinePrefab: {fileID: 7091591444251598357, guid: c500e54090cb90149a3f6cb725723a38, type: 3}
+  connectionThickness: 4
+  cellSize: {x: 210, y: 110}
+  spacing: {x: 40, y: 60}
+  lockedColor: {r: 0.17, g: 0.23, b: 0.21, a: 1}
+  availableColor: {r: 0.32, g: 0.47, b: 0.36, a: 1}
+  maxedColor: {r: 0.65, g: 0.48, b: 0.22, a: 1}

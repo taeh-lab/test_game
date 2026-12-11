@@ -1,0 +1,1 @@
+{"name":"Merchant.Identity","rootNamespace":"Merchant.Features.Identity","references":["Merchant.Core","Merchant.Appraisal","Merchant.GameFlow","Merchant.DayCycle","Merchant.Trading","Merchant.ItemInteraction","Unity.InputSystem","UnityEngine.UI"]}

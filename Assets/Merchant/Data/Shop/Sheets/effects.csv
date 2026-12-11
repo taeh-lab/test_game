@@ -1,0 +1,3 @@
+id,source,stat,operation,value,tool,product,action,stacking,max_stacks,lifetime
+lens_focus,runtime,tool_zoom,multiply,1.25,lens,,appraise,unique,1,run
+lens_inheritance,relic.lens_craft,tool_zoom,multiply,1.25,lens,,appraise,unique,1,run

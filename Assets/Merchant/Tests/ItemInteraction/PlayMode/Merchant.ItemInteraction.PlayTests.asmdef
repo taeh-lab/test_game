@@ -1,0 +1,1 @@
+{"name":"Merchant.ItemInteraction.PlayTests","references":["Merchant.Core","Merchant.ItemInteraction","Unity.InputSystem","UnityEngine.UI"],"optionalUnityReferences":["TestAssemblies"]}

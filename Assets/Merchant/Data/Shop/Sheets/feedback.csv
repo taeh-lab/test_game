@@ -1,0 +1,2 @@
+id,event,clip,volume,duration,pulse,cooldown
+appraisal.confirm,item.appraised,Assets/ThirdParty/Kenney/UIPack/Sounds/tap-a.ogg,0.3,0.22,0.12,0.1

@@ -1,0 +1,6 @@
+id,source,stat,operation,value
+hard_cost,difficulty.hard,living_cost,percent,50
+hard_buy,difficulty.hard,buy_price,percent,20
+silver_sale,relic.silver_scales,sell_price,percent,10
+frugal_cost,relic.frugal,living_cost,percent,-20
+purse_start,relic.starter_purse,starting_gold,flat,20

@@ -1,0 +1,6 @@
+id,name,description,relic,prerequisites,max_level,cost,capacity,x,y
+legacy_root,MERCHANT LEGACY,Begin the inheritance tree.,,,1,0,0,-2,0
+starter_purse,STARTER PURSE,Starting gold +20 per level when equipped.,starter_purse,legacy_root,2,1,2,0,1
+frugal,FRUGAL SHOP,Living cost -20 percent when equipped.,frugal,legacy_root,1,1,2,0,0
+lens_craft,APPRAISER LENS,Lens zoom x1.25 when equipped.,lens_craft,legacy_root,1,1,2,0,-1
+silver_scales,SILVER SCALES,Sale price +10 percent. Existing ownership is preserved.,silver_scales,starter_purse,1,1,1,2,1

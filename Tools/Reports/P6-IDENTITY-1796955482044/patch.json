@@ -1,0 +1,297 @@
+{
+    "version":  1,
+    "files":  [
+                  {
+                      "sha256":  "21d312a31ba9f428bcdbc44c16225d81bb9ae8abf4b1d15904bf337d2bc73289",
+                      "path":  "Assets/Merchant/Data/Identity.meta"
+                  },
+                  {
+                      "sha256":  "8e7e9b9c188953232a9dee1196fc24191768dcf44066d332bc9c295186b18dc1",
+                      "path":  "Assets/Merchant/Data/Identity/AppraisalCatalog.asset"
+                  },
+                  {
+                      "sha256":  "74051c0edea2ef554380bd0db10c9624764931fb24eb4e0cb730bbb9bfc1b42b",
+                      "path":  "Assets/Merchant/Data/Identity/AppraisalCatalog.asset.meta"
+                  },
+                  {
+                      "sha256":  "96297086b613f62c20fe32e1835edb257dadaf1ce3bf7aa05466fed1dcf93be8",
+                      "path":  "Assets/Merchant/Data/Identity/Customers.meta"
+                  },
+                  {
+                      "sha256":  "16a505a1d2b755f89c2fd731f937ba0e0da9e392d6f9a6b9d0866edd61aa587b",
+                      "path":  "Assets/Merchant/Data/Identity/Customers/Customer_00.asset"
+                  },
+                  {
+                      "sha256":  "39fd3b9b307d403dca8894dcba425d3d1584f764fef719a797b33eba189c212a",
+                      "path":  "Assets/Merchant/Data/Identity/Customers/Customer_00.asset.meta"
+                  },
+                  {
+                      "sha256":  "542de13c3027dffd83298f762c00b42a5238900abc2e2c902fefcf5ef31316b5",
+                      "path":  "Assets/Merchant/Data/Identity/Customers/Customer_01.asset"
+                  },
+                  {
+                      "sha256":  "9038e97aa82065803e38d3e41ce00ae0913e9ec0c890c96430fff529366c702e",
+                      "path":  "Assets/Merchant/Data/Identity/Customers/Customer_01.asset.meta"
+                  },
+                  {
+                      "sha256":  "f0497a28a21ec0252952d8eade0b9fb3746951d09d8e0d76c177c39690d14865",
+                      "path":  "Assets/Merchant/Data/Identity/Customers/Suspect.asset"
+                  },
+                  {
+                      "sha256":  "77e6d44aa5d976a1096d6426cb3d6dcdec2abfffd696a3b592f309d23660e389",
+                      "path":  "Assets/Merchant/Data/Identity/Customers/Suspect.asset.meta"
+                  },
+                  {
+                      "sha256":  "6a3095df9c59578f55bab279e69b883b9a6f8ccf01e603a9b7521007bf2490a6",
+                      "path":  "Assets/Merchant/Data/Identity/GameRun.asset"
+                  },
+                  {
+                      "sha256":  "d2dcd14792cd9d83df36a4f1452d3fbc7aa8003324baff3f70ba66cc95a8d57b",
+                      "path":  "Assets/Merchant/Data/Identity/GameRun.asset.meta"
+                  },
+                  {
+                      "sha256":  "bba3070edf6af973e1f92b96eaa42a46dfd15e40a20c6edacc7276e2ddec3d20",
+                      "path":  "Assets/Merchant/Data/Identity/IdentityCatalog.asset"
+                  },
+                  {
+                      "sha256":  "3c80bacc96d679e5c61eb014a90d7b4ed0b87da4c6da0507ce45f1daf6ed76cf",
+                      "path":  "Assets/Merchant/Data/Identity/IdentityCatalog.asset.meta"
+                  },
+                  {
+                      "sha256":  "fc1da0caf4224c2d1bd7e78123cb8346a5f6b3fc9f0496dab58c3c1c5aafb1cb",
+                      "path":  "Assets/Merchant/Data/Identity/MagnifyingLens.asset"
+                  },
+                  {
+                      "sha256":  "37080567dca84db7685671cd5701c596354e24949f2344e6433cccc33d82beae",
+                      "path":  "Assets/Merchant/Data/Identity/MagnifyingLens.asset.meta"
+                  },
+                  {
+                      "sha256":  "73f7343e4cecc15bb5a5f5ee409580980e5136aa5536de025d129f00a31a8d1b",
+                      "path":  "Assets/Merchant/Data/Identity/Products.meta"
+                  },
+                  {
+                      "sha256":  "22e40445fda99f4fea9a06bef614cb4ba6fa68472672c1050989c064bfbb370f",
+                      "path":  "Assets/Merchant/Data/Identity/Products/Product_00.asset"
+                  },
+                  {
+                      "sha256":  "11381b492bfaab8396acf59d678128b2b09a731f5c0ddb93435b8bc0be980911",
+                      "path":  "Assets/Merchant/Data/Identity/Products/Product_00.asset.meta"
+                  },
+                  {
+                      "sha256":  "43d6dd70cba7043afe6bc0884ab978398bb68f642cb0ec9460579565d21aa9c4",
+                      "path":  "Assets/Merchant/Data/Identity/Products/Product_01.asset"
+                  },
+                  {
+                      "sha256":  "55f5a8d4c5cb22751c5b2bba00b8a5a3dbd9de9fcfa6788f60a4582e7e95386b",
+                      "path":  "Assets/Merchant/Data/Identity/Products/Product_01.asset.meta"
+                  },
+                  {
+                      "sha256":  "8fa2bb156ac14033db3937766bbc9fc5abd542fe39f6bb5884a697d34949996a",
+                      "path":  "Assets/Merchant/Data/Identity/Products/Product_02.asset"
+                  },
+                  {
+                      "sha256":  "0915d1bfa1cd1995fff0566a4d2fabcee1e9b90515a31e1002ac31d91333f845",
+                      "path":  "Assets/Merchant/Data/Identity/Products/Product_02.asset.meta"
+                  },
+                  {
+                      "sha256":  "6cf8ed2ec81478b2703062faadf8d2bf97fe5d79a7285dbeee65df09b1a3428c",
+                      "path":  "Assets/Merchant/Data/Identity/Progression.asset"
+                  },
+                  {
+                      "sha256":  "6fcdf41a2ff1512b2fa4b49a796ca3cf8a9393b51cd0b243f2abe97f2e34e965",
+                      "path":  "Assets/Merchant/Data/Identity/Progression.asset.meta"
+                  },
+                  {
+                      "sha256":  "038f597fbfd20a4e88f4a62682022e5b60185e014b40fd1d9103f9587ea7ec1f",
+                      "path":  "Assets/Merchant/Data/Identity/Scenarios.meta"
+                  },
+                  {
+                      "sha256":  "65ba9f3492576f558b974abe645a6bc1cad77f13b68e3af40f99b69ff67f95e6",
+                      "path":  "Assets/Merchant/Data/Identity/Scenarios/Day_00.asset"
+                  },
+                  {
+                      "sha256":  "a4afc7edf02fc16a8d406b7317801b758cebdf26d9bc3dc9e5dff72b4b10f41b",
+                      "path":  "Assets/Merchant/Data/Identity/Scenarios/Day_00.asset.meta"
+                  },
+                  {
+                      "sha256":  "4e69d45e3cecc9520c2c5c488d461c0bf1637e1c1ab514ea6366ef1ba1e927d0",
+                      "path":  "Assets/Merchant/Data/Identity/Visitors.meta"
+                  },
+                  {
+                      "sha256":  "3006cbc9e04e20b3091443310a60cf5b48814a6cb8433aed8c790b0a55726b8f",
+                      "path":  "Assets/Merchant/Data/Identity/Visitors/Suspect.asset"
+                  },
+                  {
+                      "sha256":  "86f510de48a06835c0ccc5d45e9927d91a9ff7227072cc3bbdf2a9bc0283658e",
+                      "path":  "Assets/Merchant/Data/Identity/Visitors/Suspect.asset.meta"
+                  },
+                  {
+                      "sha256":  "cf1fc2d001112ef78e71b1ff1ba2083e3f78a665a4df961a5442b642f3d76699",
+                      "path":  "Assets/Merchant/Data/Identity/Visitors/Visitor_00.asset"
+                  },
+                  {
+                      "sha256":  "333a428babed61d886b73899f88606d6d037de6ba526edc8f68ec028a6d46a59",
+                      "path":  "Assets/Merchant/Data/Identity/Visitors/Visitor_00.asset.meta"
+                  },
+                  {
+                      "sha256":  "58f2c046a4f311585d314ecd999237cb83914260417b9dedf92111870071dac9",
+                      "path":  "Assets/Merchant/Data/Identity/Visitors/Visitor_01.asset"
+                  },
+                  {
+                      "sha256":  "96081417b2e9932742abc6a1d4517c2e3d213700f6ef0f2a4bd010a7f91df1b0",
+                      "path":  "Assets/Merchant/Data/Identity/Visitors/Visitor_01.asset.meta"
+                  },
+                  {
+                      "sha256":  "85c3ad155f82d8e6cfa676170eeb7099817ae1fcab1dbe86f8598dd3c4ea593f",
+                      "path":  "Assets/Merchant/Data/Identity/WantedNotice.asset"
+                  },
+                  {
+                      "sha256":  "d72821352905fd25938e5d0a615c923fed1c621d0de84e32d208f9c3f8c1ccc8",
+                      "path":  "Assets/Merchant/Data/Identity/WantedNotice.asset.meta"
+                  },
+                  {
+                      "sha256":  "f89969c448920fa1cc7ab7d6d3019011a86ec949de2f8d4ab7433710cc609920",
+                      "path":  "Assets/Merchant/Features/Identity.meta"
+                  },
+                  {
+                      "sha256":  "095be516bcf114a2fdec1bb14aa2e7b18c778cd765c7a321d0c104d1ea5c0011",
+                      "path":  "Assets/Merchant/Features/Identity/Editor.meta"
+                  },
+                  {
+                      "sha256":  "15c269f7a3a26402a27470542dd17ef837f8e481a07560e06e88f8888e9b0404",
+                      "path":  "Assets/Merchant/Features/Identity/Editor/BuildIdentityShop.cs"
+                  },
+                  {
+                      "sha256":  "4c71740cd6579969bd353547914b2ce2a992593c50aa3d9442ca90450af507e8",
+                      "path":  "Assets/Merchant/Features/Identity/Editor/BuildIdentityShop.cs.meta"
+                  },
+                  {
+                      "sha256":  "547d437adb15f5c294189dd9160ab5ec78b90f49575ee4519b3939493abdabf2",
+                      "path":  "Assets/Merchant/Features/Identity/README.md"
+                  },
+                  {
+                      "sha256":  "e6d5a52a71bd5f6122bda6555162c53c5ea7442d35d970d9c0a924270bb1b0df",
+                      "path":  "Assets/Merchant/Features/Identity/README.md.meta"
+                  },
+                  {
+                      "sha256":  "c8c4e4ceaa10693f539153ea79adc3f1671fbdbed21155bb28bc4914a1aed658",
+                      "path":  "Assets/Merchant/Features/Identity/Runtime.meta"
+                  },
+                  {
+                      "sha256":  "6c3a428ddc731cd6463ba26f7a922cb97235c8eca0d23ca16dd33b3c45caea96",
+                      "path":  "Assets/Merchant/Features/Identity/Runtime/IdentityCatalog.cs"
+                  },
+                  {
+                      "sha256":  "05be986d16ba3339ae172ecd621abaeaaed42a478f1c5eb957b93f6cdd2c23e8",
+                      "path":  "Assets/Merchant/Features/Identity/Runtime/IdentityCatalog.cs.meta"
+                  },
+                  {
+                      "sha256":  "e00d27c1056f0a4442bb260fb2a5848e764810c58d34b095063fbeb0820ff6db",
+                      "path":  "Assets/Merchant/Features/Identity/Runtime/IdentityGame.cs"
+                  },
+                  {
+                      "sha256":  "4b578314853ade739436ced13954568ff5b897ce228436cf2015fcc5bab5d34a",
+                      "path":  "Assets/Merchant/Features/Identity/Runtime/IdentityGame.cs.meta"
+                  },
+                  {
+                      "sha256":  "aa3334b47e97b85f2ce0b84be9dc6ed412e7c52666117610684e45464ca88a71",
+                      "path":  "Assets/Merchant/Features/Identity/Runtime/IdentityMenus.cs"
+                  },
+                  {
+                      "sha256":  "9669a0a00f48b152d3a90ffde9e390161a25b18e3027f6f7516dd9f909094d01",
+                      "path":  "Assets/Merchant/Features/Identity/Runtime/IdentityMenus.cs.meta"
+                  },
+                  {
+                      "sha256":  "1133ffc5aaf4bc1a2215927b04773ada9b1de828f7e63a205f0b43ba7ef48956",
+                      "path":  "Assets/Merchant/Features/Identity/Runtime/IdentityPortrait.cs"
+                  },
+                  {
+                      "sha256":  "32cb8efaa0a3faaf443a3a5586b44621d2b4d5711c0984aedf051a15390242d0",
+                      "path":  "Assets/Merchant/Features/Identity/Runtime/IdentityPortrait.cs.meta"
+                  },
+                  {
+                      "sha256":  "301a61247ab5e54c46542d13a73fa92d5e591758091a0e55cd084b90ed339a99",
+                      "path":  "Assets/Merchant/Features/Identity/Runtime/IdentityReviewPanel.cs"
+                  },
+                  {
+                      "sha256":  "2dc5cbb75745e78e02d4dd9b5dde2ac04c47d5d172d8f14d84ec4f904055ca22",
+                      "path":  "Assets/Merchant/Features/Identity/Runtime/IdentityReviewPanel.cs.meta"
+                  },
+                  {
+                      "sha256":  "072f345c4eab31341883a7f2fe5789e0431b23fd0c0e76606966e4fdea83450c",
+                      "path":  "Assets/Merchant/Features/Identity/Runtime/IdentityWorkbench.cs"
+                  },
+                  {
+                      "sha256":  "3ddbef5da4a10a4074ccef6b7ec48594d0ecf66eee8da6445f2948308bb2d3e0",
+                      "path":  "Assets/Merchant/Features/Identity/Runtime/IdentityWorkbench.cs.meta"
+                  },
+                  {
+                      "sha256":  "b4f047cdc5867d39e25e947a4f7cc8ad8301354e664f8f932a25e88355643281",
+                      "path":  "Assets/Merchant/Features/Identity/Runtime/Merchant.Identity.asmdef"
+                  },
+                  {
+                      "sha256":  "28a7149fa37cd0497bf4f9411fbe2f5ac21d081c7ffc76da94b24597e97ed249",
+                      "path":  "Assets/Merchant/Features/Identity/Runtime/Merchant.Identity.asmdef.meta"
+                  },
+                  {
+                      "sha256":  "fd518b96afb05408aaec67b2a2201ccbfb2c36f430c3098b1f26c55ce54b04a5",
+                      "path":  "Assets/Merchant/Features/Identity/Runtime/VisitorIdentityAppearance.cs"
+                  },
+                  {
+                      "sha256":  "99f2cdf171fb2ef578e3536de70e0d334ad087de99c339eb72639d481181a921",
+                      "path":  "Assets/Merchant/Features/Identity/Runtime/VisitorIdentityAppearance.cs.meta"
+                  },
+                  {
+                      "sha256":  "7d72beddd93bb703b5fb8f56a2391cf26cec7896f2fe995b941944d3735878f0",
+                      "path":  "Assets/Merchant/Features/Identity/Runtime/VisitorIdentityDefinition.cs"
+                  },
+                  {
+                      "sha256":  "7edbf36ced1fa4519fdd35882a5e6393ea027ae82f4ffe2af0adee38d6d2a887",
+                      "path":  "Assets/Merchant/Features/Identity/Runtime/VisitorIdentityDefinition.cs.meta"
+                  },
+                  {
+                      "sha256":  "c1227894a42f1ca1733fa26ca357e45fc1f258a2ca9ff6e81f3bea90e2249916",
+                      "path":  "Assets/Merchant/Features/Identity/Runtime/WantedNoticeDefinition.cs"
+                  },
+                  {
+                      "sha256":  "e6f8fe7b98f0788f6723d32e367c012796ce8c5dd4698bf41e1cc67b28c78910",
+                      "path":  "Assets/Merchant/Features/Identity/Runtime/WantedNoticeDefinition.cs.meta"
+                  },
+                  {
+                      "sha256":  "896a5b336ba6293dfff143e72e877f57479c3fae9d0ebda64e381b83d83d2d24",
+                      "path":  "Assets/Merchant/Prefabs/Identity.meta"
+                  },
+                  {
+                      "sha256":  "ada8c951d96601d590682de559d7f966a0a733b8a7c054ee72ba9ea2ccb6fe4d",
+                      "path":  "Assets/Merchant/Prefabs/Identity/IdentityPanel.prefab"
+                  },
+                  {
+                      "sha256":  "7e008edf240d91895398619a519da480c0f26576c1cdbff6e7628bdede8f7ef0",
+                      "path":  "Assets/Merchant/Prefabs/Identity/IdentityPanel.prefab.meta"
+                  },
+                  {
+                      "sha256":  "29d3f13e16a090af01cc4e1b5883986f21fa4904870020daa4fc2fa8cb89558d",
+                      "path":  "Assets/Merchant/Prefabs/Identity/Menus.prefab"
+                  },
+                  {
+                      "sha256":  "450938ba318512fe0391b78ffbc8d7ba9d5e05c45703d10634700b6a17a7e98b",
+                      "path":  "Assets/Merchant/Prefabs/Identity/Menus.prefab.meta"
+                  },
+                  {
+                      "sha256":  "8415d4a0d7b4398a66cc07c500d3279f65d13915c367ffe1bf09c5e465998bb5",
+                      "path":  "Assets/Merchant/Prefabs/Identity/SuspectCustomer.prefab"
+                  },
+                  {
+                      "sha256":  "ae9b11ce1628d4e9f46c49547bc46264457216c7de7e3f3ae1b1582e89678269",
+                      "path":  "Assets/Merchant/Prefabs/Identity/SuspectCustomer.prefab.meta"
+                  },
+                  {
+                      "sha256":  "f8c5c515e643e118f24d66637fecc8ff35489f020de81dbde178dfe140da936c",
+                      "path":  "Assets/Merchant/Scenes/Integration/P6_IdentityShop.unity"
+                  },
+                  {
+                      "sha256":  "9a472ceee416b3a56d415939e8f4e327e0fb1939533dbb52d11101377b4c5a68",
+                      "path":  "Assets/Merchant/Scenes/Integration/P6_IdentityShop.unity.meta"
+                  }
+              ]
+}

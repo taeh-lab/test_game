@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b054ecb5fab2a814e937624257ef552c, type: 3}
+  m_Name: AppraisalCatalog
+  m_EditorClassIdentifier: Merchant.Appraisal::Merchant.Features.Appraisal.AppraisalCatalog
+  tool: {fileID: 11400000, guid: fb879e02af21db24d876c4951aa66959, type: 2}
+  requireAppraisalBeforeSale: 1
+  entries:
+  - definitionId: p3_key
+    counterfeit: 1
+    claimedValue: 45
+    confirmedValue: 5
+    finding: The maker's stamp is shallow. Worn edges reveal cheap alloy.
+  - definitionId: p3_charm
+    counterfeit: 0
+    claimedValue: 60
+    confirmedValue: 60
+    finding: The maker's mark and material are consistent under the lens.
+  - definitionId: p3_letter
+    counterfeit: 0
+    claimedValue: 35
+    confirmedValue: 35
+    finding: The maker's mark and material are consistent under the lens.

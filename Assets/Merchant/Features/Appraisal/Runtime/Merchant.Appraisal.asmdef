@@ -1,0 +1,1 @@
+{"name":"Merchant.Appraisal","rootNamespace":"Merchant.Features.Appraisal","references":["Merchant.Core","Merchant.GameFlow","Merchant.DayCycle","Merchant.Trading","Merchant.ItemInteraction","Unity.InputSystem","UnityEngine.UI"]}

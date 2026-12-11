@@ -1,0 +1,129 @@
+{
+    "version":  1,
+    "files":  [
+                  {
+                      "sha256":  "397280f7302d30b2af24cea22be42fcf883cde4c214ff9a96cfac4488332c70f",
+                      "path":  "Assets/Merchant/Data/GameFlow.meta"
+                  },
+                  {
+                      "sha256":  "c647e8e7221e266f62a6faaad8f5a2c2bdbf8b414df200dd2a5cfb0b34c320ac",
+                      "path":  "Assets/Merchant/Data/GameFlow/GameRun.asset"
+                  },
+                  {
+                      "sha256":  "265efb4788b3f26f7a321c2f49d6a5265598d1c0d12621b03f32967182c34bdb",
+                      "path":  "Assets/Merchant/Data/GameFlow/GameRun.asset.meta"
+                  },
+                  {
+                      "sha256":  "6cf8ed2ec81478b2703062faadf8d2bf97fe5d79a7285dbeee65df09b1a3428c",
+                      "path":  "Assets/Merchant/Data/GameFlow/Progression.asset"
+                  },
+                  {
+                      "sha256":  "ae9c1f34ac7572c8e0e22870cbc75d0a3fe0f3217ce5d93cb361d1f642eb65c7",
+                      "path":  "Assets/Merchant/Data/GameFlow/Progression.asset.meta"
+                  },
+                  {
+                      "sha256":  "ae772b990d2781c9625ff3221f1d4e3302753417b82906daff8375b1e0f1fe0d",
+                      "path":  "Assets/Merchant/Features/GameFlow.meta"
+                  },
+                  {
+                      "sha256":  "26117e5327754f88c7d7d3b6a53e38f49b193616785e4b32323849b55dbb1f2a",
+                      "path":  "Assets/Merchant/Features/GameFlow/Editor.meta"
+                  },
+                  {
+                      "sha256":  "9a4dcd5311c90823d1ff46208c046790b8a9b5221f953f08ac5bdf00866cce85",
+                      "path":  "Assets/Merchant/Features/GameFlow/Editor/BuildPlayableShop.cs"
+                  },
+                  {
+                      "sha256":  "8e80c2da74823de51b16b49cd5a29181f5659e26d73548e40387863eda386d0f",
+                      "path":  "Assets/Merchant/Features/GameFlow/Editor/BuildPlayableShop.cs.meta"
+                  },
+                  {
+                      "sha256":  "544c4019577cb84a06db619a17edda8655017a6feeb561f1b8ea0e150aeccaf0",
+                      "path":  "Assets/Merchant/Features/GameFlow/README.md"
+                  },
+                  {
+                      "sha256":  "d40ace8f1cdd24c4b2cc450847ef3977ebe5909b3a1a04016b3223aae26a5b70",
+                      "path":  "Assets/Merchant/Features/GameFlow/README.md.meta"
+                  },
+                  {
+                      "sha256":  "74ba2277770d4d49420950a0062c26487a9dae8fe8a642de9847ab51fd800256",
+                      "path":  "Assets/Merchant/Features/GameFlow/Runtime.meta"
+                  },
+                  {
+                      "sha256":  "cbb16b1a5baad43a095e61431f1e77f73f637802419b63c7f09d31118e6c5198",
+                      "path":  "Assets/Merchant/Features/GameFlow/Runtime/LocalGameStore.cs"
+                  },
+                  {
+                      "sha256":  "afa541e43172fb30f64ff63753b9f390651905dad0516541e2a8ba084866e28e",
+                      "path":  "Assets/Merchant/Features/GameFlow/Runtime/LocalGameStore.cs.meta"
+                  },
+                  {
+                      "sha256":  "95a05ba5c9ab8e1646b4390256cdccdb698a04134f9da0b728398ff91de15018",
+                      "path":  "Assets/Merchant/Features/GameFlow/Runtime/Merchant.GameFlow.asmdef"
+                  },
+                  {
+                      "sha256":  "0b565eb97662f6f4d89b44a102011db874d53592e7380a2b87aeaf24cd0cb61c",
+                      "path":  "Assets/Merchant/Features/GameFlow/Runtime/Merchant.GameFlow.asmdef.meta"
+                  },
+                  {
+                      "sha256":  "3262d483411a127cc0dbd349514c47a63b6ae9777a0e6b43465fa1a8257a626d",
+                      "path":  "Assets/Merchant/Features/GameFlow/Runtime/PersistentGame.cs"
+                  },
+                  {
+                      "sha256":  "6859e39db1b5f17b4e3f4e291ba55ee7dfb9bffb0ec5bda80dff2818692aae41",
+                      "path":  "Assets/Merchant/Features/GameFlow/Runtime/PersistentGame.cs.meta"
+                  },
+                  {
+                      "sha256":  "d9956f5df43b338e62145e6b6ffccfcb5a7ef04a42226bec075358c84152caac",
+                      "path":  "Assets/Merchant/Features/GameFlow/Runtime/PersistentShopWorkbench.cs"
+                  },
+                  {
+                      "sha256":  "27dbf1766c7ea0ce09cfe77d9e80d2c0b4f6ccc8c6887b11f5e9b7375e1d009f",
+                      "path":  "Assets/Merchant/Features/GameFlow/Runtime/PersistentShopWorkbench.cs.meta"
+                  },
+                  {
+                      "sha256":  "793c1e358b50c017b621f9f02d67cb0e77f5f9396f2c472eadfb00ab2221f0cf",
+                      "path":  "Assets/Merchant/Features/GameFlow/Runtime/ProgressionSettings.cs"
+                  },
+                  {
+                      "sha256":  "bd692fe18cdbbf7ca6d7e8800d654f45a92a8cb4e2737ddb257ea34c831902b8",
+                      "path":  "Assets/Merchant/Features/GameFlow/Runtime/ProgressionSettings.cs.meta"
+                  },
+                  {
+                      "sha256":  "3e3871d8652c53c8b6374ff105fd8674cf42f011d90ed63434c98706a9f5cd3f",
+                      "path":  "Assets/Merchant/Features/GameFlow/Runtime/ShopMenus.cs"
+                  },
+                  {
+                      "sha256":  "cf74ee0c9026eb0a4646aa134e22959c32a7680d43fe699576fb977225f8a8e9",
+                      "path":  "Assets/Merchant/Features/GameFlow/Runtime/ShopMenus.cs.meta"
+                  },
+                  {
+                      "sha256":  "7e6bb8392f5357db83631a20ca8d1459e22d9084d0b6c3682f5ca79e08c5c62d",
+                      "path":  "Assets/Merchant/Prefabs/GameFlow.meta"
+                  },
+                  {
+                      "sha256":  "29c68f3a1b4a11fffe77a600a01c6ee21cc9d6cf5d649fe61f22deab4b9622a6",
+                      "path":  "Assets/Merchant/Prefabs/GameFlow/Menus.prefab"
+                  },
+                  {
+                      "sha256":  "05a749e60238102f663ebb437db6631c2a6d3142f9792bc0cc96e8f796417533",
+                      "path":  "Assets/Merchant/Prefabs/GameFlow/Menus.prefab.meta"
+                  },
+                  {
+                      "sha256":  "f5bdedb9414389e7aa3c4a72b2d1b2184d67b360f93804488625a2475b104586",
+                      "path":  "Assets/Merchant/Prefabs/GameFlow/PlayablePanel.prefab"
+                  },
+                  {
+                      "sha256":  "e6f5575e422d345549883d88456163989b7f4d05ebe67a0227063e00ba0b9355",
+                      "path":  "Assets/Merchant/Prefabs/GameFlow/PlayablePanel.prefab.meta"
+                  },
+                  {
+                      "sha256":  "e37279945261a16600609f5eb5a406e8d63106f341c743d5478f8967d8b0cddd",
+                      "path":  "Assets/Merchant/Scenes/Integration/P5_PlayableShop.unity"
+                  },
+                  {
+                      "sha256":  "8d51723fdd23cdb197444d1df65b97e42b9d24f2064e68119d3cb20be6dc1cf5",
+                      "path":  "Assets/Merchant/Scenes/Integration/P5_PlayableShop.unity.meta"
+                  }
+              ]
+}

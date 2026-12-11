@@ -1,0 +1,62 @@
+{
+    "task":  "P0-VERIFY",
+    "verifiedAtKst":  "2026-12-11 02:51:50",
+    "connection":  "Authenticated local Unity MCP, no computer use",
+    "project":  "LastForgeMCPTest",
+    "unityVersion":  "6000.6.12f1",
+    "staticChecks":  "Passed",
+    "currentCompilationFailed":  false,
+    "observedConsoleErrors":  0,
+    "P1":  {
+               "orthographicCamera":  true,
+               "playEntry":  "Passed",
+               "visual":  "GameView screenshot inspected: shop, shelves, window, counter and UI rendered",
+               "spriteRenderers":  202
+           },
+    "P2":  {
+               "weather":  "Particle playing states and nonzero counts verified; clear stops all",
+               "visual":  "Rain/night and snow+fog/day GameView screenshots inspected",
+               "dayNightLightIntensity":  {
+                                              "night":  0.48,
+                                              "day":  1
+                                          },
+               "walkers":  "0 when disabled, 6 when enabled; position changed over runtime frames",
+               "playEntry":  "Passed",
+               "audio":  "All five clips assigned; mute toggles and appropriate source playback verified; listening not performed",
+               "sixUiCallbacks":  "Rain/snow/fog/night/walkers/sound all invoked and state verified"
+           },
+    "runtimeProbe":  {
+                         "settingsFileUnchanged":  true,
+                         "reason":  "Frame progress stopped when Editor unfocused and runInBackground false",
+                         "restoredRunInBackground":  false,
+                         "temporarilySetRunInBackground":  true
+                     },
+    "finalState":  "Original P2 scene open; Play Mode stopped; scene not dirty; default flags restored",
+    "files":  [
+                  {
+                      "path":  "ProjectSettings/ProjectSettings.asset",
+                      "sha256":  "D9254C0406B19725F5D832FDF3F4E874108B433F1A27DBF612A189827EFD237D",
+                      "unchanged":  true
+                  },
+                  {
+                      "path":  "Assets/LastForgeP2/Scenes/P2_Atmosphere.unity",
+                      "sha256":  "6C74B0AE9EDDE012206D2926B94B2A2BB1BFCD1D8A5F7350B87B14F9561A2B6B",
+                      "unchanged":  true
+                  },
+                  {
+                      "path":  "Assets/LastForgeP1/Scenes/P1_EmptyShop.unity",
+                      "sha256":  "A5FB7009C195578F88D7A44635269441E6AC65F3A097113AA98E5383F1138A4E",
+                      "unchanged":  true
+                  }
+              ],
+    "notVerified":  [
+                        "Forced clean project rebuild",
+                        "Full EditMode/PlayMode test suites",
+                        "P1/P2 full milestone acceptance and sprite replacement",
+                        "Physical pointer input hit testing",
+                        "Perceptual audio quality"
+                    ],
+    "gameCodeChanged":  false,
+    "existingDocumentsChanged":  false,
+    "next":  "P3-01 remains a separate task; not started"
+}

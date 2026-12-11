@@ -1,0 +1,1 @@
+{"name":"Merchant.GameFlow","rootNamespace":"Merchant.Features.GameFlow","references":["Merchant.Core","Merchant.DayCycle","Merchant.Trading","Merchant.ItemInteraction","Unity.InputSystem","UnityEngine.UI"]}

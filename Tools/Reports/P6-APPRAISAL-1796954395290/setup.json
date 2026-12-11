@@ -1,0 +1,27 @@
+{
+    "existingFilesModified":  [
+
+                              ],
+    "configurationError":  null,
+    "previousControllersDisabled":  true,
+    "confirmedValue":  5,
+    "claimedValue":  45,
+    "titleActive":  true,
+    "latestState":  "Docs/P6_APPRAISAL_STATE.md",
+    "counterfeitTypes":  1,
+    "scriptCompilationFailed":  false,
+    "appraisalButtonConnected":  true,
+    "missingScripts":  0,
+    "actualSalePrice":  5,
+    "menusConnected":  true,
+    "originalFilesPreserved":  true,
+    "tool":  "MAGNIFYING LENS",
+    "saveScope":  "Separate MerchantAppraisal-v1; P5 saves untouched. Appraisal state shares the main atomic game checkpoint.",
+    "validation":  "Compilation and serialized wiring only. No automatic Play, appraisal/save I/O validation, tests, screenshots, build or snapshot.",
+    "connection":  "Configured local Unity-MCP",
+    "manualInstructions":  "Assets/Merchant/Features/Appraisal/README.md",
+    "unity":  "6000.6.12f1",
+    "appraisalRequiredBeforeSale":  true,
+    "date":  "2026-12-11 KST",
+    "scene":  "Assets/Merchant/Scenes/Integration/P6_AppraisalShop.unity"
+}

@@ -1,0 +1,11 @@
+name,component
+Drawer,ToggleFurniture
+Chest,ToggleFurniture
+Door,ToggleFurniture
+Book,BookPages
+Board,FurnitureSlots
+Shelf,FurnitureSlots
+Scale,FurnitureSlots
+AppraisalDesk,FurnitureSlots
+Stamp,FurnitureSlots
+DocumentDrawer,FurnitureSlots

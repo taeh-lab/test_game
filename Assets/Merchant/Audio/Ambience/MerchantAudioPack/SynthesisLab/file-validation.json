@@ -1,0 +1,55 @@
+﻿{
+    "ffmpeg":  "ffmpeg version 9.0.1-full_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers",
+    "decodedFiles":  60,
+    "allMonoPcm44100":  true,
+    "effectLengths":  [
+                          {
+                              "name":  "coin_drop_v01.wav",
+                              "expected":  1.5,
+                              "actual":  1.5,
+                              "passed":  true
+                          },
+                          {
+                              "name":  "coin_drop_v02.wav",
+                              "expected":  1.5,
+                              "actual":  1.5,
+                              "passed":  true
+                          },
+                          {
+                              "name":  "coin_pouch_v01.wav",
+                              "expected":  1.7999999523162842,
+                              "actual":  1.8,
+                              "passed":  true
+                          },
+                          {
+                              "name":  "coin_pouch_v02.wav",
+                              "expected":  1.7999999523162842,
+                              "actual":  1.8,
+                              "passed":  true
+                          },
+                          {
+                              "name":  "drawer_open_v01.wav",
+                              "expected":  1.7999999523162842,
+                              "actual":  1.8,
+                              "passed":  true
+                          },
+                          {
+                              "name":  "drawer_open_v02.wav",
+                              "expected":  1.7999999523162842,
+                              "actual":  1.8,
+                              "passed":  true
+                          },
+                          {
+                              "name":  "wood_rub_v01.wav",
+                              "expected":  1.5,
+                              "actual":  1.5,
+                              "passed":  true
+                          },
+                          {
+                              "name":  "wood_rub_v02.wav",
+                              "expected":  1.5,
+                              "actual":  1.5,
+                              "passed":  true
+                          }
+                      ]
+}

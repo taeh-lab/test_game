@@ -1,0 +1,1144 @@
+{
+    "moveGroups":  6,
+    "deletedFiles":  0,
+    "unityBaselineHashes":  {
+                                "ProjectSettings/ProjectSettings.asset":  "D9254C0406B19725F5D832FDF3F4E874108B433F1A27DBF612A189827EFD237D",
+                                "Assets/LastForgeP2/Scenes/P2_Atmosphere.unity":  "6C74B0AE9EDDE012206D2926B94B2A2BB1BFCD1D8A5F7350B87B14F9561A2B6B",
+                                "Assets/LastForgeP1/Scenes/P1_EmptyShop.unity":  "A5FB7009C195578F88D7A44635269441E6AC65F3A097113AA98E5383F1138A4E"
+                            },
+    "completedAtKst":  "2026-12-11 03:10:19",
+    "verifiedFileHashes":  217,
+    "moves":  [
+                  {
+                      "from":  "Merchant_Planning_Handoff_v1",
+                      "to":  "Docs/Archive/PlanningInputs/Merchant_Planning_Handoff_v1",
+                      "directory":  true,
+                      "files":  [
+                                    {
+                                        "relative":  "GAME_DESIGN.md",
+                                        "bytes":  2399,
+                                        "sha256":  "02F9451832E7126E58E041B372A6F3B015485DEBEF9298276444A16F09F5BAA0"
+                                    },
+                                    {
+                                        "relative":  "NEXT_TASK.md",
+                                        "bytes":  2712,
+                                        "sha256":  "E0CBECA518B98EA51107B7BBB5C12163E2082A049AA5683119B6CF8C7FC52BE6"
+                                    },
+                                    {
+                                        "relative":  "README.md",
+                                        "bytes":  918,
+                                        "sha256":  "122AF79FDED9BB886AAAB8B4265073D02FEAE0825F7CE31F029ADBB361BF8A9F"
+                                    },
+                                    {
+                                        "relative":  "ROADMAP.md",
+                                        "bytes":  2070,
+                                        "sha256":  "59385B9944C68903323071A1D3C4A61545D0A80C603E3B8DBF82315EC9CDD91D"
+                                    }
+                                ]
+                  },
+                  {
+                      "from":  "References",
+                      "to":  "Docs/References",
+                      "directory":  true,
+                      "files":  [
+                                    {
+                                        "relative":  "UI/README.md",
+                                        "bytes":  1576,
+                                        "sha256":  "A3A820FF6F3BC3473D627C6D85026873B44396613BD2BEA5968A07C156357787"
+                                    },
+                                    {
+                                        "relative":  "UI/UnityScreenNavigator-c7c0c36.zip",
+                                        "bytes":  13878207,
+                                        "sha256":  "8E379F018FDD6877F6AD054179289686DFE36946DBDF83342D33C9FE53F0BCA1"
+                                    },
+                                    {
+                                        "relative":  "UI/UnityScreenNavigator-LICENSE.md",
+                                        "bytes":  1051,
+                                        "sha256":  "F53C44B4EC84641364A819C778291BD5E53600A9779716B4E0821F3DA3444744"
+                                    }
+                                ]
+                  },
+                  {
+                      "from":  "Screenshots",
+                      "to":  "Tools/Artifacts/Screenshots",
+                      "directory":  true,
+                      "files":  [
+                                    {
+                                        "relative":  "merchant-sandbox-home.png",
+                                        "bytes":  12339,
+                                        "sha256":  "222F612224610A2FB97B874C8EEE00DBA1E78AD3C1165EC269B2A8B322A79C55"
+                                    },
+                                    {
+                                        "relative":  "merchant-sandbox-restored.png",
+                                        "bytes":  12488,
+                                        "sha256":  "E4C0A004B544D2984F881C141182530227AC64DC944C893C8F1805A78BE14FC1"
+                                    },
+                                    {
+                                        "relative":  "P1-empty-shop-v1.png",
+                                        "bytes":  112880,
+                                        "sha256":  "3A95BE0FB2388A84B7AE5FF993CC78CE953E7C604248C31BEABE77538FEDCCC0"
+                                    },
+                                    {
+                                        "relative":  "P1-empty-shop-v2.png",
+                                        "bytes":  140852,
+                                        "sha256":  "5E06FEB71ABF9CBFE2AEB1064D9C3F38C746986BF2E312EE57E4B21919442534"
+                                    },
+                                    {
+                                        "relative":  "P1-review-gameview.png",
+                                        "bytes":  140710,
+                                        "sha256":  "886AE21137FA1AD32D79BFF5206AA049C1CF03FE906D3FA02868D9F1AECDA88A"
+                                    },
+                                    {
+                                        "relative":  "P2-day-clear-final.png",
+                                        "bytes":  235472,
+                                        "sha256":  "A72C0FCFFF800409B7E6DAC96BE1050295F21364CA576859478123B5370D7B2D"
+                                    },
+                                    {
+                                        "relative":  "P2-day-clear-review.png",
+                                        "bytes":  162106,
+                                        "sha256":  "CC12CBE2C8BB574D91A19CDB941BE0E3DE2FC2506B0753FFFC4B9B502CE00DFB"
+                                    },
+                                    {
+                                        "relative":  "P2-day-clear-v1.png",
+                                        "bytes":  154052,
+                                        "sha256":  "C95D1E21B0499D1B5A50B0CECE56F285F647A9B931011972F7D30B565B8ABBAD"
+                                    },
+                                    {
+                                        "relative":  "P2-rain-night-final.png",
+                                        "bytes":  200771,
+                                        "sha256":  "1213DD401E4C6F4238962D27DAFDFEF5E7F36908923E3D3955C5314027A38BC4"
+                                    },
+                                    {
+                                        "relative":  "P2-rain-night-v2.png",
+                                        "bytes":  202030,
+                                        "sha256":  "2405C9672F2711569E7E881C39285492640D4B64813819635E408FE66058FE1C"
+                                    },
+                                    {
+                                        "relative":  "P2-snow-fog-day.png",
+                                        "bytes":  181276,
+                                        "sha256":  "7FAE401A0C8757D25421A5C780401920EF02ABFDA0747FEC3672D2E08CCF0AEC"
+                                    },
+                                    {
+                                        "relative":  "P2-snow-fog-final.png",
+                                        "bytes":  161431,
+                                        "sha256":  "20C3AD0C2B7302D5A3A8DE4AA38DCA9772AD5F92842D50ECB4884FC83B7543F7"
+                                    },
+                                    {
+                                        "relative":  "P2-snow-fog-review.png",
+                                        "bytes":  199110,
+                                        "sha256":  "B81BA6EF5FC078C6CBA4B65F64B3F593F0F1D56252EA9BFB7C8C2309C42C2021"
+                                    },
+                                    {
+                                        "relative":  "P2-snow-fog-verified.png",
+                                        "bytes":  236896,
+                                        "sha256":  "E6E6E31A456B9210FAE0BDF4B20BB2585135515D9004F4F7A878595497B03EF1"
+                                    },
+                                    {
+                                        "relative":  "P2-snow-fog-warmup.png",
+                                        "bytes":  200771,
+                                        "sha256":  "1213DD401E4C6F4238962D27DAFDFEF5E7F36908923E3D3955C5314027A38BC4"
+                                    }
+                                ]
+                  },
+                  {
+                      "from":  "PROJECT_SNAPSHOT",
+                      "to":  "Tools/Artifacts/Snapshots/PROJECT_SNAPSHOT",
+                      "directory":  true,
+                      "files":  [
+                                    {
+                                        "relative":  "AGENTS.md",
+                                        "bytes":  1599,
+                                        "sha256":  "E7CECAF83F536B931C19585058327C768F62CD870081D2309E0E848E0E71C114"
+                                    },
+                                    {
+                                        "relative":  "CONTRACTS.md",
+                                        "bytes":  3210,
+                                        "sha256":  "CAF6E8FD6E3F3F8232FD4EEB333E9864B41ADC2676BD49449B248D97E4E15DE2"
+                                    },
+                                    {
+                                        "relative":  "NEXT_TASK.md",
+                                        "bytes":  908,
+                                        "sha256":  "21DFEEEAC60B2855342F71086CC9FE8E7E597C98B55B124EA22C523B9B284DA7"
+                                    },
+                                    {
+                                        "relative":  "PROJECT_STATE.md",
+                                        "bytes":  2985,
+                                        "sha256":  "4D3DFFE00D19826398BF55E3B2D3839CEAA830AAF113D4A2FDCEA59F16C1D86F"
+                                    },
+                                    {
+                                        "relative":  ".agents/skills/project-handoff/SKILL.md",
+                                        "bytes":  903,
+                                        "sha256":  "A838AF2E4B39FD69CFB5F8F772CB4C04E106888174D7535E01AC55DF9BBD17AD"
+                                    },
+                                    {
+                                        "relative":  ".agents/skills/review-external-patch/SKILL.md",
+                                        "bytes":  1014,
+                                        "sha256":  "C2AE282599ECB47659EC23A0FBA85FB39E934FFB85CBD04801394E7D642C559C"
+                                    },
+                                    {
+                                        "relative":  "Assets/Merchant.meta",
+                                        "bytes":  172,
+                                        "sha256":  "B36D9C32FB9C58C239600685D40ED921D900CB203FA4849E295D054890DCBD86"
+                                    },
+                                    {
+                                        "relative":  "Assets/06_LayerEnvironment/Editor/CreateSample.cs",
+                                        "bytes":  977,
+                                        "sha256":  "65134FE2FFC710D019E96506B965BA6CB151A6FC5F91F60F4CF4602837E480F0"
+                                    },
+                                    {
+                                        "relative":  "Assets/06_LayerEnvironment/Editor/CreateSample.cs.meta",
+                                        "bytes":  59,
+                                        "sha256":  "4D1320EFDAF9E4060403E2F9B1849C29A363F9113FE23245DF10A38454F1B08E"
+                                    },
+                                    {
+                                        "relative":  "Assets/06_LayerEnvironment/Scripts/LayerMotion.cs",
+                                        "bytes":  465,
+                                        "sha256":  "BC7591CD0A8924B1C6BAD8794EDCE2F26F0EC3CCB68166AD998D29D474A7FCB8"
+                                    },
+                                    {
+                                        "relative":  "Assets/06_LayerEnvironment/Scripts/LayerMotion.cs.meta",
+                                        "bytes":  59,
+                                        "sha256":  "DF25879303C522F83C6D484A3A00A52EAA4DFC252C5122F1CCFDD75850BD136F"
+                                    },
+                                    {
+                                        "relative":  "Assets/07_WeatherAtmosphere/Editor/CreateSample.cs",
+                                        "bytes":  979,
+                                        "sha256":  "4C4E2B6A88A0115ED647351C0D5F84329FA8674AA4473569307EB016578A43E4"
+                                    },
+                                    {
+                                        "relative":  "Assets/07_WeatherAtmosphere/Editor/CreateSample.cs.meta",
+                                        "bytes":  59,
+                                        "sha256":  "73DCD95A9F9E16790821BFBFDAECD220D5744432C6D05B259668853581254E91"
+                                    },
+                                    {
+                                        "relative":  "Assets/07_WeatherAtmosphere/Scripts/WeatherRig.cs",
+                                        "bytes":  616,
+                                        "sha256":  "BBD0472F24DA0AECEF156156434CFF4232356D3539659203DF62EBEEE8768FB2"
+                                    },
+                                    {
+                                        "relative":  "Assets/07_WeatherAtmosphere/Scripts/WeatherRig.cs.meta",
+                                        "bytes":  59,
+                                        "sha256":  "8553B2E985B1BED52CFCAACDAC5A63F15E56F6A745856BFF516B4A9DAABB7959"
+                                    },
+                                    {
+                                        "relative":  "Assets/08_CharacterMotion/Editor/CreateSample.cs",
+                                        "bytes":  975,
+                                        "sha256":  "34A3D5C226EB744A5EFF8FC24E9274851116A826DB0861CA702D7489152D2338"
+                                    },
+                                    {
+                                        "relative":  "Assets/08_CharacterMotion/Editor/CreateSample.cs.meta",
+                                        "bytes":  59,
+                                        "sha256":  "98B290EB2EA1A78B08FA293159AB288FC5FDB47039E0577CECE393413C29672B"
+                                    },
+                                    {
+                                        "relative":  "Assets/08_CharacterMotion/Scripts/WalkerMotion.cs",
+                                        "bytes":  433,
+                                        "sha256":  "A11B3D2BCB9C14F418397925CEB629194EB1B27C76D96FC989EFCEF2767216BB"
+                                    },
+                                    {
+                                        "relative":  "Assets/08_CharacterMotion/Scripts/WalkerMotion.cs.meta",
+                                        "bytes":  59,
+                                        "sha256":  "E81DC6D490568EC382004771F92C21AA754B3CE04FDD919A64A3F34562356A8F"
+                                    },
+                                    {
+                                        "relative":  "Assets/09_ObjectInteraction/Editor/CreateSample.cs",
+                                        "bytes":  979,
+                                        "sha256":  "543AF2B438068FDCC921A9C44AE74F29C1871DF1B86BD0D59012B461694CF05C"
+                                    },
+                                    {
+                                        "relative":  "Assets/09_ObjectInteraction/Editor/CreateSample.cs.meta",
+                                        "bytes":  59,
+                                        "sha256":  "E6C57A40E8271FCB7EC41421F128A8D65F858168834D7DB3676C7A35DC88E852"
+                                    },
+                                    {
+                                        "relative":  "Assets/09_ObjectInteraction/Scripts/DragItem2D.cs",
+                                        "bytes":  818,
+                                        "sha256":  "6D0F8635D83023B7C5C94785EBF866862732F296A6E5F1BB5D585BC311FA7524"
+                                    },
+                                    {
+                                        "relative":  "Assets/09_ObjectInteraction/Scripts/DragItem2D.cs.meta",
+                                        "bytes":  59,
+                                        "sha256":  "18FC64FF0CD6279AC6ECA5990B64120BA6E18D323E4A92C3621CD47702049C6C"
+                                    },
+                                    {
+                                        "relative":  "Assets/10_SceneTemplate/Editor/CreateSample.cs",
+                                        "bytes":  969,
+                                        "sha256":  "E225A2368EE632CAEE068B3CF11B10F4A9459FE02BD4F9EC0B2E17F26B51EF59"
+                                    },
+                                    {
+                                        "relative":  "Assets/10_SceneTemplate/Editor/CreateSample.cs.meta",
+                                        "bytes":  59,
+                                        "sha256":  "52A3232F21A87BFFFD6705239451AD1F07B5046BB905579E92493C83E1483D9B"
+                                    },
+                                    {
+                                        "relative":  "Assets/10_SceneTemplate/Scripts/SceneProfile.cs",
+                                        "bytes":  324,
+                                        "sha256":  "343EC04404D09EAAC2BDBE4AFA0701D66EA2EB90FA5784A5F6BEB43459B21239"
+                                    },
+                                    {
+                                        "relative":  "Assets/10_SceneTemplate/Scripts/SceneProfile.cs.meta",
+                                        "bytes":  59,
+                                        "sha256":  "96437BBD694370006E9E4EF2E08D907A39FA71D52F1BD1A03C0E415739149DE9"
+                                    },
+                                    {
+                                        "relative":  "Assets/LastForgeP1/Editor/BuildEmptyShop.cs",
+                                        "bytes":  16481,
+                                        "sha256":  "4D4A4BDDEF7C9EC354267513DE0FDE3B348620461AA895CD61ECBBDCA70E44BB"
+                                    },
+                                    {
+                                        "relative":  "Assets/LastForgeP1/Editor/BuildEmptyShop.cs.meta",
+                                        "bytes":  59,
+                                        "sha256":  "64EE49F92E61E81C4C26E077EA448E2C2082806155FACCF1C6771DC510D0D173"
+                                    },
+                                    {
+                                        "relative":  "Assets/LastForgeP1/Runtime/P1CameraFraming.cs",
+                                        "bytes":  865,
+                                        "sha256":  "C56109456C5A854C22B17985E6AF0DE6B11191D42649743AE5529BBF5F4E4364"
+                                    },
+                                    {
+                                        "relative":  "Assets/LastForgeP1/Runtime/P1CameraFraming.cs.meta",
+                                        "bytes":  59,
+                                        "sha256":  "AE6A64340EB90B79FAFF3E2575AF2492B06E001D882D527E7A03393C62DDA7B5"
+                                    },
+                                    {
+                                        "relative":  "Assets/LastForgeP2/Editor/BuildAtmosphere.cs",
+                                        "bytes":  13351,
+                                        "sha256":  "211241962BDDFB48BD655D247727528FF00CBC89E9A2951BD5E3D76798584C68"
+                                    },
+                                    {
+                                        "relative":  "Assets/LastForgeP2/Editor/BuildAtmosphere.cs.meta",
+                                        "bytes":  59,
+                                        "sha256":  "4E2A00CC69E91A4DE283FD22FC2DDD5300A92CD4EEA27293A8E476AEE6E37408"
+                                    },
+                                    {
+                                        "relative":  "Assets/LastForgeP2/Runtime/P2Atmosphere.cs",
+                                        "bytes":  6166,
+                                        "sha256":  "CB581FCC036FC92AD330C7DE81009D794DD7B387E35601EE7E9630EE4809C667"
+                                    },
+                                    {
+                                        "relative":  "Assets/LastForgeP2/Runtime/P2Atmosphere.cs.meta",
+                                        "bytes":  59,
+                                        "sha256":  "3861830DFB0D00AC5D139DBC2B432BD9945051CCCB71DA6ACCD04CABCE3728A8"
+                                    },
+                                    {
+                                        "relative":  "Assets/Merchant/Art.meta",
+                                        "bytes":  172,
+                                        "sha256":  "5C2A99E772E0DA5FBCB066939D2BFE5ECE3F1EE843A5CD53FF944902C549E1E3"
+                                    },
+                                    {
+                                        "relative":  "Assets/Merchant/Audio.meta",
+                                        "bytes":  172,
+                                        "sha256":  "7F5D6EADBF2F893B011A88232A4474B4E8A35FD3D2A0FC5C97D9C92090CE065C"
+                                    },
+                                    {
+                                        "relative":  "Assets/Merchant/Core.meta",
+                                        "bytes":  172,
+                                        "sha256":  "F65A98316A5AF2A6BE9F1F2C349A3A10C65EC184F96E851C08675DF0F0655123"
+                                    },
+                                    {
+                                        "relative":  "Assets/Merchant/Features.meta",
+                                        "bytes":  172,
+                                        "sha256":  "6757B657463594B16C47E901760551D1D187DD126DBD933205A3A28DE7A7E7E7"
+                                    },
+                                    {
+                                        "relative":  "Assets/Merchant/Tests.meta",
+                                        "bytes":  172,
+                                        "sha256":  "B9D54AA2CB898D33FD2872B38CA338AEF890181FD936DCC1CD155BFA36B76121"
+                                    },
+                                    {
+                                        "relative":  "Assets/Merchant/Art/README.md",
+                                        "bytes":  159,
+                                        "sha256":  "0543B997B4D3B6473B4676A5B48961D73E3F9D4513D7E1AA09D3055207524DF1"
+                                    },
+                                    {
+                                        "relative":  "Assets/Merchant/Art/README.md.meta",
+                                        "bytes":  155,
+                                        "sha256":  "0057ADE024138F80924D211D70C911958427B0BD8708EC0C3267F3F8BA99551E"
+                                    },
+                                    {
+                                        "relative":  "Assets/Merchant/Audio/README.md",
+                                        "bytes":  156,
+                                        "sha256":  "CB938B8BDDF9E375CB42EA9AE08FB6D3ED56AC178CC4C59CC6070448D9EDF2FC"
+                                    },
+                                    {
+                                        "relative":  "Assets/Merchant/Audio/README.md.meta",
+                                        "bytes":  155,
+                                        "sha256":  "5628F648E6E8EF8C179B4957F04F6940B14D465B547837CC2B23305F84275600"
+                                    },
+                                    {
+                                        "relative":  "Assets/Merchant/Core/CollaborationContracts.cs",
+                                        "bytes":  746,
+                                        "sha256":  "ABD7C498E68511FBEFD3DA1EC3733F64B5CC22F5AE4AA0DF10441CEBD71C4CA0"
+                                    },
+                                    {
+                                        "relative":  "Assets/Merchant/Core/CollaborationContracts.cs.meta",
+                                        "bytes":  243,
+                                        "sha256":  "08E43E085D7C1E71786970A5A2EAE11C1889111BDC907D5E0ADBAA304ACEA468"
+                                    },
+                                    {
+                                        "relative":  "Assets/Merchant/Features/README.md",
+                                        "bytes":  157,
+                                        "sha256":  "D3E6AE057F98CA4D3BBF1055BAC80D85C6C9B5B2680CB4C03ADBDC6ED8DDD2D5"
+                                    },
+                                    {
+                                        "relative":  "Assets/Merchant/Features/README.md.meta",
+                                        "bytes":  155,
+                                        "sha256":  "11CF9A65E1E84C41F7285966BD5C2EFFC381DB61C41BA5C8107F1AE1071EB483"
+                                    },
+                                    {
+                                        "relative":  "Assets/Merchant/Tests/Editor.meta",
+                                        "bytes":  172,
+                                        "sha256":  "1588A3B8C029643ED45EAC57C15416D0A14B2A0E5751F418A3C890920D8396C3"
+                                    },
+                                    {
+                                        "relative":  "Assets/Merchant/Tests/PlayMode.meta",
+                                        "bytes":  172,
+                                        "sha256":  "5D408F32A121C2EFF01DCB36E4AAFE75D26F3ADE0B9F08390A1EF77CFA6C41FB"
+                                    },
+                                    {
+                                        "relative":  "Assets/Merchant/Tests/README.md",
+                                        "bytes":  206,
+                                        "sha256":  "F1A4E64E16BDD68B38917059046C891919132007A8F1799312950B302AE2E3E2"
+                                    },
+                                    {
+                                        "relative":  "Assets/Merchant/Tests/README.md.meta",
+                                        "bytes":  155,
+                                        "sha256":  "CB7B4C0D48D39A6375CB562FC5E89F49AC87BCA72AC6FCA9A66C91A1851C7C67"
+                                    },
+                                    {
+                                        "relative":  "Assets/MerchantFramework/Editor/MerchantSetup.cs",
+                                        "bytes":  3037,
+                                        "sha256":  "E9EEBC23B5917207D7BBB4B33227E85B4AA56FD4339B28968E5CD7AC28572F17"
+                                    },
+                                    {
+                                        "relative":  "Assets/MerchantFramework/Editor/MerchantSetup.cs.meta",
+                                        "bytes":  59,
+                                        "sha256":  "CEEC1211978B9D3236FFCA59BCD1EE817F5EADD1C8BAED6386AD5F4901B11BD8"
+                                    },
+                                    {
+                                        "relative":  "Assets/MerchantFramework/Runtime/MerchantSandbox.cs",
+                                        "bytes":  5590,
+                                        "sha256":  "6B0DC9B77598F187AD5F36C3DE4B5E5F4E46121F9A1B86BBC4B24ACB5D1D3DCD"
+                                    },
+                                    {
+                                        "relative":  "Assets/MerchantFramework/Runtime/MerchantSandbox.cs.meta",
+                                        "bytes":  59,
+                                        "sha256":  "CDFB8A44A3FAE0DEBC15FB24DFDED6EFB15C711F766A9345DC1F75C715D3E31E"
+                                    },
+                                    {
+                                        "relative":  "Assets/MerchantFramework/Runtime/MerchantState.cs",
+                                        "bytes":  2734,
+                                        "sha256":  "97111D02C3BC59406B75053011C3D89EA55B583C8035B4E5E7774D238307CB87"
+                                    },
+                                    {
+                                        "relative":  "Assets/MerchantFramework/Runtime/MerchantState.cs.meta",
+                                        "bytes":  59,
+                                        "sha256":  "E5864ECDD5106C5F63DAA6BB9CEE70DFDB7097C7112702CF883D2562168B2224"
+                                    },
+                                    {
+                                        "relative":  "Assets/MerchantModules/01_UniversalInteraction/Runtime/InspectionPreview.cs",
+                                        "bytes":  468,
+                                        "sha256":  "FD47C8F39ED85329CA36AF82A2F28B276617C2498CC382752581AE9A537F7938"
+                                    },
+                                    {
+                                        "relative":  "Assets/MerchantModules/01_UniversalInteraction/Runtime/InspectionPreview.cs.meta",
+                                        "bytes":  59,
+                                        "sha256":  "EF6D0A7C47F73C6E3AF9A76B87747E5D8960318B850CE5F0CBA13CF2808D6B6D"
+                                    },
+                                    {
+                                        "relative":  "Assets/MerchantModules/01_UniversalInteraction/Runtime/InteractionController.cs",
+                                        "bytes":  1218,
+                                        "sha256":  "FFC3F4DA0CBE7105D875943AE97A52B6EDC36A088144FDDE345E89FCD5F09169"
+                                    },
+                                    {
+                                        "relative":  "Assets/MerchantModules/01_UniversalInteraction/Runtime/InteractionController.cs.meta",
+                                        "bytes":  59,
+                                        "sha256":  "69116E04CB4E6D4C8EC5DC82EAD5CD5FAD2BCC39A782A38214249C7551831DF4"
+                                    },
+                                    {
+                                        "relative":  "Assets/MerchantModules/01_UniversalInteraction/Runtime/ItemSocket.cs",
+                                        "bytes":  697,
+                                        "sha256":  "8C78E8DF069D1CC5D01D413EFFA52BDCA47A015DF021E3225BCCF99666FBF022"
+                                    },
+                                    {
+                                        "relative":  "Assets/MerchantModules/01_UniversalInteraction/Runtime/ItemSocket.cs.meta",
+                                        "bytes":  59,
+                                        "sha256":  "BCEFA8559AE775F94EE4126C0F42070B0108A80EB29EF9622B9516ABBB6FB962"
+                                    },
+                                    {
+                                        "relative":  "Assets/MerchantModules/01_UniversalInteraction/Runtime/WorldItem.cs",
+                                        "bytes":  701,
+                                        "sha256":  "AA3A60F7514D2CC8F8980E6D48D767BD671A5A659683B7CAE535EF579F661718"
+                                    },
+                                    {
+                                        "relative":  "Assets/MerchantModules/01_UniversalInteraction/Runtime/WorldItem.cs.meta",
+                                        "bytes":  59,
+                                        "sha256":  "D46D2A1BCE6F09B08C4526C4D75C46E5F0F24AE89D1ADF76BF6ADCB70035DE59"
+                                    },
+                                    {
+                                        "relative":  "Assets/MerchantModules/02_ItemRules/Runtime/ItemDefinition.cs",
+                                        "bytes":  252,
+                                        "sha256":  "0921D351A71C288B912D3C4787DFA20BCC8A81011820FFE7ED00964234B01EF5"
+                                    },
+                                    {
+                                        "relative":  "Assets/MerchantModules/02_ItemRules/Runtime/ItemDefinition.cs.meta",
+                                        "bytes":  59,
+                                        "sha256":  "C42B950E609A96C9EC8EDF96FFC0C9AE9EF697F759A0E388469BDB854A0481D8"
+                                    },
+                                    {
+                                        "relative":  "Assets/MerchantModules/02_ItemRules/Runtime/ItemState.cs",
+                                        "bytes":  385,
+                                        "sha256":  "1F932C6DD56333EA328E71A25235A8AE316EE97B7201F2DAB2D9C2B9D20EAFEF"
+                                    },
+                                    {
+                                        "relative":  "Assets/MerchantModules/02_ItemRules/Runtime/ItemState.cs.meta",
+                                        "bytes":  59,
+                                        "sha256":  "00AC62ECF66EF6ACE0F3A60223A1BB620873768C13FCF6A80B3AE2A54AE77C61"
+                                    },
+                                    {
+                                        "relative":  "Assets/MerchantModules/02_ItemRules/Runtime/Recipe.cs",
+                                        "bytes":  754,
+                                        "sha256":  "2D8789158BB8177BEAD0D41D32B9639CEAC587CAD94BC09C1D3795E09EADAA7C"
+                                    },
+                                    {
+                                        "relative":  "Assets/MerchantModules/02_ItemRules/Runtime/Recipe.cs.meta",
+                                        "bytes":  59,
+                                        "sha256":  "5686F016DDDCF3C01557D5461CAB22951B17C31BD3B02E4C94559558E84689E3"
+                                    },
+                                    {
+                                        "relative":  "Assets/MerchantModules/03_WorldFurniture/Runtime/BookPages.cs",
+                                        "bytes":  419,
+                                        "sha256":  "9B91327A807D50C0D49E9C18BCC3F63E8E5A53315ED6982984047885EE010280"
+                                    },
+                                    {
+                                        "relative":  "Assets/MerchantModules/03_WorldFurniture/Runtime/BookPages.cs.meta",
+                                        "bytes":  59,
+                                        "sha256":  "D4D7CFFA9A81FC62C21AEFE4C2F874450B7DA949E07814135A7B86E994CA3CD8"
+                                    },
+                                    {
+                                        "relative":  "Assets/MerchantModules/03_WorldFurniture/Runtime/FurnitureSlots.cs",
+                                        "bytes":  700,
+                                        "sha256":  "F1FF2B79D379FA4EC8F0B1B55E12474304D85B4D6E1428E9084040EA208D230F"
+                                    },
+                                    {
+                                        "relative":  "Assets/MerchantModules/03_WorldFurniture/Runtime/FurnitureSlots.cs.meta",
+                                        "bytes":  59,
+                                        "sha256":  "D53E24AEF6CB6DDF8D277170963713EC3327BED7F85F2C7C06A397C2A4CE5886"
+                                    },
+                                    {
+                                        "relative":  "Assets/MerchantModules/03_WorldFurniture/Runtime/ToggleFurniture.cs",
+                                        "bytes":  820,
+                                        "sha256":  "2B08DFE892D8B38DC87E9B0AB14EC0CC9E137FF78A162407C7E0F795D19EEDA7"
+                                    },
+                                    {
+                                        "relative":  "Assets/MerchantModules/03_WorldFurniture/Runtime/ToggleFurniture.cs.meta",
+                                        "bytes":  59,
+                                        "sha256":  "355D3A8E12DB53C7D20B4A8A703DB39CCC7BF5D946E9F5F5F57C1BA26881889C"
+                                    },
+                                    {
+                                        "relative":  "Assets/MerchantModules/04_GameJuice/Runtime/JuicePlayer.cs",
+                                        "bytes":  1299,
+                                        "sha256":  "2682153AA21E73B44BE32FB77778107451E9E328DCF3421E7259378666966216"
+                                    },
+                                    {
+                                        "relative":  "Assets/MerchantModules/04_GameJuice/Runtime/JuicePlayer.cs.meta",
+                                        "bytes":  59,
+                                        "sha256":  "4E73CC5F443A20FF6078142A4F663C9A4D3F39C0529B0BA6C1C767B429C877BE"
+                                    },
+                                    {
+                                        "relative":  "Assets/MerchantModules/05_MerchantContent/Runtime/ContentTable.cs",
+                                        "bytes":  334,
+                                        "sha256":  "ED94D4C46784C0D7F40036207E70FA942D351F3F22455DF680E2272CA3ACF4B5"
+                                    },
+                                    {
+                                        "relative":  "Assets/MerchantModules/05_MerchantContent/Runtime/ContentTable.cs.meta",
+                                        "bytes":  59,
+                                        "sha256":  "CF709DA39D9E37C4404A48AA822F1F5D15EFDEC68794CC09F8F6300194CBBD63"
+                                    },
+                                    {
+                                        "relative":  "Assets/P0Compatibility/PointerInput.cs",
+                                        "bytes":  815,
+                                        "sha256":  "82C2219F7D39367FB28222D77200EAD3FDDB126DA34958514F53189455CC944A"
+                                    },
+                                    {
+                                        "relative":  "Assets/P0Compatibility/PointerInput.cs.meta",
+                                        "bytes":  59,
+                                        "sha256":  "5604FD64581EFB6E8DE0299A5BE95B08A01B5CBF5EBE7E37AC9085D4389D6253"
+                                    },
+                                    {
+                                        "relative":  "Assets/Scripts/Core/DayManager.cs",
+                                        "bytes":  1038,
+                                        "sha256":  "396EADD9DCB2A83064575D8C4417669CB7BAA5DF3F7586EAAA5A5DA9D2B1DFFD"
+                                    },
+                                    {
+                                        "relative":  "Assets/Scripts/Core/DayManager.cs.meta",
+                                        "bytes":  59,
+                                        "sha256":  "E510CF5626C6BD3BD10A9BC21F5664514D500E08D8DC74AFAE2C07EA734B4704"
+                                    },
+                                    {
+                                        "relative":  "Assets/Scripts/Core/FoundationStore.cs",
+                                        "bytes":  3631,
+                                        "sha256":  "FC96A96B43877EF5A356D5C76F1C3EF84816CCFBADB21E3166CD52F7BFD63F6B"
+                                    },
+                                    {
+                                        "relative":  "Assets/Scripts/Core/FoundationStore.cs.meta",
+                                        "bytes":  59,
+                                        "sha256":  "C14EC0505A9F1C2697CCC3DA3135AF66E2B67E78E1E113E896DB47AE1165F9F3"
+                                    },
+                                    {
+                                        "relative":  "Assets/Scripts/Core/GameManager.cs",
+                                        "bytes":  3310,
+                                        "sha256":  "6069369B71E649BB28216DA7EA607DA285D561F2486F4C45FB4E888ED1EBB233"
+                                    },
+                                    {
+                                        "relative":  "Assets/Scripts/Core/GameManager.cs.meta",
+                                        "bytes":  59,
+                                        "sha256":  "D43FA0651DA50344F40B0A247490D4A585A4B5B76B0BD24CDC72D1B1B6FCD229"
+                                    },
+                                    {
+                                        "relative":  "Assets/Scripts/Core/MenuSettingsStore.cs",
+                                        "bytes":  2766,
+                                        "sha256":  "0B765E2E10D5428BD6C3B427D0AF6F0CDC9088C39B300A9086679E16DA631968"
+                                    },
+                                    {
+                                        "relative":  "Assets/Scripts/Core/MenuSettingsStore.cs.meta",
+                                        "bytes":  59,
+                                        "sha256":  "7301092F5EB9B0AFFD1F675DD5E7B8983189A8B130633016DC0E68F20CD04F27"
+                                    },
+                                    {
+                                        "relative":  "Assets/Scripts/Core/SaveManager.cs",
+                                        "bytes":  2120,
+                                        "sha256":  "D33E94EBDFBE179A7F3C1B772C6EFF5701AC760C068ADD033BABD3D0E5C3C9F0"
+                                    },
+                                    {
+                                        "relative":  "Assets/Scripts/Core/SaveManager.cs.meta",
+                                        "bytes":  59,
+                                        "sha256":  "9E03B931F5B7E568CAD633607AE575CFD7075FDCA32BDDA689DE8BDE07851281"
+                                    },
+                                    {
+                                        "relative":  "Assets/Scripts/Enhancement/EnhancementData.cs",
+                                        "bytes":  253,
+                                        "sha256":  "4269BFA405122C10DEAEBB8AC1B122B52EA6685DC64BEE210447DF99D8D6B1E8"
+                                    },
+                                    {
+                                        "relative":  "Assets/Scripts/Enhancement/EnhancementData.cs.meta",
+                                        "bytes":  59,
+                                        "sha256":  "BD885A7B46B7BF7669A77517A067DA67020746DC556F9F056032099813AE3AC1"
+                                    },
+                                    {
+                                        "relative":  "Assets/Scripts/Enhancement/EnhancementManager.cs",
+                                        "bytes":  893,
+                                        "sha256":  "BCB27727EB33371E35673D807D5E99A11BF4ED98F9B73515F09727BD6E585C3D"
+                                    },
+                                    {
+                                        "relative":  "Assets/Scripts/Enhancement/EnhancementManager.cs.meta",
+                                        "bytes":  59,
+                                        "sha256":  "45CD7FE46419705D424B420D219B1B5E68512A9EAA16F72925357704EFB84AB0"
+                                    },
+                                    {
+                                        "relative":  "Assets/Scripts/Enhancement/EnhancementUI.cs",
+                                        "bytes":  328,
+                                        "sha256":  "79E8A105691FC741EAE2DBFFF68436E7A29EDA875C0B04EAFDFB69B7601BCC04"
+                                    },
+                                    {
+                                        "relative":  "Assets/Scripts/Enhancement/EnhancementUI.cs.meta",
+                                        "bytes":  59,
+                                        "sha256":  "8E573FD863C4B54AB71A82B5C10673D1AF158F4499D30C74DEF0384CFAF11CCC"
+                                    },
+                                    {
+                                        "relative":  "Assets/Scripts/Inventory/InventoryManager.cs",
+                                        "bytes":  766,
+                                        "sha256":  "841DA33DB749318540A46F1F6031DE243A6C713DCB29DEE1981DF18DD5801D05"
+                                    },
+                                    {
+                                        "relative":  "Assets/Scripts/Inventory/InventoryManager.cs.meta",
+                                        "bytes":  59,
+                                        "sha256":  "267AEE000B7807A6DBCEAA4528221BF35C201E7BA804497D6D7FB081667F8067"
+                                    },
+                                    {
+                                        "relative":  "Assets/Scripts/Merchant/ArtifactData.cs",
+                                        "bytes":  1010,
+                                        "sha256":  "C41E52E2C51A7C716B7BCC1ACC925ADF2926F34ED278057DE340118AC5E780F7"
+                                    },
+                                    {
+                                        "relative":  "Assets/Scripts/Merchant/ArtifactData.cs.meta",
+                                        "bytes":  59,
+                                        "sha256":  "0617280E547DB19FC386A508849B373241E5ACD5FB97F2D1C6959180549C1313"
+                                    },
+                                    {
+                                        "relative":  "Assets/Scripts/Merchant/MerchantManager.cs",
+                                        "bytes":  1621,
+                                        "sha256":  "F9AB71455CBE4BC768D40BC75515DC47219A3075E13DDB6654366F1536F26DD3"
+                                    },
+                                    {
+                                        "relative":  "Assets/Scripts/Merchant/MerchantManager.cs.meta",
+                                        "bytes":  59,
+                                        "sha256":  "51812F08A80E30FFBA0ABA0803F192FD21D580C1F12A03DAFDA09D17F9A04452"
+                                    },
+                                    {
+                                        "relative":  "Assets/Scripts/Survival/SurvivalManager.cs",
+                                        "bytes":  729,
+                                        "sha256":  "24209EBF938954690ECDD156380EAFF3B7187E2307D9724BDA103FA59979A02B"
+                                    },
+                                    {
+                                        "relative":  "Assets/Scripts/Survival/SurvivalManager.cs.meta",
+                                        "bytes":  59,
+                                        "sha256":  "AB98B3B52ACC83808E282F53933F376F3D20BC2B793ED347F10BFA7D0B63409A"
+                                    },
+                                    {
+                                        "relative":  "Assets/Scripts/UI/CommonMenuUI.cs",
+                                        "bytes":  9078,
+                                        "sha256":  "0E6E8178320FB3FB80290F47A22B2CBDB9295DC1C94986E7AE581B23FA1A806F"
+                                    },
+                                    {
+                                        "relative":  "Assets/Scripts/UI/CommonMenuUI.cs.meta",
+                                        "bytes":  59,
+                                        "sha256":  "06A5234D012DC2D90CF63473CF8ACD78D583F55C42BA766F8C4F6428BF67A1F8"
+                                    },
+                                    {
+                                        "relative":  "Assets/Scripts/UI/LanguageTable.cs",
+                                        "bytes":  1206,
+                                        "sha256":  "1816949F7F99AD12E22C241D9BF1DF36A293C2FCC3EFDF0E4B359877C859D084"
+                                    },
+                                    {
+                                        "relative":  "Assets/Scripts/UI/LanguageTable.cs.meta",
+                                        "bytes":  59,
+                                        "sha256":  "6294F8C35A1256DBCA629C74FC03D73837239BF710DF351894916135D340E9A8"
+                                    },
+                                    {
+                                        "relative":  "Assets/Scripts/UI/MainUI.cs",
+                                        "bytes":  5860,
+                                        "sha256":  "33113A57E4EB93A5542113C72020F0370DE6278D04481EB7E6BC5FC43452F3DB"
+                                    },
+                                    {
+                                        "relative":  "Assets/Scripts/UI/MainUI.cs.meta",
+                                        "bytes":  240,
+                                        "sha256":  "7370FD07D9156A11A6C71E07FAFD2A76529F3ABE0A037DFE138F0C34D5FE1E36"
+                                    },
+                                    {
+                                        "relative":  "Assets/Scripts/UI/ResultUI.cs",
+                                        "bytes":  1827,
+                                        "sha256":  "F8D800E535C7A89618D0D2973B6559472A6DC61790D3BC3C76495BC42844D5B1"
+                                    },
+                                    {
+                                        "relative":  "Assets/Scripts/UI/ResultUI.cs.meta",
+                                        "bytes":  59,
+                                        "sha256":  "7A5430B2D3233CEAE00AE21EC82506735B4A855E21A55D0EDDEBF87C3FC67DD2"
+                                    },
+                                    {
+                                        "relative":  "Assets/Scripts/UI/SettingsUI.cs",
+                                        "bytes":  317,
+                                        "sha256":  "A3EDB5CCFFA3447570487569F4C9AD9690572AC5D290973A04477343C0F55AB3"
+                                    },
+                                    {
+                                        "relative":  "Assets/Scripts/UI/SettingsUI.cs.meta",
+                                        "bytes":  59,
+                                        "sha256":  "A0E4B2B917B89A7C845A50B2506EE08B761747F914BA72CA41334ED0F8CA9ECC"
+                                    },
+                                    {
+                                        "relative":  "Assets/Scripts/UI/Editor/FoundationWindow.cs",
+                                        "bytes":  2925,
+                                        "sha256":  "69B5C7EC3C00E5CC3E76FB98A27BA1F00B6D74A9F2EFC7839595A0603F73E1DD"
+                                    },
+                                    {
+                                        "relative":  "Assets/Scripts/UI/Editor/FoundationWindow.cs.meta",
+                                        "bytes":  59,
+                                        "sha256":  "658DB77AD1F499F8366A957EAC541BCC9FFEBB4F8F99B03CDF6B2FFB1B59E2B6"
+                                    },
+                                    {
+                                        "relative":  "Assets/Settings/DefaultVolumeProfile.asset",
+                                        "bytes":  18777,
+                                        "sha256":  "4789B43834DD5EFB32EEC4C3B436BAF0895C9F8CF2A0624121DA8DD812EE984A"
+                                    },
+                                    {
+                                        "relative":  "Assets/Settings/DefaultVolumeProfile.asset.meta",
+                                        "bytes":  189,
+                                        "sha256":  "037700FC76EE8E15BF57A6608BF0229B50B9BA78A1095A943FE0ADD01A6BF5C5"
+                                    },
+                                    {
+                                        "relative":  "Assets/Settings/Renderer2D.asset",
+                                        "bytes":  3629,
+                                        "sha256":  "900455794D0D788504847C3AA54E03A0374FD3635AFA295ED05C2F646F974705"
+                                    },
+                                    {
+                                        "relative":  "Assets/Settings/Renderer2D.asset.meta",
+                                        "bytes":  189,
+                                        "sha256":  "9689252004910CFAD653E8A8D09B8C96BEFB560E1FB583033630DB0F5BB76420"
+                                    },
+                                    {
+                                        "relative":  "Assets/Settings/UniversalRenderPipelineGlobalSettings.asset",
+                                        "bytes":  28478,
+                                        "sha256":  "51E9CC88EF40D0387E21261B21298B1218AA4B6B3780D5520A202C2C208DD89C"
+                                    },
+                                    {
+                                        "relative":  "Assets/Settings/UniversalRenderPipelineGlobalSettings.asset.meta",
+                                        "bytes":  189,
+                                        "sha256":  "746A38B93F8F49B644FF6893456CF24DB401E5C342AAAE3864E91560D37C5422"
+                                    },
+                                    {
+                                        "relative":  "Assets/Settings/UniversalRP.asset",
+                                        "bytes":  4816,
+                                        "sha256":  "4C259DAE654652720F398D814FD7CDCD9E35D1C28BED9ED9548F003DFA038787"
+                                    },
+                                    {
+                                        "relative":  "Assets/Settings/UniversalRP.asset.meta",
+                                        "bytes":  189,
+                                        "sha256":  "8B7653265C1A9A054461264FC7B03BDBAFC030149949FCE5BF9E85924FB565A5"
+                                    },
+                                    {
+                                        "relative":  "Assets/SetupSmoke/Runtime/SetupSmoke.asmdef",
+                                        "bytes":  32,
+                                        "sha256":  "041B0EA0DCD4F3FE46D3DB6FE3EBA271CE4B6B9B949D9E04E634D772F821A256"
+                                    },
+                                    {
+                                        "relative":  "Assets/SetupSmoke/Runtime/SetupSmoke.asmdef.meta",
+                                        "bytes":  166,
+                                        "sha256":  "069A09BC5E5E2F9DD106C25516745E3C0EEC46C5C0BCB275A4F53315CA92C8BC"
+                                    },
+                                    {
+                                        "relative":  "Assets/SetupSmoke/Runtime/SmokeMarker.cs",
+                                        "bytes":  174,
+                                        "sha256":  "BC65F15DB6D799A688013181B19071D69F24410A61D310BEC7A4B7B062611B32"
+                                    },
+                                    {
+                                        "relative":  "Assets/SetupSmoke/Runtime/SmokeMarker.cs.meta",
+                                        "bytes":  59,
+                                        "sha256":  "EFCC4E5051F48380CD95B702B70BDB6AAC5D6CD86377FC8E2F0FA2CEA93895F0"
+                                    },
+                                    {
+                                        "relative":  "Assets/SetupSmoke/Tests/Editor/P1SceneTests.cs",
+                                        "bytes":  3483,
+                                        "sha256":  "1A2C8E267E79729C92EA69E83B92B2597380E4D469AABD442643674855B8B3E5"
+                                    },
+                                    {
+                                        "relative":  "Assets/SetupSmoke/Tests/Editor/P1SceneTests.cs.meta",
+                                        "bytes":  59,
+                                        "sha256":  "0B4E58996A08BEEC0F690373F7946BB0ACDFF133B53C4A107A358155DE9EBF3E"
+                                    },
+                                    {
+                                        "relative":  "Assets/SetupSmoke/Tests/Editor/P2SceneTests.cs",
+                                        "bytes":  3338,
+                                        "sha256":  "2EE4ADEF199BB1342F435E6BF0DF6F8D8D4EF7A2621A1E80E9115BC46EEB509B"
+                                    },
+                                    {
+                                        "relative":  "Assets/SetupSmoke/Tests/Editor/P2SceneTests.cs.meta",
+                                        "bytes":  59,
+                                        "sha256":  "7BA2F5E17D3A76A78A02F53CED42138EF8FA0588A24C77F2AA9F7735FDB94FB3"
+                                    },
+                                    {
+                                        "relative":  "Assets/SetupSmoke/Tests/Editor/PackContractTests.cs",
+                                        "bytes":  2388,
+                                        "sha256":  "0C8ECC967993F0097986E194B97F6F6CD5C4987B588B08070EF2429669B9F1DB"
+                                    },
+                                    {
+                                        "relative":  "Assets/SetupSmoke/Tests/Editor/PackContractTests.cs.meta",
+                                        "bytes":  59,
+                                        "sha256":  "FB6338965CAC04DA2A85B1C71A4194C3CBECEED026DFB0CD33C0BA4F1A66DEC5"
+                                    },
+                                    {
+                                        "relative":  "Assets/SetupSmoke/Tests/Editor/ScenePersistenceTests.cs",
+                                        "bytes":  1156,
+                                        "sha256":  "BC3CAA4CA085A015EA0EDA9E2016ACDB8552C87EC10228F2A0BB7E2C93C7D540"
+                                    },
+                                    {
+                                        "relative":  "Assets/SetupSmoke/Tests/Editor/ScenePersistenceTests.cs.meta",
+                                        "bytes":  59,
+                                        "sha256":  "CEB376056E01699CAFC5E91CF578486FEBC24511287C71D498313F47F98D16B6"
+                                    },
+                                    {
+                                        "relative":  "Assets/SetupSmoke/Tests/Editor/SetupEditTests.asmdef",
+                                        "bytes":  149,
+                                        "sha256":  "1EF27C998767A522741128242884D7209DD199C00DE17E9C0FC7BC1D4DF02D6E"
+                                    },
+                                    {
+                                        "relative":  "Assets/SetupSmoke/Tests/Editor/SetupEditTests.asmdef.meta",
+                                        "bytes":  166,
+                                        "sha256":  "65840069686F16B14BF2F4B8F3614A59A0F2A36D6FE3BD9670CA11E332D1E43F"
+                                    },
+                                    {
+                                        "relative":  "Assets/SetupSmoke/Tests/PlayMode/LifecycleTests.cs",
+                                        "bytes":  610,
+                                        "sha256":  "C6AA5CA26281BD1378EE1F110756EA1AAE02F3873611BBA4B452460AC58F7982"
+                                    },
+                                    {
+                                        "relative":  "Assets/SetupSmoke/Tests/PlayMode/LifecycleTests.cs.meta",
+                                        "bytes":  59,
+                                        "sha256":  "66A668B3B8759977C186A5FF290EBEA4D229BB57FD7EE36B29B952F352439C8F"
+                                    },
+                                    {
+                                        "relative":  "Assets/SetupSmoke/Tests/PlayMode/P1PlayTests.cs",
+                                        "bytes":  1228,
+                                        "sha256":  "B9FF8FD6A852CC1B35D3F661409CA2F397DA28DEA6502834E17A5131D20FEAB7"
+                                    },
+                                    {
+                                        "relative":  "Assets/SetupSmoke/Tests/PlayMode/P1PlayTests.cs.meta",
+                                        "bytes":  59,
+                                        "sha256":  "E69BC03652E189A8524B283C8DA05A7322A026A4A4AFF1430168F3D2D5A42179"
+                                    },
+                                    {
+                                        "relative":  "Assets/SetupSmoke/Tests/PlayMode/P2PlayTests.cs",
+                                        "bytes":  4456,
+                                        "sha256":  "691C58B1BFF6D875B5090DD747C04E88C705E6A0FC4B8E008A78C50495A01A1B"
+                                    },
+                                    {
+                                        "relative":  "Assets/SetupSmoke/Tests/PlayMode/P2PlayTests.cs.meta",
+                                        "bytes":  59,
+                                        "sha256":  "C125E2A44CA5294387508F2F8E3EF99AB2EBB26B4DA8B3BCC1A7918DD9B4EBCB"
+                                    },
+                                    {
+                                        "relative":  "Assets/SetupSmoke/Tests/PlayMode/PackLifecycleTests.cs",
+                                        "bytes":  1159,
+                                        "sha256":  "F553B410B8E45B0E7973AC3B3581EDFBC97FCD8CF7FE79C02AC01E0DD01284A9"
+                                    },
+                                    {
+                                        "relative":  "Assets/SetupSmoke/Tests/PlayMode/PackLifecycleTests.cs.meta",
+                                        "bytes":  59,
+                                        "sha256":  "DB0945DABEA428B1895B697A74F121396FBEE9765AEB4EB97F9F16763E551679"
+                                    },
+                                    {
+                                        "relative":  "Assets/SetupSmoke/Tests/PlayMode/SetupPlayTests.asmdef",
+                                        "bytes":  119,
+                                        "sha256":  "C7B7AF795F391B544E5241935F1C5F86CB6CA04BEFCD6D9D13A26407628A9104"
+                                    },
+                                    {
+                                        "relative":  "Assets/SetupSmoke/Tests/PlayMode/SetupPlayTests.asmdef.meta",
+                                        "bytes":  166,
+                                        "sha256":  "61402537BD728CADBCAC8A847780432969A9B5483C93B1CD341FEEF1C2C105C6"
+                                    },
+                                    {
+                                        "relative":  "Packages/manifest.json",
+                                        "bytes":  2762,
+                                        "sha256":  "4F70DD4F825D3FC78CF2E4E0DFF8B75D90536166E6963E4A4AFEA6FC35030A18"
+                                    },
+                                    {
+                                        "relative":  "Packages/packages-lock.json",
+                                        "bytes":  18105,
+                                        "sha256":  "4392EC4A01FF91FAFC716BDFF52D6FBDC1A12A9C55689737B1BEEB9A70687AA8"
+                                    },
+                                    {
+                                        "relative":  "ProjectSettings/AudioManager.asset",
+                                        "bytes":  413,
+                                        "sha256":  "AEEDEB3243F07B61DBBE854AA08B5EF6F0B5274DD9852AD9F6129DDE3E105A31"
+                                    },
+                                    {
+                                        "relative":  "ProjectSettings/ClusterInputManager.asset",
+                                        "bytes":  114,
+                                        "sha256":  "40E65DD214BF254955D2C8829CA8CE2130FD3510485560CE012E9A1DDD93E623"
+                                    },
+                                    {
+                                        "relative":  "ProjectSettings/DynamicsManager.asset",
+                                        "bytes":  1254,
+                                        "sha256":  "B7C9A9DC08B98990109D4346F68745E15E238DE400F96C583E53E1C83C743A78"
+                                    },
+                                    {
+                                        "relative":  "ProjectSettings/EditorBuildSettings.asset",
+                                        "bytes":  464,
+                                        "sha256":  "CA0137D80F07A367EF09E06B240F6E8EF30D23AE59843D77F6AE15E05CD14A7E"
+                                    },
+                                    {
+                                        "relative":  "ProjectSettings/EditorSettings.asset",
+                                        "bytes":  1673,
+                                        "sha256":  "F8F13B4EAD8154753E42BA1C82CD701D14D4C7EB70E6A9CC615A353B7B041A51"
+                                    },
+                                    {
+                                        "relative":  "ProjectSettings/GraphicsSettings.asset",
+                                        "bytes":  2951,
+                                        "sha256":  "9EE4C5644B163546FAF4396E2861257E1EC0063A3DD8ED30AF69895D1213CE18"
+                                    },
+                                    {
+                                        "relative":  "ProjectSettings/InputManager.asset",
+                                        "bytes":  9731,
+                                        "sha256":  "7A1BB836A1008D26D0860D143E9D9DF7CA41731D30A72901B518063819C62DF2"
+                                    },
+                                    {
+                                        "relative":  "ProjectSettings/MemorySettings.asset",
+                                        "bytes":  1192,
+                                        "sha256":  "1E8379A461B10AE09F3F696911088C16875D63E87ED5F2D95DF9E1892703F9FD"
+                                    },
+                                    {
+                                        "relative":  "ProjectSettings/MultiplayerManager.asset",
+                                        "bytes":  157,
+                                        "sha256":  "ABA89FD1A1DDAD182727AD82727E536D27372E90328A8196DA2A4560398983DD"
+                                    },
+                                    {
+                                        "relative":  "ProjectSettings/NavMeshAreas.asset",
+                                        "bytes":  1308,
+                                        "sha256":  "80106CFA7E6181A1928B142C075F3E510D527441E3D79BC83590E4AC91E7CD66"
+                                    },
+                                    {
+                                        "relative":  "ProjectSettings/NetworkManager.asset",
+                                        "bytes":  151,
+                                        "sha256":  "46395DEF99A6B5AE38EBB19B3E18F75215A9D4172C219361521A5A51E051F386"
+                                    },
+                                    {
+                                        "relative":  "ProjectSettings/PackageManagerSettings.asset",
+                                        "bytes":  1569,
+                                        "sha256":  "11D1832EC0A33CDBC22E23C2EC0BD6E7C921A2B3CA65F32FD8D231738D5366AE"
+                                    },
+                                    {
+                                        "relative":  "ProjectSettings/Physics2DSettings.asset",
+                                        "bytes":  2028,
+                                        "sha256":  "50E61D70BC38C632CB0E6EFE364A9C5BCFD9A8DBCF4E7B5ECFB06A2030C4518F"
+                                    },
+                                    {
+                                        "relative":  "ProjectSettings/PhysicsCoreProjectSettings2D.asset",
+                                        "bytes":  151,
+                                        "sha256":  "BEDC5339A832C60DC3F11B84ABC4F4384DBFA20B0CD9AD6C444B907E751FC35E"
+                                    },
+                                    {
+                                        "relative":  "ProjectSettings/PresetManager.asset",
+                                        "bytes":  146,
+                                        "sha256":  "29C125923FE6E29F90190D4FCE1C82D660E7051546E2C9D02908D18C9CF2436C"
+                                    },
+                                    {
+                                        "relative":  "ProjectSettings/ProjectAuditorSettings.asset",
+                                        "bytes":  1036,
+                                        "sha256":  "9E68444B9BDA981E2927A98DF9EDF69EA88362F0C6B7F3C81B39B9D515D2A416"
+                                    },
+                                    {
+                                        "relative":  "ProjectSettings/ProjectSettings.asset",
+                                        "bytes":  22569,
+                                        "sha256":  "67469C86B051E33AA091E5102FBA153097DA3E270F0EEBA65971267A4EC66666"
+                                    },
+                                    {
+                                        "relative":  "ProjectSettings/ProjectVersion.txt",
+                                        "bytes":  85,
+                                        "sha256":  "C5877303DC0E5EC121D2D263354FCB4EE88255D6AB6ABC6BAAC66952A64B486B"
+                                    },
+                                    {
+                                        "relative":  "ProjectSettings/QualitySettings.asset",
+                                        "bytes":  10058,
+                                        "sha256":  "C1ED060F85623D3595B1E9EEA133D957CD92191639A6EDC51C638E3EDCBA240C"
+                                    },
+                                    {
+                                        "relative":  "ProjectSettings/SceneTemplateSettings.json",
+                                        "bytes":  3535,
+                                        "sha256":  "BB9098B3BFCDE78D93E264B96F7B77B5430E64E8C57A7AAD7F5A5D9C3945E16A"
+                                    },
+                                    {
+                                        "relative":  "ProjectSettings/ShaderGraphSettings.asset",
+                                        "bytes":  556,
+                                        "sha256":  "5C432C9C73FDF73FEE91C8823EA02AB98E3B7A8EDF341B5AE6901D699CCE52A7"
+                                    },
+                                    {
+                                        "relative":  "ProjectSettings/TagManager.asset",
+                                        "bytes":  1060,
+                                        "sha256":  "7B06646274ABA056AD3749A96E138AD559AAF04A395CC68755238F6E4AA5FD0F"
+                                    },
+                                    {
+                                        "relative":  "ProjectSettings/TimeManager.asset",
+                                        "bytes":  202,
+                                        "sha256":  "1A83E54ADBBDA7C9F4851103A0C6AB7F6448A3343D4EA5B7620452FA08416ECD"
+                                    },
+                                    {
+                                        "relative":  "ProjectSettings/UnityConnectSettings.asset",
+                                        "bytes":  1191,
+                                        "sha256":  "7F2112B8C6EA0885DCC72B312C9726FFCD909F2E89D1EEAD61889274A4E5D1C0"
+                                    },
+                                    {
+                                        "relative":  "ProjectSettings/URPProjectSettings.asset",
+                                        "bytes":  461,
+                                        "sha256":  "C317FE22B9488785C0611F0642429922E5D324430D929BFFB41648130F30C218"
+                                    },
+                                    {
+                                        "relative":  "ProjectSettings/VersionControlSettings.asset",
+                                        "bytes":  172,
+                                        "sha256":  "E199CDFA6A8F2BF33CFD47E549198F13E3EB2A5099E908FDB4E0F14D939CCC6B"
+                                    },
+                                    {
+                                        "relative":  "ProjectSettings/VFXManager.asset",
+                                        "bytes":  308,
+                                        "sha256":  "F066C6483919961332415EE64204F74FE52F38C02E82892EB02B7A5B2E381F0E"
+                                    },
+                                    {
+                                        "relative":  "ProjectSettings/XRSettings.asset",
+                                        "bytes":  158,
+                                        "sha256":  "EDD2BEB4A2E388312B4B7DA241AA51070434005D82C59363F1237DD2E567585F"
+                                    },
+                                    {
+                                        "relative":  "ProjectSettings/Packages/com.unity.ai.assistant/Settings.json",
+                                        "bytes":  342,
+                                        "sha256":  "54BA37AABE4A7D2663325E93F66F063C6DCFDCAD92316CBADDBAD55FCBCB5698"
+                                    },
+                                    {
+                                        "relative":  "ProjectSettings/Packages/com.unity.learn.iet-framework/Settings.json",
+                                        "bytes":  566,
+                                        "sha256":  "A9E4CE24607304DBDF55ACF453705514A0402B2369DB030471CA53D0A64A73EA"
+                                    },
+                                    {
+                                        "relative":  "SNAPSHOT/check.json",
+                                        "bytes":  150,
+                                        "sha256":  "CBD9CF9551D1F7F7CC1AE9546E51E294C9B3DFC286624D4AE3273289701CE91E"
+                                    },
+                                    {
+                                        "relative":  "SNAPSHOT/compile-errors.txt",
+                                        "bytes":  139,
+                                        "sha256":  "96EE70734D030252F6AFE621E2FEAD0B4DFE8F84AA384B7CE9FA4599DE3FD88C"
+                                    },
+                                    {
+                                        "relative":  "SNAPSHOT/manifest.json",
+                                        "bytes":  59808,
+                                        "sha256":  "390946C8F5FF0C6B1B5A679F94B69D73C3AF8285F0978361420C507314207CC9"
+                                    },
+                                    {
+                                        "relative":  "SNAPSHOT/state.json",
+                                        "bytes":  71756,
+                                        "sha256":  "841C841C2779863382069FFB669BFB31F1C7AB3757C713908F2120B505EBC7FA"
+                                    },
+                                    {
+                                        "relative":  "SNAPSHOT/structure.txt",
+                                        "bytes":  9148,
+                                        "sha256":  "B10D5B2FF64F563E94456610185D569409252F6D4E76DF4C52CCD8E93D6232BD"
+                                    },
+                                    {
+                                        "relative":  "Tools/Collaboration.ps1",
+                                        "bytes":  20499,
+                                        "sha256":  "EADFDFCC66E3AF4FAF4CBEA5A0A0FE7CD66AF0CCA04ED0033C5001431AF502D0"
+                                    },
+                                    {
+                                        "relative":  "Tools/README.md",
+                                        "bytes":  4478,
+                                        "sha256":  "1423A0318BAA36174CCF54E49AC432D5033757764D28A0986D4633C8096911A4"
+                                    },
+                                    {
+                                        "relative":  "Tools/Test-Collaboration.ps1",
+                                        "bytes":  4601,
+                                        "sha256":  "89ABBD34EB46B7DF807CF8587D5E7BD27E751E0C36C2999DD9A61F9B3A711960"
+                                    },
+                                    {
+                                        "relative":  "Tools/VERIFICATION.json",
+                                        "bytes":  1674,
+                                        "sha256":  "4579484D4FD41CEC3F1B845924387E104A83167FB37C31303C05BE747628003F"
+                                    }
+                                ]
+                  },
+                  {
+                      "from":  "PROJECT_SNAPSHOT.zip",
+                      "to":  "Tools/Artifacts/Snapshots/PROJECT_SNAPSHOT.zip",
+                      "directory":  false,
+                      "files":  [
+                                    {
+                                        "relative":  "",
+                                        "bytes":  152760,
+                                        "sha256":  "B97063B65348DA9142441DBEA36A8D89CF49317E54925BD4F310CE315F3124C2"
+                                    }
+                                ]
+                  },
+                  {
+                      "from":  "PROJECT_SNAPSHOT_PLANNING_v1.zip",
+                      "to":  "Tools/Artifacts/Snapshots/PROJECT_SNAPSHOT_PLANNING_v1.zip",
+                      "directory":  false,
+                      "files":  [
+                                    {
+                                        "relative":  "",
+                                        "bytes":  156786,
+                                        "sha256":  "B76A91E0ACD3DF1CC718855D5D0C5B7041CA935CA736E814DB11B1163FC225BD"
+                                    }
+                                ]
+                  }
+              ],
+    "scope":  "Root archives and documentation; Unity Assets not moved",
+    "passed":  true,
+    "next":  "Unity Assets migration is a separate stage",
+    "overwrittenDestinations":  0
+}

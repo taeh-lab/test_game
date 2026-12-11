@@ -1,0 +1,1 @@
+{"name":"Merchant.DayCycle","rootNamespace":"Merchant.Features.DayCycle","references":["Merchant.Core","Merchant.ItemInteraction","Merchant.Trading","Unity.InputSystem","UnityEngine.UI"]}

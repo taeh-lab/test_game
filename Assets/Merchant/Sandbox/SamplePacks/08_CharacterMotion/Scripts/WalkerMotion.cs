@@ -1,0 +1,2 @@
+using UnityEngine;
+namespace Shop2D.M08_CharacterMotion { public class WalkerMotion:MonoBehaviour { public float speed=1,span=8,bob=.04f; public SpriteRenderer sprite; Vector3 origin; void OnEnable(){origin=transform.localPosition;} void Update(){float x=Mathf.Repeat(Time.time*speed+origin.x+span,span*2)-span; transform.localPosition=new Vector3(x,origin.y+Mathf.Sin(Time.time*8)*bob,origin.z); if(sprite)sprite.flipX=speed<0;} } }

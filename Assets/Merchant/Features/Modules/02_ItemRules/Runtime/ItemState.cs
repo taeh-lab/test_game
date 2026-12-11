@@ -1,0 +1,2 @@
+using System;using System.Collections.Generic;
+namespace Merchant.Rules {[Serializable] public class ItemState {public string instanceId=Guid.NewGuid().ToString();public string definitionId;public int quantity=1;public int durability=100;public bool appraised;public List<string> traits=new List<string>();public bool Reveal(){if(appraised)return false;appraised=true;return true;} } }

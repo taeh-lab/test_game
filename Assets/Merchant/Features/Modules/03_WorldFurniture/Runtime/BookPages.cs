@@ -1,0 +1,2 @@
+using UnityEngine;using UnityEngine.Events;
+namespace Merchant.Furniture {public class BookPages:MonoBehaviour {public string[] pages;public UnityEvent<string> onPage;int index;public void Open(){index=0;Show();}public void Next(){if(pages!=null&&index+1<pages.Length)index++;Show();}public void Previous(){index=Mathf.Max(0,index-1);Show();}void Show(){if(pages!=null&&pages.Length>0)onPage?.Invoke(pages[index]);} } }

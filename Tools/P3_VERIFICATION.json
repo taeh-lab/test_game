@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-11 KST",
+  "stage": "P3-01 independent UI interaction foundation",
+  "unity": "6000.6.12f1",
+  "connection": "IvanMurzak Unity-MCP configured local endpoint; no computer use",
+  "scene": "Assets/Merchant/Sandbox/ItemInteraction/P3_ItemInteraction.unity",
+  "compile": {
+    "isCompiling": false,
+    "scriptCompilationFailed": false,
+    "missingScriptsInSandbox": 0
+  },
+  "tests": {
+    "p3Edit": {
+      "passed": 11,
+      "failed": 0,
+      "evidence": "Tools/Reports/P3-FOUNDATION-1796927908169/p3-edit-final.json"
+    },
+    "p3Play": {
+      "passed": 6,
+      "failed": 0,
+      "evidence": "Tools/Reports/P3-FOUNDATION-1796927908169/p3-play-final.json"
+    },
+    "regressionEdit": {
+      "passed": 10,
+      "failed": 0,
+      "evidence": "Tools/Reports/P3-FOUNDATION-1796927908169/regression-edit.json"
+    },
+    "regressionPlay": {
+      "passed": 5,
+      "failed": 0,
+      "evidence": "Tools/Reports/P3-FOUNDATION-1796927908169/regression-play.json"
+    },
+    "totalPassed": 32,
+    "scope": "Selected tests only. ScenePersistenceTests excluded because it saves an existing test scene; full suite and standalone build not run."
+  },
+  "implemented": [
+    "3 sample ItemDefinition assets with explicit ItemState binding",
+    "6 drawer slots",
+    "click inspect and enlarged sprite",
+    "new Input System mouse drag store/retrieve/slot transfer",
+    "invalid and occupied drop rollback",
+    "Esc/focus loss/disable cancellation",
+    "single item owner, duplicate registration rejection",
+    "replaceable sprites",
+    "version 1 stored/retrieved/inspected events"
+  ],
+  "notImplemented": [
+    "P1/P2 integration",
+    "3D world-space input",
+    "trade and appraisal",
+    "crafting",
+    "save/load and progression",
+    "effects or audio subscribers"
+  ],
+  "editorAtCompletion": {
+    "playMode": false,
+    "sceneDirty": false,
+    "runInBackground": false,
+    "inputBackground": "ResetAndDisableNonBackgroundDevices",
+    "editorInput": "PointersAndKeyboardsRespectGameViewFocus"
+  },
+  "visualReview": {
+    "reviewed": true,
+    "files": [
+      "Tools/Reports/P3-FOUNDATION-1796927908169/P3_Workbench_Final.png",
+      "Tools/Reports/P3-FOUNDATION-1796927908169/P3_Inspection.png"
+    ],
+    "notes": "Temporary English UI labels; reused key/charm/letter art, drawer/status/event/inspection layout checked."
+  },
+  "preservedBaselines": {
+    "Assets/Merchant/Scenes/Shop/P1_EmptyShop.unity": "A5FB7009C195578F88D7A44635269441E6AC65F3A097113AA98E5383F1138A4E",
+    "Assets/Merchant/Scenes/Atmosphere/P2_Atmosphere.unity": "6C74B0AE9EDDE012206D2926B94B2A2BB1BFCD1D8A5F7350B87B14F9561A2B6B",
+    "Assets/Merchant/Features/Modules/01_UniversalInteraction/Runtime/InteractionController.cs": "FFC3F4DA0CBE7105D875943AE97A52B6EDC36A088144FDDE345E89FCD5F09169",
+    "Assets/Merchant/Features/Modules/03_WorldFurniture/Runtime/FurnitureSlots.cs": "F1FF2B79D379FA4EC8F0B1B55E12474304D85B4D6E1428E9084040EA208D230F",
+    "ProjectSettings/ProjectSettings.asset": "D9254C0406B19725F5D832FDF3F4E874108B433F1A27DBF612A189827EFD237D"
+  },
+  "documentationBackups": "Tools/Reports/P3-FOUNDATION-1796927908169/before",
+  "newRoots": [
+    "Assets/Merchant/Features/ItemInteraction",
+    "Assets/Merchant/Tests/ItemInteraction",
+    "Assets/Merchant/Data/ItemInteraction",
+    "Assets/Merchant/Sandbox/ItemInteraction"
+  ],
+  "otherNewAssets": [
+    "Assets/Merchant/Core/Merchant.Core.asmdef",
+    "Assets/Merchant/Core/Merchant.Core.asmdef.meta"
+  ],
+  "snapshot": "Tools/Artifacts/Snapshots/PROJECT_SNAPSHOT_P3_v1.zip",
+  "snapshotScope": "Review-only source/settings/documents/structure; media, scenes, serialized item definitions and secrets excluded. Scene and samples are present locally."
+}

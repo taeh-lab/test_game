@@ -1,0 +1,175 @@
+﻿{
+    "version":  1,
+    "added":  [
+                  {
+                      "path":  "Assets/Merchant/Features/ShopFoundation/Domain/ActiveEffects.cs",
+                      "sha256":  "729EE177F7C83876C8EEC087F68D2BE9BA552D3FB6235A9AE3436276CAE8A2BA"
+                  },
+                  {
+                      "path":  "Assets/Merchant/Features/ShopFoundation/Domain/ActiveEffects.cs.meta",
+                      "sha256":  "BBF4D99B4192CF313B2D97A9D2A10777E904A291B9437903FA767DF8BAE4F5D5"
+                  },
+                  {
+                      "path":  "Assets/Merchant/Features/ShopFoundation/Domain/StatEvaluation.cs",
+                      "sha256":  "559729247A34209F677E3A5B991341046D89466DD5EF4A79489D9621534B0926"
+                  },
+                  {
+                      "path":  "Assets/Merchant/Features/ShopFoundation/Domain/StatEvaluation.cs.meta",
+                      "sha256":  "B3EF6B25701F9702E96F0817AD50C9B378B7FD06CDF7D6FE8E45469DC863341A"
+                  },
+                  {
+                      "path":  "Assets/Merchant/Features/ShopFoundation/Editor/EffectWorkbenchInspector.cs",
+                      "sha256":  "08A88C32AA39462289A886B0A7D6EB893FE98E89F5B585480A04BD517C325EA7"
+                  },
+                  {
+                      "path":  "Assets/Merchant/Features/ShopFoundation/Editor/EffectWorkbenchInspector.cs.meta",
+                      "sha256":  "67AFBA739F728FD4736AD995F602AED765F766ED113CBBEB9A4AB158129DFF05"
+                  },
+                  {
+                      "path":  "Assets/Merchant/Features/ShopFoundation/Editor/SetupEvaluationSlice.cs",
+                      "sha256":  "C2E3054E04F153448CC28866E69AF610DC0F9319F8CBF4E60DA8774FC6FBC4C7"
+                  },
+                  {
+                      "path":  "Assets/Merchant/Features/ShopFoundation/Editor/SetupEvaluationSlice.cs.meta",
+                      "sha256":  "E5E04FAD6F2F81B4675981058F22A476450B7506EB7DC366B79CDD9401ECFD48"
+                  },
+                  {
+                      "path":  "Assets/Merchant/Features/ShopFoundation/Editor/ShopCueImporter.cs",
+                      "sha256":  "172E14B71F876E3E4B3D1084DA791182F2F3AB175DCDDF09822965793B462C9B"
+                  },
+                  {
+                      "path":  "Assets/Merchant/Features/ShopFoundation/Editor/ShopCueImporter.cs.meta",
+                      "sha256":  "B548A67973577B4A386F2F2A1765C1E376059F9D1CC9D3524FF90911B24EE315"
+                  },
+                  {
+                      "path":  "Assets/Merchant/Features/ShopFoundation/Runtime/CueFeedbackPresenter.cs",
+                      "sha256":  "BEF858A77B78BB287A0EDB1DDD1040EFFF0FB4A9D8C20058A02B7E04032AAB94"
+                  },
+                  {
+                      "path":  "Assets/Merchant/Features/ShopFoundation/Runtime/CueFeedbackPresenter.cs.meta",
+                      "sha256":  "0D5D02D3C931176B2878CEF6D1BABC5321F561563095F5C26A9C92EC1844E396"
+                  },
+                  {
+                      "path":  "Assets/Merchant/Features/ShopFoundation/Runtime/EffectWorkbench.cs",
+                      "sha256":  "5B10623D4BCA86BF59DDDEB274D413DFD0F686715AA845AD6D5B9ED86D9F7B87"
+                  },
+                  {
+                      "path":  "Assets/Merchant/Features/ShopFoundation/Runtime/EffectWorkbench.cs.meta",
+                      "sha256":  "CA01A2F2566F90736B202BC99AAA75B70249DB1400D3B2BDC756D7C706A11389"
+                  },
+                  {
+                      "path":  "Assets/Merchant/Features/ShopFoundation/Runtime/FeedbackCueCatalog.cs",
+                      "sha256":  "FB363706803E9E3944527B374AF0413C92A7E3EF9987AB615201120FEA268ECE"
+                  },
+                  {
+                      "path":  "Assets/Merchant/Features/ShopFoundation/Runtime/FeedbackCueCatalog.cs.meta",
+                      "sha256":  "360D17BB77E79D01E34FCCDE89E3859BA7FE8D14952EE5006B0E7A31617B12A2"
+                  },
+                  {
+                      "path":  "Assets/Merchant/Features/ShopFoundation/Runtime/FeedbackTarget.cs",
+                      "sha256":  "E94E79D750CDA456EB8E202C829341B1414ED358763557F55DEC4047AF512AE8"
+                  },
+                  {
+                      "path":  "Assets/Merchant/Features/ShopFoundation/Runtime/FeedbackTarget.cs.meta",
+                      "sha256":  "2CA0FAE355950BC6EB87FEF48E08051DE8720B27E9255220D260A27311C3938D"
+                  },
+                  {
+                      "path":  "Assets/Merchant/Data/Shop/Generated/FeedbackCues.asset",
+                      "sha256":  "39B072DE612006B505398FA704D822761AB41EDBEF896B81C14F382149EB69A5"
+                  },
+                  {
+                      "path":  "Assets/Merchant/Data/Shop/Generated/FeedbackCues.asset.meta",
+                      "sha256":  "2E9F4365884EC4AD4C90F4527DA3E42CD90BD53B35FD917A449CC071C7B7D59C"
+                  },
+                  {
+                      "path":  "Assets/Merchant/Data/Shop/Sheets/effects.csv",
+                      "sha256":  "8BE55973BA972B320F5A1E92790260B25B75355A1080ECDAAA7510089857BC6F"
+                  },
+                  {
+                      "path":  "Assets/Merchant/Data/Shop/Sheets/effects.csv.meta",
+                      "sha256":  "C79474C148E1054B17DA64FD6F99C76FAE91BD04AD694E1E954897506039A54D"
+                  },
+                  {
+                      "path":  "Assets/Merchant/Data/Shop/Sheets/feedback.csv",
+                      "sha256":  "0C1F92B21181D5397340AEF0504428B2A1258BF9EE4FDBD6D9CCA25C46A459A4"
+                  },
+                  {
+                      "path":  "Assets/Merchant/Data/Shop/Sheets/feedback.csv.meta",
+                      "sha256":  "1202590EBBFEC891D0DC706BD5D95D4E9C692F3B12A75391C100F8D58B657547"
+                  },
+                  {
+                      "path":  "Docs/EVALUATION_SLICE_CHANGE_PLAN.md",
+                      "sha256":  "05BE3DDA9D1548EEF3CA185FC2A92A00BD4A4FA22B80927884B232F5A20F1FD7"
+                  },
+                  {
+                      "path":  "Docs/EVALUATION_SLICE_STATE.md",
+                      "sha256":  "DF9BEC292D392C4CE05EE239E9520FFE3B9B916BF24E0BED56AFCE977CCDB040"
+                  }
+              ],
+    "modified":  [
+                     {
+                         "path":  "Assets/Merchant/Features/ShopFoundation/Domain/InventoryAndVisitors.cs",
+                         "beforeSha256":  "ED5722BB6F61B237CCFC1461EE2952E7BBCE5620CDB6CD8BCA728F1AAA98B5BE",
+                         "afterSha256":  "8F683068CD6BCB804627CD25E2275BBFC4869323E91C52D5A7CFC8A94AE0C831",
+                         "backup":  "before/Assets/Merchant/Features/ShopFoundation/Domain/InventoryAndVisitors.cs"
+                     },
+                     {
+                         "path":  "Assets/Merchant/Features/ShopFoundation/Domain/ShopData.cs",
+                         "beforeSha256":  "EA1FCDA9A4739930991A511D157E66A8A8922E29BDB05AAE3FE0B2D2A98ED206",
+                         "afterSha256":  "82846FFB719E9B1521FB72FDE9C74900EB9A1843D05A5D7E7B085B6997698947",
+                         "backup":  "before/Assets/Merchant/Features/ShopFoundation/Domain/ShopData.cs"
+                     },
+                     {
+                         "path":  "Assets/Merchant/Features/ShopFoundation/Domain/ShopState.cs",
+                         "beforeSha256":  "58CC8ACFE35A1ADDB60E182AD672F2B39599FD2211F6DC7AA71F8D2A8B9EF255",
+                         "afterSha256":  "DAFF11B317F140027BB8887ABAD412F09833DCFD6EDB5D6037395A900E3BD6F7",
+                         "backup":  "before/Assets/Merchant/Features/ShopFoundation/Domain/ShopState.cs"
+                     },
+                     {
+                         "path":  "Assets/Merchant/Features/ShopFoundation/Domain/TradeAndDays.cs",
+                         "beforeSha256":  "313143398F6A88533C49B338BD6B404258F28E3FAD24A0C96A2A9698BE8FDAEE",
+                         "afterSha256":  "1186A7A74C8072F90EF966F5C88126BF0D079A2D2582BC6C89FF46A07CD295B1",
+                         "backup":  "before/Assets/Merchant/Features/ShopFoundation/Domain/TradeAndDays.cs"
+                     },
+                     {
+                         "path":  "Assets/Merchant/Features/ShopFoundation/Editor/BuildMerchantShop.cs",
+                         "beforeSha256":  "845121F27C859BB93108F5DCEF708E7F9518CF865C5A78BE9BDC692537B358D9",
+                         "afterSha256":  "AFCE6DC5B4BD3518ECF5A8DE67CEDA3074565D00C5E608D6E7928C4568A81776",
+                         "backup":  "before/Assets/Merchant/Features/ShopFoundation/Editor/BuildMerchantShop.cs"
+                     },
+                     {
+                         "path":  "Assets/Merchant/Features/ShopFoundation/Editor/ShopCsvImporter.cs",
+                         "beforeSha256":  "E4270AE692AC11B5EC044687360A861687FE2B8CED7049F11BBB94AF2701483A",
+                         "afterSha256":  "FB4E4B576B09E02B70CEA2DAB58DE6944589A7A54CCABB7421CA52BFF158125C",
+                         "backup":  "before/Assets/Merchant/Features/ShopFoundation/Editor/ShopCsvImporter.cs"
+                     },
+                     {
+                         "path":  "Assets/Merchant/Features/ShopFoundation/Runtime/MagnifierObject.cs",
+                         "beforeSha256":  "C31780813ED9A4581BF561EA61B77E1660ABF64824E00DBC770A13C52E92ED60",
+                         "afterSha256":  "1D6E5A1B1D11C94F99E887F976342E7BC1EFA43BE3355B28E865C3FC3DB75BFF",
+                         "backup":  "before/Assets/Merchant/Features/ShopFoundation/Runtime/MagnifierObject.cs"
+                     },
+                     {
+                         "path":  "Assets/Merchant/Data/Shop/Generated/ShopCatalog.asset",
+                         "beforeSha256":  "0ED13252F449E0F8C8C2A5BB77E8841200B4952C18BEA3EEB405C0606FFA071E",
+                         "afterSha256":  "BCAF39E74BB26050699F478FCB58CB368ECEEEA03F5EDB01C54EE880EEAAB1FF",
+                         "backup":  "before/Assets/Merchant/Data/Shop/Generated/ShopCatalog.asset"
+                     },
+                     {
+                         "path":  "Assets/Merchant/Prefabs/Shop/Item.prefab",
+                         "beforeSha256":  "854ED40A43F904A7875DCEFD77E28A9B7BDD3E0C65174983CA08FE62B7685B31",
+                         "afterSha256":  "12D78F92B74B934DB9823C2A6F24360495DD41DFD9E635C5D416B3A9D3AA7B93",
+                         "backup":  "before/Assets/Merchant/Prefabs/Shop/Item.prefab"
+                     },
+                     {
+                         "path":  "Assets/Merchant/Scenes/Shop/MerchantShop.unity",
+                         "beforeSha256":  "F084066EDCED8B39EB0B2637E01A36BB582B29B8F553789B6057A5713565AE73",
+                         "afterSha256":  "2C436257934F6B6DB9DE44892F79D70F5766BF3C7AEB24AAB3EC12F0D4E928A4",
+                         "backup":  "before/Assets/Merchant/Scenes/Shop/MerchantShop.unity"
+                     }
+                 ],
+    "deleted":  [
+
+                ],
+    "existingMetaChanged":  0
+}

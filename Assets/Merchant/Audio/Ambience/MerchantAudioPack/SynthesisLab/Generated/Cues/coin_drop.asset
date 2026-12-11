@@ -1,0 +1,59 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 36277da76e6342c419a22b09474c332e, type: 3}
+  m_Name: coin_drop
+  m_EditorClassIdentifier: Merchant.AudioSynthesisLab::Merchant.AudioSynthesisLab.AudioCue
+  cueId: coin_drop
+  seconds: 1.5
+  variations:
+  - label: v01
+    baked: {fileID: 8300000, guid: 5fa0942186f79fc4f9467b5392328362, type: 3}
+    layers:
+    - sourceId: impact
+      clip: {fileID: 8300000, guid: 17779c79465d2ba4fb73324c09300460, type: 3}
+      delay: 0
+    - sourceId: metal_ring
+      clip: {fileID: 8300000, guid: 7c13331e7824f7244882e25c2b228085, type: 3}
+      delay: 0
+    - sourceId: impact
+      clip: {fileID: 8300000, guid: 51a3f15bed8786a4fa186105abf0a0cf, type: 3}
+      delay: 0.326
+    - sourceId: metal_ring
+      clip: {fileID: 8300000, guid: f16cde63b280a0f47b5048042257f991, type: 3}
+      delay: 0.324
+    - sourceId: metal_ring
+      clip: {fileID: 8300000, guid: a078889b36e66eb4ab3d524ea5ecd954, type: 3}
+      delay: 0.543
+    - sourceId: metal_ring
+      clip: {fileID: 8300000, guid: bc23aa4973a08154ba1a6132f83c2d44, type: 3}
+      delay: 0.694
+  - label: v02
+    baked: {fileID: 8300000, guid: d063acdeda86b224eb0a13f24b17617d, type: 3}
+    layers:
+    - sourceId: impact
+      clip: {fileID: 8300000, guid: 0889975c8b495d546831f45e5ae0a36b, type: 3}
+      delay: 0
+    - sourceId: metal_ring
+      clip: {fileID: 8300000, guid: a25447791c26914419d2ae789a526345, type: 3}
+      delay: 0
+    - sourceId: impact
+      clip: {fileID: 8300000, guid: fab0216b33c8d0f44aaa3894e6d74776, type: 3}
+      delay: 0.322
+    - sourceId: metal_ring
+      clip: {fileID: 8300000, guid: 966f508d646fa8245b9e929e0418b51e, type: 3}
+      delay: 0.317
+    - sourceId: metal_ring
+      clip: {fileID: 8300000, guid: 4eb74604e43625f4c900df7a49584e84, type: 3}
+      delay: 0.537
+    - sourceId: metal_ring
+      clip: {fileID: 8300000, guid: 74414832ceefb0a4a87fa3f20d01128f, type: 3}
+      delay: 0.7

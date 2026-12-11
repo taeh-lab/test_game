@@ -1,0 +1,30 @@
+﻿{
+    "date":  "2026-12-11 KST",
+    "scene":  "Assets/Merchant/Scenes/Shop/MerchantShop.unity",
+    "connection":  "existing local Unity MCP helper",
+    "compileFailed":  false,
+    "missingScripts":  0,
+    "missingReferences":  0,
+    "playing":  false,
+    "dirty":  false,
+    "nodes":  5,
+    "connections":  4,
+    "capacity":  5,
+    "configuration":  {
+                          "frugalLivingCost":  12,
+                          "allThreeCapacity":  6,
+                          "equippedExampleCapacity":  4,
+                          "purseLevel2Gold":  140,
+                          "lensZoom":  2.25,
+                          "legacyPurseLevel":  1
+                      },
+    "playTestsRun":  false,
+    "userSaveAccessed":  false,
+    "buildRun":  false,
+    "snapshotGenerated":  false,
+    "manualVerification":  "pending",
+    "addedFiles":  74,
+    "modifiedFiles":  15,
+    "upstreamRevision":  "03aec43320ae8b29ce8a2d0884e92fac1b59e60c",
+    "upstreamDerivedFiles":  15
+}

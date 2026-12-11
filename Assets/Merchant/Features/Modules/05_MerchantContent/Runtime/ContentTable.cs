@@ -1,0 +1,2 @@
+using UnityEngine;using System.Collections.Generic;
+namespace Merchant.Content {public static class ContentTable {public static List<string[]> Read(TextAsset asset){var rows=new List<string[]>();if(!asset)return rows;foreach(var line in asset.text.Split('\n')){var s=line.Trim();if(s.Length>0)rows.Add(s.Split(','));}return rows;} } }

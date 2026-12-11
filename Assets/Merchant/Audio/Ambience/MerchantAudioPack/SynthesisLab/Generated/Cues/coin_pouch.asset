@@ -1,0 +1,65 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 36277da76e6342c419a22b09474c332e, type: 3}
+  m_Name: coin_pouch
+  m_EditorClassIdentifier: Merchant.AudioSynthesisLab::Merchant.AudioSynthesisLab.AudioCue
+  cueId: coin_pouch
+  seconds: 1.8
+  variations:
+  - label: v01
+    baked: {fileID: 8300000, guid: 96994de0a3363d14dbe6873a49e6ed94, type: 3}
+    layers:
+    - sourceId: cloth_rustle
+      clip: {fileID: 8300000, guid: d0e97a041b3f0134280957ec309d1fc2, type: 3}
+      delay: 0
+    - sourceId: metal_ring
+      clip: {fileID: 8300000, guid: 9399ca4907e6e4a4383286314ca43491, type: 3}
+      delay: 0.084
+    - sourceId: metal_ring
+      clip: {fileID: 8300000, guid: fe021bb20b7d4e44ab4117b4d3572bc6, type: 3}
+      delay: 0.2
+    - sourceId: metal_ring
+      clip: {fileID: 8300000, guid: 6c2ca7515bf6f4748b7945abda5578d7, type: 3}
+      delay: 0.384
+    - sourceId: metal_ring
+      clip: {fileID: 8300000, guid: e3ca6701445207b4180dd4faaf5a2c07, type: 3}
+      delay: 0.508
+    - sourceId: metal_ring
+      clip: {fileID: 8300000, guid: 0f2de9588cf9c814ca0defd49fb7799d, type: 3}
+      delay: 0.667
+    - sourceId: cloth_rustle
+      clip: {fileID: 8300000, guid: d4a72c10852378e4a908b3b77b3210cc, type: 3}
+      delay: 0.823
+  - label: v02
+    baked: {fileID: 8300000, guid: 818c95edc4efaaa4bbb008a6af101023, type: 3}
+    layers:
+    - sourceId: cloth_rustle
+      clip: {fileID: 8300000, guid: 34d9f16d3349a4e4ca45fe737ff8e9c4, type: 3}
+      delay: 0.006
+    - sourceId: metal_ring
+      clip: {fileID: 8300000, guid: 7483bd2185a11e0468cb003b36d3b6c4, type: 3}
+      delay: 0.079
+    - sourceId: metal_ring
+      clip: {fileID: 8300000, guid: b40c5d1b56d84f04ca72a4fbf3c312ac, type: 3}
+      delay: 0.196
+    - sourceId: metal_ring
+      clip: {fileID: 8300000, guid: 613af8a12f66d3e4c9f392247a0d7e33, type: 3}
+      delay: 0.389
+    - sourceId: metal_ring
+      clip: {fileID: 8300000, guid: 3e7705c9b7a6fff42a9afba62ea565b3, type: 3}
+      delay: 0.514
+    - sourceId: metal_ring
+      clip: {fileID: 8300000, guid: 89911cb576184c1419b8f301e873ff82, type: 3}
+      delay: 0.673
+    - sourceId: cloth_rustle
+      clip: {fileID: 8300000, guid: 8c1a5a29c61c6484fb9772c3da6f5921, type: 3}
+      delay: 0.824

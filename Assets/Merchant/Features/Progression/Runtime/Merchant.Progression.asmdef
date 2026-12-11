@@ -1,0 +1,1 @@
+{"name":"Merchant.Progression","rootNamespace":"Merchant.Features.Progression","references":["Merchant.Shop.Domain","Merchant.Shop.Presentation","Unity.InputSystem","UnityEngine.UI"]}
