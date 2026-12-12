@@ -1,0 +1,1 @@
+{"name":"StarterKit.CommonTools.Checks","includePlatforms":["Editor"],"noEngineReferences":true,"references":["StarterKit.CommonTools.Instances","StarterKit.CommonTools.Transitions","StarterKit.CommonTools.Requirements","StarterKit.CommonTools.Randomness"]}

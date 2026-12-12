@@ -1,0 +1,1 @@
+{"name":"StarterKit.ObjectManipulation.Runtime","rootNamespace":"StarterKit.Features.ObjectManipulation","references":["StarterKit.ObjectManipulation.Domain","UnityEngine.UI","Unity.InputSystem"]}

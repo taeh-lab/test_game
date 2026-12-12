@@ -1,0 +1,1 @@
+{"name":"StarterKit.ObjectManipulation.RuleBindings","rootNamespace":"StarterKit.Features.ObjectManipulation.RuleBindings","references":["StarterKit.ObjectManipulation.Domain","StarterKit.ObjectManipulation.Runtime","StarterKit.ObjectManipulation.Rules"]}

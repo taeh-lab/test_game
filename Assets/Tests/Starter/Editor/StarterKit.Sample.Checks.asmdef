@@ -1,0 +1,17 @@
+{
+  "name": "StarterKit.Sample.Checks",
+  "references": [
+    "StarterKit.Data",
+    "StarterKit.Sample.Domain",
+    "StarterKit.Inventory.Placement",
+    "StarterKit.Inventory.Domain",
+    "StarterKit.Inventory.Grid",
+    "StarterKit.CommonTools.Instances",
+    "StarterKit.Saving.Domain",
+    "StarterKit.Effects.Domain"
+  ],
+  "noEngineReferences": true,
+  "includePlatforms": [
+    "Editor"
+  ]
+}

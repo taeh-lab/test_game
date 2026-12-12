@@ -1,0 +1,1 @@
+{"name":"StarterKit.Saving.Files","rootNamespace":"StarterKit.Features.Saving.Files","references":["StarterKit.Saving.Domain","StarterKit.Saving.Serialization"],"noEngineReferences":true}

@@ -1,6 +1,12 @@
 # Track Unity source roots only.
 /*
 !/.gitignore
+!/Docs/
+!/Tools/
+!/AGENTS.md
+!/CONTRACTS.md
+!/PROJECT_STATE.md
+!/NEXT_TASK.md
 !/Assets/
 !/Packages/
 !/ProjectSettings/

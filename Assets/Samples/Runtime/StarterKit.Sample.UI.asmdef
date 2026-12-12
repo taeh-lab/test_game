@@ -1,0 +1,23 @@
+{
+  "name": "StarterKit.Sample.UI",
+  "references": [
+    "StarterKit.Data",
+    "StarterKit.Sample.Domain",
+    "StarterKit.Inventory.UI",
+    "StarterKit.Inventory.Placement",
+    "StarterKit.Inventory.Grid",
+    "StarterKit.Inventory.Domain",
+    "StarterKit.Overlays",
+    "StarterKit.ObjectComposition",
+    "StarterKit.ObjectManipulation.Runtime",
+    "StarterKit.ObjectManipulation.Domain",
+    "StarterKit.CommonTools.Instances",
+    "StarterKit.Saving.Domain",
+    "StarterKit.Effects.Domain",
+    "UnityEngine.UI",
+    "Unity.InputSystem",
+    "StarterKit.Preferences"
+  ],
+  "noEngineReferences": false,
+  "includePlatforms": []
+}

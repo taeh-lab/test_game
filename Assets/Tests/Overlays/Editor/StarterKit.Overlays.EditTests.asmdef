@@ -1,0 +1,1 @@
+{"name":"StarterKit.Overlays.EditTests","references":["StarterKit.Overlays","StarterKit.Inventory.UI","StarterKit.Inventory.Placement","UnityEngine.UI"],"includePlatforms":["Editor"],"optionalUnityReferences":["TestAssemblies"]}

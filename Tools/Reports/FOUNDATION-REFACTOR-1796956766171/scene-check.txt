@@ -1,1 +1,0 @@
-﻿{compiling:false,failed:false,playing:false,scene:"Assets/Merchant/Scenes/Shop/MerchantShop.unity",dirty:false,missingScripts:0,missingReferences:[],eventSystems:1,eventSystemActive:true,title:true,gameCanvas:false,catalog:true}

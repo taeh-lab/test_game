@@ -1,0 +1,17 @@
+key,en,ko
+item.amber,Amber,호박
+item.jade,Jade,비취
+item.cobalt,Cobalt,코발트
+take,Collect,획득
+save,Save,저장
+load,Load,불러오기
+recover,Recover backup,백업 복구
+bag,Inventory,가방
+remove,Remove selected,선택 제거
+boost,Boost 5s,5초 효과
+next,Next item,다음 아이템
+pause,Pause,일시정지
+play,Resume,재개
+volume,Volume,음량
+buy,Spend 3,3 사용
+claim,Claim once,1회 보상

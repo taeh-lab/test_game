@@ -1,6 +1,0 @@
-{
-  "name": "Merchant.ArtTestPacks",
-  "rootNamespace": "Merchant.ArtTestPacks",
-  "references": ["Unity.InputSystem", "Unity.ugui"],
-  "autoReferenced": true
-}

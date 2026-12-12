@@ -1,2 +1,0 @@
-using UnityEngine;
-namespace Merchant.Interaction {public class InspectionPreview:MonoBehaviour {public Transform pivot; GameObject preview; public void Open(GameObject visualPrefab){Close();if(!visualPrefab||!pivot)return;preview=Instantiate(visualPrefab,pivot);preview.transform.localPosition=Vector3.zero;} public void Rotate(Vector2 delta){if(preview)preview.transform.Rotate(delta.y,-delta.x,0);} public void Close(){if(preview)Destroy(preview);preview=null;} } }

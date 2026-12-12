@@ -1,24 +1,17 @@
-# THE LAST MERCHANT 프로젝트 안내
+# Unity Starter Kit · 1.0 RC
 
-현재 확인할 씬: `Assets/Merchant/Scenes/Integration/P4_ShopTrading.unity`. 상점·환경·물건 조작에 손님·최소 거래를 연결했다. [직접 확인 순서](Assets/Merchant/Features/Trading/README.md)를 따른다. 신규 플레이는 사용자 확인 대기이며 기존 스냅샷은 P4 이전 내용이다.
+Unity 6000.6.12f1 · URP 17.6.0 2D · Input System 1.20.1 · uGUI 2.6.0
 
-고정 시점 2D/2.5D 판타지 상점 경영 로그라이트 프로젝트다. 먼저 아래 두 문서로 파일 위치와 역할을 확인한다.
+첫 씬은 [StarterDemo](Assets/Samples/StarterDemo.unity)다. 카메라의 StarterDemo가 Play 시작 시 UI와 보석을 생성한다. 편집 화면에 카메라와 조명만 있는 것은 정상이다.
 
-| 찾는 내용 | 문서 |
-|---|---|
-| 폴더 역할과 앞으로의 정리 순서 | [프로젝트 구조](Docs/PROJECT_STRUCTURE.md) |
-| 이미지·사운드·상품 데이터·외부 라이브러리 위치 | [리소스와 데이터 목록](Docs/ASSET_CATALOG.md) |
-| 정리 후 실제 경로와 이동 기록 | [폴더 이동 기록](Docs/FOLDER_MOVES.md) |
-| Unity 에셋 이동과 검증 결과 | [에셋 정리 기록](Docs/ASSET_MIGRATION.md) |
-| 게임의 목표 | [GAME_DESIGN.md](GAME_DESIGN.md) |
-| 개발 단계 | [ROADMAP.md](ROADMAP.md) |
-| 현재 등록된 작업 범위 | [NEXT_TASK.md](NEXT_TASK.md) |
-| 실제 설정과 구현 상태 | [PROJECT_STATE.md](PROJECT_STATE.md) |
-| 공통 기술 계약과 AI 작업 규칙 | [CONTRACTS.md](CONTRACTS.md), [AGENTS.md](AGENTS.md) |
-| 검사·패치·스냅샷 사용법 | [Tools/README.md](Tools/README.md) |
+## 3분 확인
 
-새 개발 기준 폴더는 `Assets/Merchant/`다. 코드·데이터·아트·환경음·씬·테스트를 역할별로 모았다. 기존 시제품의 네임스페이스와 저장 모델은 유지하며 기능을 자동 통합하지 않았다. Unity 안에서는 `Assets/Merchant/README.md`를 먼저 보면 된다.
+1. Play 후 보석 또는 Collect를 두 번 누른다. 같은 종류의 두 물건을 선택하면 하단 ID가 다르다. 가방 안에서 드래그하고 고정·정렬·되돌리기를 확인한다.
+2. Claim once를 두 번 누르면 두 번째는 claimed다. X로 가방을 닫고 Inventory로 다시 열어도 물건이 남는다.
+3. Boost → Pause → Save 후 3D를 누른다. 새 씬은 마지막 저장을 자동으로 불러온다. 회전하는 보석을 클릭해 추가하고 칸을 옮긴 뒤 Save → 2D로 돌아가 위치와 ID를 확인한다. 화면 전환은 저장하지 않은 변경을 버린다.
+4. 언어와 음량을 바꾸고 다시 실행한다. Workbench의 코인 버튼은 별도 구매 예제로 12에서 3씩 줄며 0에서 추가 구매가 거절된다. 이 잔액은 저장하지 않는다.
+5. 백업 복구는 두 번째 저장부터 가능하다. Recover backup 후 Load로 이전 저장을 읽는다. 실제 게임 저장과 공유하지 않는다.
 
-P3 물건 조작 기본형은 `Assets/Merchant/Sandbox/ItemInteraction/P3_ItemInteraction.unity`에서 Play한다. [조작·연결 안내](Assets/Merchant/Features/ItemInteraction/README.md), [검증 결과](Tools/P3_VERIFICATION.json)를 참고한다. P3 독립 17개와 기존 회귀 15개 테스트가 통과했다. P1/P2 통합·거래·저장은 후속 범위다.
+## 개발 시작
 
-보관 위치: 기획 원본은 `Docs/Archive/PlanningInputs/`, 참고 자료는 `Docs/References/`, 스냅샷은 `Tools/Artifacts/Snapshots/`, 기존 스크린샷은 `Tools/Artifacts/Screenshots/`다. 최신 전달본은 [PROJECT_SNAPSHOT_P3_v1.zip](Tools/Artifacts/Snapshots/PROJECT_SNAPSHOT_P3_v1.zip)이다. 이전 ZIP은 생성 당시 내용 그대로 보존한다.
+복제본에서 [폴더와 계약](CONTRACTS.md), [콘텐츠 입력](Docs/Content.md), [검증 기록](Docs/Validation.md), [환경과 권리](Docs/Distribution.md)를 확인한다. 게임 구현은 Assets/Game에 추가한다. 빌드 시작 씬과 제품 식별자, 저장 경로를 게임별로 정한다. 데모를 제외할 때는 [의존 관계](Docs/Architecture.md)를 먼저 확인한다.

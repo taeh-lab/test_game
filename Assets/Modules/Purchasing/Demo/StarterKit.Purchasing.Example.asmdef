@@ -1,0 +1,10 @@
+{
+  "name": "StarterKit.Purchasing.Example",
+  "references": [
+    "StarterKit.Purchasing.Domain",
+    "StarterKit.Purchasing.Storage",
+    "StarterKit.Sample.UI"
+  ],
+  "noEngineReferences": false,
+  "includePlatforms": []
+}

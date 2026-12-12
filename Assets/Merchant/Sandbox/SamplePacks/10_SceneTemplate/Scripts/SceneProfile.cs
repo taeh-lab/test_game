@@ -1,2 +1,0 @@
-using UnityEngine;
-namespace Shop2D.M10_SceneTemplate { public class SceneProfile:MonoBehaviour { public Color sky=Color.gray; public bool night; public int weather; public float crowd=1; public UnityEngine.Events.UnityEvent onApply; public void Apply(){if(Camera.main)Camera.main.backgroundColor=sky;onApply?.Invoke();} } }

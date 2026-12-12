@@ -1,0 +1,1 @@
+{"name":"StarterKit.Effects.Checks","rootNamespace":"StarterKit.Features.Effects.Checks","references":["StarterKit.Effects.Calculation","StarterKit.Effects.Domain","StarterKit.Effects.Storage"],"includePlatforms":["Editor"],"noEngineReferences":true}

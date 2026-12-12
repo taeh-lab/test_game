@@ -1,0 +1,1 @@
+{"name":"StarterKit.Inventory.EditTests","references":["StarterKit.Inventory.Domain","StarterKit.Inventory.Grid","StarterKit.Inventory.Placement","StarterKit.Inventory.UI","UnityEngine.UI"],"includePlatforms":["Editor"],"optionalUnityReferences":["TestAssemblies"]}

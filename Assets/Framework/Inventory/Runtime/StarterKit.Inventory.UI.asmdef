@@ -1,0 +1,1 @@
+{"name":"StarterKit.Inventory.UI","rootNamespace":"StarterKit.Features.Inventory.UI","references":["StarterKit.Inventory.Placement","StarterKit.Inventory.Grid","UnityEngine.UI","Unity.InputSystem"]}

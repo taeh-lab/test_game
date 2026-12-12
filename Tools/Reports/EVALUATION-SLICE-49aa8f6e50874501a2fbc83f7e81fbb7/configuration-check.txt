@@ -1,1 +1,0 @@
-﻿{failed:false,playing:false,normalCost:15,hardCost:23,baseZoom:1.8,focusZoom:2.25,probability:0.275,originalToolZoom:1.8,oldMissingDefinitionCount:0,oldMissingActiveCount:0,trace:"tool_zoom | base 1.8\n+ effect/lens_focus/772a57aab186459fb36c8090bb6d52fb [configuration.example] multiply 1.25 x1 : matched\n(1.8 + 0) x (1 + 0/100) x 1.25 = 2.25\nFinal 2.25"}

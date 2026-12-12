@@ -56,17 +56,6 @@
     "com.unity.modules.xr": "1.0.0",
     "com.unity.ai.assistant": "2.23.0-pre.1",
     "com.unity.ai.inference": "2.6.1",
-    "com.unity.pipeline": "1.0.1",
-    "com.ivanmurzak.unity.mcp": "2.0.1"
-  },
-  "scopedRegistries": [
-    {
-      "name": "package.openupm.com",
-      "url": "https://package.openupm.com",
-      "scopes": [
-        "com.ivanmurzak",
-        "extensions.unity"
-      ]
-    }
-  ]
+    "com.unity.pipeline": "1.0.1"
+  }
 }

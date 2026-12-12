@@ -1,0 +1,1 @@
+{"name":"StarterKit.Saving.Checks","includePlatforms":["Editor"],"noEngineReferences":true,"references":["StarterKit.Saving.Domain","StarterKit.Saving.Serialization","StarterKit.Saving.Files"]}

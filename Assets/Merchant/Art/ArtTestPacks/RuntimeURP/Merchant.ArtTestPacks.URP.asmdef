@@ -1,4 +1,0 @@
-{
-  "name": "Merchant.ArtTestPacks.URP",
-  "references": ["Merchant.ArtTestPacks", "Unity.RenderPipelines.Universal.Runtime", "Unity.RenderPipelines.Universal.2D.Runtime"]
-}

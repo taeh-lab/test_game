@@ -1,2 +1,0 @@
-using UnityEngine;
-namespace Merchant.Rules {[CreateAssetMenu(menuName="Merchant/Item")] public class ItemDefinition:ScriptableObject {public string id;public string displayName;public int baseValue;public Sprite icon;public GameObject visualPrefab;} }

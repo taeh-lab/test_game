@@ -1,0 +1,1 @@
+{"name":"StarterKit.Purchasing.Checks","rootNamespace":"StarterKit.Features.Purchasing.Checks","references":["StarterKit.Purchasing.Domain","StarterKit.Purchasing.Storage"],"includePlatforms":["Editor"],"noEngineReferences":true}

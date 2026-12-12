@@ -1,0 +1,1 @@
+{"name":"StarterKit.Effects.UI","rootNamespace":"StarterKit.Features.Effects.UI","references":["StarterKit.Effects.Calculation","StarterKit.Effects.Domain","UnityEngine.UI"]}

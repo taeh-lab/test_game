@@ -6,8 +6,14 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: Assets/Merchant/Sandbox/LegacyScenes/SampleScene.unity
-    guid: 8c9cfa26abfee488c85f1582747f6a02
+    path: Assets/Samples/StarterDemo.unity
+    guid: 7d7221f815bb44d48b81a28e446a3e13
+  - enabled: 1
+    path: Assets/Samples/Demo2D.unity
+    guid: b71e77ec10554f03ae09ea807c5e9e34
+  - enabled: 1
+    path: Assets/Samples/Demo3D.unity
+    guid: ce222e943a4e469a9703242273250384
   m_configObjects:
     com.unity.dt.app-ui: {fileID: 11400000, guid: 1b1c20d82303e4b5781c3ef50ac1449f, type: 2}
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
